@@ -1,0 +1,938 @@
+﻿index,date,competition,home_team,result,away_team,minute,score,what,how,jersey,detail_url,match_id,source_url
+937,01-11-2026,PRM,New England Revolution,1-2,Inter Miami CF,83,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1526/02,1526,https://www.messistats.com/en/goals
+936,17-10-2026,PRM,Atlanta United FC,1-3,Inter Miami CF,60,0-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1525/02,1525,https://www.messistats.com/en/goals
+935,17-10-2026,PRM,Atlanta United FC,1-3,Inter Miami CF,56,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1525/02,1525,https://www.messistats.com/en/goals
+934,10-10-2026,PRM,Inter Miami CF,4-0,D.C. United,60,4-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/1523/02,1523,https://www.messistats.com/en/goals
+933,10-10-2026,PRM,Inter Miami CF,4-0,D.C. United,47,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1523/02,1523,https://www.messistats.com/en/goals
+932,06-10-2026,FRN,Argentina,3-0,Benin,70,3-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1521/02,1521,https://www.messistats.com/en/goals
+931,27-09-2026,PRM,Columbus Crew,2-1,Inter Miami CF,33,1-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1519/02,1519,https://www.messistats.com/en/goals
+930,20-09-2026,PRM,Inter Miami CF,2-2,San Diego FC,23,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1518/02,1518,https://www.messistats.com/en/goals
+929,16-09-2026,IUP,Inter Miami CF,2-0,Cruz Azul,24,1-0,Field goal,Head,10,https://www.messistats.com/en/detail/1517/02,1517,https://www.messistats.com/en/goals
+928,12-09-2026,PRM,Inter Miami CF,2-2,Nashville SC,62,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1516/02,1516,https://www.messistats.com/en/goals
+927,29-08-2026,PRM,Inter Miami CF,7-1,CF Montreal,90+6,7-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1504/02,1504,https://www.messistats.com/en/goals
+926,29-08-2026,PRM,Inter Miami CF,7-1,CF Montreal,83,5-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1504/02,1504,https://www.messistats.com/en/goals
+925,29-08-2026,PRM,Inter Miami CF,7-1,CF Montreal,52,3-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/1504/02,1504,https://www.messistats.com/en/goals
+924,29-08-2026,PRM,Inter Miami CF,7-1,CF Montreal,40,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1504/02,1504,https://www.messistats.com/en/goals
+923,22-08-2026,PRM,Inter Miami CF,1-2,Toronto FC,82,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1505/02,1505,https://www.messistats.com/en/goals
+922,19-08-2026,PRM,Philadelphia Union,2-2,Inter Miami CF,26,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1506/02,1506,https://www.messistats.com/en/goals
+921,05-08-2026,NAM,Inter Miami CF,4-2,Atlético San Luis,44,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1511/02,1511,https://www.messistats.com/en/goals
+920,05-08-2026,NAM,Inter Miami CF,4-2,Atlético San Luis,11,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1511/02,1511,https://www.messistats.com/en/goals
+919,07-07-2026,WCP,Argentina,3-2,Egypt,84,2-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1500/02,1500,https://www.messistats.com/en/goals
+918,03-07-2026,WCP,Argentina,3-2,Cape Verde,29,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1499/02,1499,https://www.messistats.com/en/goals
+917,27-06-2026,WCP,Jordan,1-3,Argentina,80,1-3,Free kick,Left foot,10,https://www.messistats.com/en/detail/1498/02,1498,https://www.messistats.com/en/goals
+916,22-06-2026,WCP,Argentina,2-0,Austria,90+5,2-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1497/02,1497,https://www.messistats.com/en/goals
+915,22-06-2026,WCP,Argentina,2-0,Austria,38,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1497/02,1497,https://www.messistats.com/en/goals
+914,16-06-2026,WCP,Argentina,3-0,Algeria,76,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1496/02,1496,https://www.messistats.com/en/goals
+913,16-06-2026,WCP,Argentina,3-0,Algeria,60,2-0,Rebound,Right foot,10,https://www.messistats.com/en/detail/1496/02,1496,https://www.messistats.com/en/goals
+912,16-06-2026,WCP,Argentina,3-0,Algeria,17,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1496/02,1496,https://www.messistats.com/en/goals
+911,09-06-2026,FRN,Argentina,3-0,Iceland,72,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1495/02,1495,https://www.messistats.com/en/goals
+910,17-05-2026,PRM,Inter Miami CF,2-0,Portland Timbers,31,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1492/02,1492,https://www.messistats.com/en/goals
+909,13-05-2026,PRM,FC Cincinnati,3-5,Inter Miami CF,55,2-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1491/02,1491,https://www.messistats.com/en/goals
+908,13-05-2026,PRM,FC Cincinnati,3-5,Inter Miami CF,24,0-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/1491/02,1491,https://www.messistats.com/en/goals
+907,09-05-2026,PRM,Toronto FC,2-4,Inter Miami CF,75,0-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1490/02,1490,https://www.messistats.com/en/goals
+906,02-05-2026,PRM,Inter Miami CF,3-4,Orlando City,34,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1488/02,1488,https://www.messistats.com/en/goals
+905,18-04-2026,PRM,Colorado Rapids,2-3,Inter Miami CF,79,2-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1484/02,1484,https://www.messistats.com/en/goals
+904,18-04-2026,PRM,Colorado Rapids,2-3,Inter Miami CF,18,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1484/02,1484,https://www.messistats.com/en/goals
+903,04-04-2026,PRM,Inter Miami CF,2-2,Austin FC,10,1-1,Field goal,Head,10,https://www.messistats.com/en/detail/1482/02,1482,https://www.messistats.com/en/goals
+902,31-03-2026,FRN,Argentina,5-0,Zambia,43,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1486/02,1486,https://www.messistats.com/en/goals
+901,22-03-2026,PRM,New York City FC,2-3,Inter Miami CF,61,2-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/1481/02,1481,https://www.messistats.com/en/goals
+900,18-03-2026,NAM,Inter Miami CF,1-1,Nashville SC,7,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1480/02,1480,https://www.messistats.com/en/goals
+899,07-03-2026,PRM,D.C. United,1-2,Inter Miami CF,27,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1478/02,1478,https://www.messistats.com/en/goals
+898,01-03-2026,PRM,Orlando City,2-4,Inter Miami CF,90,2-4,Free kick,Left foot,10,https://www.messistats.com/en/detail/1475/02,1475,https://www.messistats.com/en/goals
+897,01-03-2026,PRM,Orlando City,2-4,Inter Miami CF,57,2-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1475/02,1475,https://www.messistats.com/en/goals
+896,23-11-2025,PRM,FC Cincinnati,0-4,Inter Miami CF,19,0-1,Field goal,Head,10,https://www.messistats.com/en/detail/1472/02,1472,https://www.messistats.com/en/goals
+895,14-11-2025,FRN,Angola,0-2,Argentina,82,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1471/02,1471,https://www.messistats.com/en/goals
+894,08-11-2025,PRM,Inter Miami CF,4-0,Nashville SC,39,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1470/02,1470,https://www.messistats.com/en/goals
+893,08-11-2025,PRM,Inter Miami CF,4-0,Nashville SC,10,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1470/02,1470,https://www.messistats.com/en/goals
+892,01-11-2025,PRM,Nashville SC,2-1,Inter Miami CF,90,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1469/02,1469,https://www.messistats.com/en/goals
+891,24-10-2025,PRM,Inter Miami CF,3-1,Nashville SC,90+6,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1468/02,1468,https://www.messistats.com/en/goals
+890,24-10-2025,PRM,Inter Miami CF,3-1,Nashville SC,19,1-0,Field goal,Head,10,https://www.messistats.com/en/detail/1468/02,1468,https://www.messistats.com/en/goals
+889,19-10-2025,PRM,Nashville SC,2-5,Inter Miami CF,81,2-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1465/02,1465,https://www.messistats.com/en/goals
+888,19-10-2025,PRM,Nashville SC,2-5,Inter Miami CF,63,2-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/1465/02,1465,https://www.messistats.com/en/goals
+887,19-10-2025,PRM,Nashville SC,2-5,Inter Miami CF,35,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1465/02,1465,https://www.messistats.com/en/goals
+886,11-10-2025,PRM,Inter Miami CF,4-0,Atlanta United FC,87,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1464/02,1464,https://www.messistats.com/en/goals
+885,11-10-2025,PRM,Inter Miami CF,4-0,Atlanta United FC,39,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1464/02,1464,https://www.messistats.com/en/goals
+884,24-09-2025,PRM,New York City FC,0-4,Inter Miami CF,86,0-4,Field goal,Right foot,10,https://www.messistats.com/en/detail/1460/02,1460,https://www.messistats.com/en/goals
+883,24-09-2025,PRM,New York City FC,0-4,Inter Miami CF,74,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1460/02,1460,https://www.messistats.com/en/goals
+882,20-09-2025,PRM,Inter Miami CF,3-2,D.C. United,85,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1459/02,1459,https://www.messistats.com/en/goals
+881,20-09-2025,PRM,Inter Miami CF,3-2,D.C. United,66,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1459/02,1459,https://www.messistats.com/en/goals
+880,16-09-2025,PRM,Inter Miami CF,3-1,Seatlle Sounders,41,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1457/02,1457,https://www.messistats.com/en/goals
+879,04-09-2025,WCQ,Argentina,3-0,Venezuela,80,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1453/02,1453,https://www.messistats.com/en/goals
+878,04-09-2025,WCQ,Argentina,3-0,Venezuela,39,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1453/02,1453,https://www.messistats.com/en/goals
+877,27-08-2025,NAM,Inter Miami CF,3-1,Orlando City,88,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1452/02,1452,https://www.messistats.com/en/goals
+876,27-08-2025,NAM,Inter Miami CF,3-1,Orlando City,77,1-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1452/02,1452,https://www.messistats.com/en/goals
+875,16-08-2025,PRM,Inter Miami CF,3-1,Los Angeles Galaxy,84,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1448/02,1448,https://www.messistats.com/en/goals
+874,19-07-2025,PRM,New York Red Bulls,1-5,Inter Miami CF,75,1-5,Field goal,Left foot,10,https://www.messistats.com/en/detail/1443/02,1443,https://www.messistats.com/en/goals
+873,19-07-2025,PRM,New York Red Bulls,1-5,Inter Miami CF,60,1-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1443/02,1443,https://www.messistats.com/en/goals
+872,12-07-2025,PRM,Inter Miami CF,2-1,Nashville SC,62,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1441/02,1441,https://www.messistats.com/en/goals
+871,12-07-2025,PRM,Inter Miami CF,2-1,Nashville SC,17,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1441/02,1441,https://www.messistats.com/en/goals
+870,09-07-2025,PRM,New England Revolution,1-2,Inter Miami CF,38,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1440/02,1440,https://www.messistats.com/en/goals
+869,09-07-2025,PRM,New England Revolution,1-2,Inter Miami CF,27,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1440/02,1440,https://www.messistats.com/en/goals
+868,05-07-2025,PRM,CF Montreal,1-4,Inter Miami CF,62,1-4,Solo run,Left foot,10,https://www.messistats.com/en/detail/1438/02,1438,https://www.messistats.com/en/goals
+867,05-07-2025,PRM,CF Montreal,1-4,Inter Miami CF,40,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1438/02,1438,https://www.messistats.com/en/goals
+866,19-06-2025,WCT,Inter Miami CF,2-1,FC Porto,54,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1434/02,1434,https://www.messistats.com/en/goals
+865,31-05-2025,PRM,Inter Miami CF,5-1,Columbus Crew,24,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1432/02,1432,https://www.messistats.com/en/goals
+864,31-05-2025,PRM,Inter Miami CF,5-1,Columbus Crew,15,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1432/02,1432,https://www.messistats.com/en/goals
+863,28-05-2025,PRM,Inter Miami CF,4-2,CF Montreal,87,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1431/02,1431,https://www.messistats.com/en/goals
+862,28-05-2025,PRM,Inter Miami CF,4-2,CF Montreal,27,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1431/02,1431,https://www.messistats.com/en/goals
+861,24-05-2025,PRM,Philadelphia Union,3-3,Inter Miami CF,87,3-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/1427/02,1427,https://www.messistats.com/en/goals
+860,10-05-2025,PRM,Minnesota United FC,4-1,Inter Miami CF,48,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1430/02,1430,https://www.messistats.com/en/goals
+859,03-05-2025,PRM,Inter Miami CF,4-1,New York Red Bulls,67,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1426/02,1426,https://www.messistats.com/en/goals
+858,09-04-2025,NAM,Inter Miami CF,3-1,Los Angeles FC,84,3-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1420/02,1420,https://www.messistats.com/en/goals
+857,09-04-2025,NAM,Inter Miami CF,3-1,Los Angeles FC,35,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1420/02,1420,https://www.messistats.com/en/goals
+856,06-04-2025,PRM,Inter Miami CF,1-1,Toronto FC,45+5,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1419/02,1419,https://www.messistats.com/en/goals
+855,29-03-2025,PRM,Inter Miami CF,2-1,Philadelphia Union,57,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1415/02,1415,https://www.messistats.com/en/goals
+854,16-03-2025,PRM,Atlanta United FC,1-2,Inter Miami CF,20,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1414/02,1414,https://www.messistats.com/en/goals
+853,13-03-2025,NAM,Cavalier F.C.,0-2,Inter Miami CF,90+2,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1413/02,1413,https://www.messistats.com/en/goals
+852,25-02-2025,NAM,Inter Miami CF,3-1,Sporting Kansas City,19,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1409/02,1409,https://www.messistats.com/en/goals
+851,19-02-2025,NAM,Sporting Kansas City,0-1,Inter Miami CF,56,0-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/1407/02,1407,https://www.messistats.com/en/goals
+850,09-11-2024,PRM,Inter Miami CF,2-3,Atlanta United FC,65,2-2,Field goal,Head,10,https://www.messistats.com/en/detail/1390/02,1390,https://www.messistats.com/en/goals
+849,19-10-2024,PRM,Inter Miami CF,6-2,New England Revolution,89,6-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1387/02,1387,https://www.messistats.com/en/goals
+848,19-10-2024,PRM,Inter Miami CF,6-2,New England Revolution,81,5-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1387/02,1387,https://www.messistats.com/en/goals
+847,19-10-2024,PRM,Inter Miami CF,6-2,New England Revolution,78,4-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1387/02,1387,https://www.messistats.com/en/goals
+846,15-10-2024,WCQ,Argentina,6-0,Bolivia,86,6-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1383/02,1383,https://www.messistats.com/en/goals
+845,15-10-2024,WCQ,Argentina,6-0,Bolivia,84,5-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1383/02,1383,https://www.messistats.com/en/goals
+844,15-10-2024,WCQ,Argentina,6-0,Bolivia,19,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1383/02,1383,https://www.messistats.com/en/goals
+843,02-10-2024,PRM,Columbus Crew,2-3,Inter Miami CF,45+5,0-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/1385/02,1385,https://www.messistats.com/en/goals
+842,02-10-2024,PRM,Columbus Crew,2-3,Inter Miami CF,45,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1385/02,1385,https://www.messistats.com/en/goals
+841,29-09-2024,PRM,Inter Miami CF,1-1,Charlotte FC,67,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1378/02,1378,https://www.messistats.com/en/goals
+840,15-09-2024,PRM,Inter Miami CF,3-1,Philadelphia Union,30,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1381/02,1381,https://www.messistats.com/en/goals
+839,15-09-2024,PRM,Inter Miami CF,3-1,Philadelphia Union,26,1-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1381/02,1381,https://www.messistats.com/en/goals
+838,09-07-2024,CPA,Argentina,2-0,Canada,51,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1377/02,1377,https://www.messistats.com/en/goals
+837,14-06-2024,FRN,Guatemala,1-4,Argentina,77,1-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1372/02,1372,https://www.messistats.com/en/goals
+836,14-06-2024,FRN,Guatemala,1-4,Argentina,12,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1372/02,1372,https://www.messistats.com/en/goals
+835,01-06-2024,PRM,Inter Miami CF,3-3,St. Louis City,25,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1370/02,1370,https://www.messistats.com/en/goals
+834,29-05-2024,PRM,Inter Miami CF,1-3,Atlanta United FC,62,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1369/02,1369,https://www.messistats.com/en/goals
+833,04-05-2024,PRM,Inter Miami CF,6-2,New York Red Bulls,50,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1364/02,1364,https://www.messistats.com/en/goals
+832,27-04-2024,PRM,New England Revolution,1-4,Inter Miami CF,67,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1363/02,1363,https://www.messistats.com/en/goals
+831,27-04-2024,PRM,New England Revolution,1-4,Inter Miami CF,32,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1363/02,1363,https://www.messistats.com/en/goals
+830,20-04-2024,PRM,Inter Miami CF,3-1,Nashville SC,81,3-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1362/02,1362,https://www.messistats.com/en/goals
+829,20-04-2024,PRM,Inter Miami CF,3-1,Nashville SC,11,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1362/02,1362,https://www.messistats.com/en/goals
+828,13-04-2024,PRM,Sporting Kansas City,2-3,Inter Miami CF,51,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1361/02,1361,https://www.messistats.com/en/goals
+827,06-04-2024,PRM,Inter Miami CF,2-2,Colorado Rapids,58,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1359/02,1359,https://www.messistats.com/en/goals
+826,13-03-2024,NAM,Inter Miami CF,3-1,Nashville SC,23,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1351/02,1351,https://www.messistats.com/en/goals
+825,07-03-2024,NAM,Nashville SC,2-2,Inter Miami CF,52,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1350/02,1350,https://www.messistats.com/en/goals
+824,02-03-2024,PRM,Inter Miami CF,5-0,Orlando City,62,5-0,Field goal,Head,10,https://www.messistats.com/en/detail/1349/02,1349,https://www.messistats.com/en/goals
+823,02-03-2024,PRM,Inter Miami CF,5-0,Orlando City,57,4-0,Rebound,Chest,10,https://www.messistats.com/en/detail/1349/02,1349,https://www.messistats.com/en/goals
+822,25-02-2024,PRM,Los Angeles Galaxy,1-1,Inter Miami CF,90+2,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1348/02,1348,https://www.messistats.com/en/goals
+821,17-10-2023,WCQ,Peru,0-2,Argentina,42,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1342/02,1342,https://www.messistats.com/en/goals
+820,17-10-2023,WCQ,Peru,0-2,Argentina,32,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1342/02,1342,https://www.messistats.com/en/goals
+819,07-09-2023,WCQ,Argentina,1-0,Ecuador,78,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1326/02,1326,https://www.messistats.com/en/goals
+818,26-08-2023,PRM,New York Red Bulls,0-2,Inter Miami CF,89,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1323/02,1323,https://www.messistats.com/en/goals
+817,20-08-2023,NAM,Nashville SC,1-1,Inter Miami CF,23,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1321/02,1321,https://www.messistats.com/en/goals
+816,15-08-2023,NAM,Philadelphia Union,1-4,Inter Miami CF,20,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1320/02,1320,https://www.messistats.com/en/goals
+815,11-08-2023,NAM,Inter Miami CF,4-0,Charlotte FC,86,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1319/02,1319,https://www.messistats.com/en/goals
+814,06-08-2023,NAM,FC Dallas,4-4,Inter Miami CF,85,4-4,Free kick,Left foot,10,https://www.messistats.com/en/detail/1318/02,1318,https://www.messistats.com/en/goals
+813,06-08-2023,NAM,FC Dallas,4-4,Inter Miami CF,6,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1318/02,1318,https://www.messistats.com/en/goals
+812,02-08-2023,NAM,Inter Miami CF,3-1,Orlando City,72,3-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/1317/02,1317,https://www.messistats.com/en/goals
+811,02-08-2023,NAM,Inter Miami CF,3-1,Orlando City,7,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1317/02,1317,https://www.messistats.com/en/goals
+810,25-07-2023,NAM,Inter Miami CF,4-0,Atlanta United FC,22,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1316/02,1316,https://www.messistats.com/en/goals
+809,25-07-2023,NAM,Inter Miami CF,4-0,Atlanta United FC,8,1-0,Rebound,Right foot,10,https://www.messistats.com/en/detail/1316/02,1316,https://www.messistats.com/en/goals
+808,22-07-2023,NAM,Cruz Azul,1-2,Inter Miami CF,90+4,1-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/1315/02,1315,https://www.messistats.com/en/goals
+807,15-06-2023,FRN,Argentina,2-0,Australia,2,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1313/02,1313,https://www.messistats.com/en/goals
+806,27-05-2023,PRM,RC Strasbourg Alsace,1-1,Paris Saint-Germain,59,0-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1306/02,1306,https://www.messistats.com/en/goals
+805,15-04-2023,PRM,Paris Saint-Germain,3-1,RC Lens,40,3-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/1303/02,1303,https://www.messistats.com/en/goals
+804,08-04-2023,PRM,OGC Nice,0-2,Paris Saint-Germain,26,0-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1304/02,1304,https://www.messistats.com/en/goals
+803,28-03-2023,FRN,Argentina,7-0,Curaçao,37,5-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1302/02,1302,https://www.messistats.com/en/goals
+802,28-03-2023,FRN,Argentina,7-0,Curaçao,33,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1302/02,1302,https://www.messistats.com/en/goals
+801,28-03-2023,FRN,Argentina,7-0,Curaçao,20,1-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1302/02,1302,https://www.messistats.com/en/goals
+800,24-03-2023,FRN,Argentina,2-0,Panama,89,2-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1301/02,1301,https://www.messistats.com/en/goals
+799,04-03-2023,PRM,Paris Saint-Germain,4-2,FC Nantes,12,1-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/1297/02,1297,https://www.messistats.com/en/goals
+798,26-02-2023,PRM,Olympique Marseille,0-3,Paris Saint-Germain,29,0-2,Field goal,Right foot,30,https://www.messistats.com/en/detail/1296/02,1296,https://www.messistats.com/en/goals
+797,19-02-2023,PRM,Paris Saint-Germain,4-3,Lille OSC,90+4,4-3,Free kick,Left foot,30,https://www.messistats.com/en/detail/1295/02,1295,https://www.messistats.com/en/goals
+796,04-02-2023,PRM,Paris Saint-Germain,2-1,Toulouse FC,58,2-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1287/02,1287,https://www.messistats.com/en/goals
+795,01-02-2023,PRM,Montpellier Hérault SC,1-3,Paris Saint-Germain,72,0-2,Field goal,Left foot,30,https://www.messistats.com/en/detail/1286/02,1286,https://www.messistats.com/en/goals
+794,11-01-2023,PRM,Paris Saint-Germain,2-0,Angers SCO,72,2-0,Field goal,Right foot,30,https://www.messistats.com/en/detail/1283/02,1283,https://www.messistats.com/en/goals
+793,18-12-2022,WCP,Argentina,3-3,France,23,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1280/02,1280,https://www.messistats.com/en/goals
+792,18-12-2022,WCP,Argentina,3-3,France,109,3-2,Rebound,Right foot,10,https://www.messistats.com/en/detail/1280/02,1280,https://www.messistats.com/en/goals
+791,13-12-2022,WCP,Argentina,3-0,Croatia,34,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1279/02,1279,https://www.messistats.com/en/goals
+790,09-12-2022,WCP,Netherlands,2-2,Argentina,73,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/1278/02,1278,https://www.messistats.com/en/goals
+789,03-12-2022,WCP,Argentina,2-1,Australia,35,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1277/02,1277,https://www.messistats.com/en/goals
+788,26-11-2022,WCP,Argentina,2-0,Mexico,64,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1275/02,1275,https://www.messistats.com/en/goals
+787,22-11-2022,WCP,Argentina,1-2,Saudi Arabia,10,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1274/02,1274,https://www.messistats.com/en/goals
+786,16-11-2022,FRN,United Arab Emirates,0-5,Argentina,44,0-4,Field goal,Right foot,10,https://www.messistats.com/en/detail/1273/02,1273,https://www.messistats.com/en/goals
+785,29-10-2022,PRM,Paris Saint-Germain,4-3,ES Troyes AC,55,2-2,Field goal,Left foot,30,https://www.messistats.com/en/detail/1269/02,1269,https://www.messistats.com/en/goals
+784,25-10-2022,EUR,Paris Saint-Germain,7-2,Maccabi Haifa,44,4-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1267/02,1267,https://www.messistats.com/en/goals
+783,25-10-2022,EUR,Paris Saint-Germain,7-2,Maccabi Haifa,19,1-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/1267/02,1267,https://www.messistats.com/en/goals
+782,21-10-2022,PRM,AC Ajaccio,0-3,Paris Saint-Germain,78,0-2,Field goal,Left foot,30,https://www.messistats.com/en/detail/1268/02,1268,https://www.messistats.com/en/goals
+781,05-10-2022,EUR,Benfica,1-1,Paris Saint-Germain,22,0-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1263/02,1263,https://www.messistats.com/en/goals
+780,01-10-2022,PRM,Paris Saint-Germain,2-1,OGC Nice,29,1-0,Free kick,Left foot,30,https://www.messistats.com/en/detail/1262/02,1262,https://www.messistats.com/en/goals
+779,27-09-2022,FRN,Argentina,3-0,Jamaica,89,3-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1261/02,1261,https://www.messistats.com/en/goals
+778,27-09-2022,FRN,Argentina,3-0,Jamaica,87,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1261/02,1261,https://www.messistats.com/en/goals
+777,23-09-2022,FRN,Argentina,3-0,Honduras,69,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1260/02,1260,https://www.messistats.com/en/goals
+776,23-09-2022,FRN,Argentina,3-0,Honduras,45+2,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1260/02,1260,https://www.messistats.com/en/goals
+775,18-09-2022,PRM,Olympique Lyonnais,0-1,Paris Saint-Germain,5,0-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1259/02,1259,https://www.messistats.com/en/goals
+774,14-09-2022,EUR,Maccabi Haifa,1-3,Paris Saint-Germain,37,1-1,Rebound,Left foot,30,https://www.messistats.com/en/detail/1258/02,1258,https://www.messistats.com/en/goals
+773,21-08-2022,PRM,Lille OSC,1-7,Paris Saint-Germain,28,0-2,Field goal,Right foot,30,https://www.messistats.com/en/detail/1252/02,1252,https://www.messistats.com/en/goals
+772,06-08-2022,PRM,Clermont Foot 63,0-5,Paris Saint-Germain,86,0-5,Field goal,Left foot,30,https://www.messistats.com/en/detail/1250/02,1250,https://www.messistats.com/en/goals
+771,06-08-2022,PRM,Clermont Foot 63,0-5,Paris Saint-Germain,80,0-4,Field goal,Left foot,30,https://www.messistats.com/en/detail/1250/02,1250,https://www.messistats.com/en/goals
+770,31-07-2022,SUP,Paris Saint-Germain,4-0,FC Nantes,22,1-0,Field goal,Right foot,30,https://www.messistats.com/en/detail/1249/02,1249,https://www.messistats.com/en/goals
+769,05-06-2022,FRN,Argentina,5-0,Estonia,76,5-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1245/02,1245,https://www.messistats.com/en/goals
+768,05-06-2022,FRN,Argentina,5-0,Estonia,71,4-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1245/02,1245,https://www.messistats.com/en/goals
+767,05-06-2022,FRN,Argentina,5-0,Estonia,47,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1245/02,1245,https://www.messistats.com/en/goals
+766,05-06-2022,FRN,Argentina,5-0,Estonia,45,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1245/02,1245,https://www.messistats.com/en/goals
+765,05-06-2022,FRN,Argentina,5-0,Estonia,8,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1245/02,1245,https://www.messistats.com/en/goals
+764,14-05-2022,PRM,Montpellier Hérault SC,0-4,Paris Saint-Germain,20,0-2,Field goal,Left foot,30,https://www.messistats.com/en/detail/1247/02,1247,https://www.messistats.com/en/goals
+763,14-05-2022,PRM,Montpellier Hérault SC,0-4,Paris Saint-Germain,6,0-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1247/02,1247,https://www.messistats.com/en/goals
+762,23-04-2022,PRM,Paris Saint-Germain,1-1,RC Lens,68,1-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/1236/02,1236,https://www.messistats.com/en/goals
+761,03-04-2022,PRM,Paris Saint-Germain,5-1,FC Lorient,73,4-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1232/02,1232,https://www.messistats.com/en/goals
+760,26-03-2022,WCQ,Argentina,3-0,Venezuela,82,3-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1229/02,1229,https://www.messistats.com/en/goals
+759,06-02-2022,PRM,Lille OSC,1-5,Paris Saint-Germain,38,1-3,Field goal,Left foot,30,https://www.messistats.com/en/detail/1217/02,1217,https://www.messistats.com/en/goals
+758,07-12-2021,EUR,Paris Saint-Germain,4-1,Club Brugge,76,4-1,Penalty,Left foot,30,https://www.messistats.com/en/detail/1213/02,1213,https://www.messistats.com/en/goals
+757,07-12-2021,EUR,Paris Saint-Germain,4-1,Club Brugge,38,3-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/1213/02,1213,https://www.messistats.com/en/goals
+756,20-11-2021,PRM,Paris Saint-Germain,3-1,FC Nantes,87,3-1,Field goal,Left foot,30,https://www.messistats.com/en/detail/1208/02,1208,https://www.messistats.com/en/goals
+755,19-10-2021,EUR,Paris Saint-Germain,3-2,RB Leipzig,74,3-2,Penalty,Left foot,30,https://www.messistats.com/en/detail/1203/02,1203,https://www.messistats.com/en/goals
+754,19-10-2021,EUR,Paris Saint-Germain,3-2,RB Leipzig,67,2-2,Rebound,Left foot,30,https://www.messistats.com/en/detail/1203/02,1203,https://www.messistats.com/en/goals
+753,10-10-2021,WCQ,Argentina,3-0,Uruguay,38,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1200/02,1200,https://www.messistats.com/en/goals
+752,28-09-2021,EUR,Paris Saint-Germain,2-0,Manchester City,74,2-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/1197/02,1197,https://www.messistats.com/en/goals
+751,09-09-2021,WCQ,Argentina,3-0,Bolivia,88,3-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1192/02,1192,https://www.messistats.com/en/goals
+750,09-09-2021,WCQ,Argentina,3-0,Bolivia,64,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1192/02,1192,https://www.messistats.com/en/goals
+749,09-09-2021,WCQ,Argentina,3-0,Bolivia,14,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1192/02,1192,https://www.messistats.com/en/goals
+748,03-07-2021,CPA,Argentina,3-0,Ecuador,90+3,3-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1183/02,1183,https://www.messistats.com/en/goals
+747,28-06-2021,CPA,Bolivia,1-4,Argentina,42,0-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1180/02,1180,https://www.messistats.com/en/goals
+746,28-06-2021,CPA,Bolivia,1-4,Argentina,33,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/1180/02,1180,https://www.messistats.com/en/goals
+745,14-06-2021,CPA,Argentina,1-1,Chile,33,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1177/02,1177,https://www.messistats.com/en/goals
+744,04-06-2021,WCQ,Argentina,1-1,Chile,23,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1175/02,1175,https://www.messistats.com/en/goals
+743,16-05-2021,PRM,FC Barcelona,1-2,Celta de Vigo,28,1-0,Field goal,Head,10,https://www.messistats.com/en/detail/1174/02,1174,https://www.messistats.com/en/goals
+742,11-05-2021,PRM,Levante,3-3,FC Barcelona,25,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1173/02,1173,https://www.messistats.com/en/goals
+741,02-05-2021,PRM,Valencia,2-3,FC Barcelona,69,1-3,Free kick,Left foot,10,https://www.messistats.com/en/detail/1171/02,1171,https://www.messistats.com/en/goals
+740,02-05-2021,PRM,Valencia,2-3,FC Barcelona,57,1-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/1171/02,1171,https://www.messistats.com/en/goals
+739,29-04-2021,PRM,FC Barcelona,1-2,Granada,23,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1170/02,1170,https://www.messistats.com/en/goals
+738,22-04-2021,PRM,FC Barcelona,5-2,Getafe,33,3-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/1169/02,1169,https://www.messistats.com/en/goals
+737,22-04-2021,PRM,FC Barcelona,5-2,Getafe,8,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1169/02,1169,https://www.messistats.com/en/goals
+736,17-04-2021,CUP,Athletic de Bilbao,0-4,FC Barcelona,72,0-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1168/02,1168,https://www.messistats.com/en/goals
+735,17-04-2021,CUP,Athletic de Bilbao,0-4,FC Barcelona,68,0-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1168/02,1168,https://www.messistats.com/en/goals
+734,21-03-2021,PRM,Real Sociedad,1-6,FC Barcelona,89,1-6,Field goal,Left foot,10,https://www.messistats.com/en/detail/1165/02,1165,https://www.messistats.com/en/goals
+733,21-03-2021,PRM,Real Sociedad,1-6,FC Barcelona,57,0-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1165/02,1165,https://www.messistats.com/en/goals
+732,15-03-2021,PRM,FC Barcelona,4-1,Huesca,90,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1164/02,1164,https://www.messistats.com/en/goals
+731,15-03-2021,PRM,FC Barcelona,4-1,Huesca,13,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1164/02,1164,https://www.messistats.com/en/goals
+730,10-03-2021,EUR,Paris Saint-Germain,1-1,FC Barcelona,37,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1163/02,1163,https://www.messistats.com/en/goals
+729,27-02-2021,PRM,Sevilla,0-2,FC Barcelona,85,0-2,Rebound,Right foot,10,https://www.messistats.com/en/detail/1160/02,1160,https://www.messistats.com/en/goals
+728,24-02-2021,PRM,FC Barcelona,3-0,Elche,68,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1159/02,1159,https://www.messistats.com/en/goals
+727,24-02-2021,PRM,FC Barcelona,3-0,Elche,48,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1159/02,1159,https://www.messistats.com/en/goals
+726,21-02-2021,PRM,FC Barcelona,1-1,Cádiz,32,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1158/02,1158,https://www.messistats.com/en/goals
+725,16-02-2021,EUR,FC Barcelona,1-4,Paris Saint-Germain,28,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1157/02,1157,https://www.messistats.com/en/goals
+724,13-02-2021,PRM,FC Barcelona,5-1,Alavés,75,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1156/02,1156,https://www.messistats.com/en/goals
+723,13-02-2021,PRM,FC Barcelona,5-1,Alavés,45+1,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1156/02,1156,https://www.messistats.com/en/goals
+722,07-02-2021,PRM,Real Betis,2-3,FC Barcelona,60,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1154/02,1154,https://www.messistats.com/en/goals
+721,31-01-2021,PRM,FC Barcelona,2-1,Athletic de Bilbao,20,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1152/02,1152,https://www.messistats.com/en/goals
+720,27-01-2021,CUP,Rayo Vallecano,1-2,FC Barcelona,70,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1151/02,1151,https://www.messistats.com/en/goals
+719,09-01-2021,PRM,Granada,0-4,FC Barcelona,42,0-3,Free kick,Left foot,10,https://www.messistats.com/en/detail/1146/02,1146,https://www.messistats.com/en/goals
+718,09-01-2021,PRM,Granada,0-4,FC Barcelona,35,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1146/02,1146,https://www.messistats.com/en/goals
+717,06-01-2021,PRM,Athletic de Bilbao,2-3,FC Barcelona,62,1-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1145/02,1145,https://www.messistats.com/en/goals
+716,06-01-2021,PRM,Athletic de Bilbao,2-3,FC Barcelona,38,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1145/02,1145,https://www.messistats.com/en/goals
+715,22-12-2020,PRM,Real Valladolid,0-3,FC Barcelona,65,0-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1142/02,1142,https://www.messistats.com/en/goals
+714,19-12-2020,PRM,FC Barcelona,2-2,Valencia,45+4,1-1,Field goal,Head,10,https://www.messistats.com/en/detail/1141/02,1141,https://www.messistats.com/en/goals
+713,13-12-2020,PRM,FC Barcelona,1-0,Levante,76,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1139/02,1139,https://www.messistats.com/en/goals
+712,29-11-2020,PRM,FC Barcelona,4-0,Osasuna,73,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1135/02,1135,https://www.messistats.com/en/goals
+711,07-11-2020,PRM,FC Barcelona,5-2,Real Betis,82,4-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1130/02,1130,https://www.messistats.com/en/goals
+710,07-11-2020,PRM,FC Barcelona,5-2,Real Betis,61,3-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1130/02,1130,https://www.messistats.com/en/goals
+709,04-11-2020,EUR,FC Barcelona,2-1,Dynamo Kyiv,5,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1129/02,1129,https://www.messistats.com/en/goals
+708,28-10-2020,EUR,Juventus,0-2,FC Barcelona,90+1,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/1127/02,1127,https://www.messistats.com/en/goals
+707,20-10-2020,EUR,FC Barcelona,5-1,Ferencváros,27,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1125/02,1125,https://www.messistats.com/en/goals
+706,09-10-2020,WCQ,Argentina,1-0,Ecuador,13,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1122/02,1122,https://www.messistats.com/en/goals
+705,27-09-2020,PRM,FC Barcelona,4-0,Villarreal,35,3-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1119/02,1119,https://www.messistats.com/en/goals
+704,08-08-2020,EUR,FC Barcelona,3-1,Napoli,23,2-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1117/02,1117,https://www.messistats.com/en/goals
+703,19-07-2020,PRM,Alavés,0-5,FC Barcelona,75,0-5,Field goal,Left foot,10,https://www.messistats.com/en/detail/1116/02,1116,https://www.messistats.com/en/goals
+702,19-07-2020,PRM,Alavés,0-5,FC Barcelona,34,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1116/02,1116,https://www.messistats.com/en/goals
+701,16-07-2020,PRM,FC Barcelona,1-2,Osasuna,62,1-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1115/02,1115,https://www.messistats.com/en/goals
+700,30-06-2020,PRM,FC Barcelona,2-2,Atlético Madrid,50,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1111/02,1111,https://www.messistats.com/en/goals
+699,16-06-2020,PRM,FC Barcelona,2-0,Leganés,69,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1107/02,1107,https://www.messistats.com/en/goals
+698,13-06-2020,PRM,Real Mallorca,0-4,FC Barcelona,90+3,0-4,Field goal,Right foot,10,https://www.messistats.com/en/detail/1106/02,1106,https://www.messistats.com/en/goals
+697,07-03-2020,PRM,FC Barcelona,1-0,Real Sociedad,81,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1105/02,1105,https://www.messistats.com/en/goals
+696,22-02-2020,PRM,FC Barcelona,5-0,Eibar,87,4-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1102/02,1102,https://www.messistats.com/en/goals
+695,22-02-2020,PRM,FC Barcelona,5-0,Eibar,40,3-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1102/02,1102,https://www.messistats.com/en/goals
+694,22-02-2020,PRM,FC Barcelona,5-0,Eibar,37,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1102/02,1102,https://www.messistats.com/en/goals
+693,22-02-2020,PRM,FC Barcelona,5-0,Eibar,14,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1102/02,1102,https://www.messistats.com/en/goals
+692,30-01-2020,CUP,FC Barcelona,5-0,Leganés,89,5-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1097/02,1097,https://www.messistats.com/en/goals
+691,30-01-2020,CUP,FC Barcelona,5-0,Leganés,59,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1097/02,1097,https://www.messistats.com/en/goals
+690,19-01-2020,PRM,FC Barcelona,1-0,Granada,76,1-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1094/02,1094,https://www.messistats.com/en/goals
+689,09-01-2020,SUP,FC Barcelona,2-3,Atlético Madrid,51,1-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/1093/02,1093,https://www.messistats.com/en/goals
+688,21-12-2019,PRM,FC Barcelona,4-1,Alavés,69,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1091/02,1091,https://www.messistats.com/en/goals
+687,07-12-2019,PRM,FC Barcelona,5-2,Real Mallorca,83,5-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1087/02,1087,https://www.messistats.com/en/goals
+686,07-12-2019,PRM,FC Barcelona,5-2,Real Mallorca,41,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1087/02,1087,https://www.messistats.com/en/goals
+685,07-12-2019,PRM,FC Barcelona,5-2,Real Mallorca,17,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1087/02,1087,https://www.messistats.com/en/goals
+684,01-12-2019,PRM,Atlético Madrid,0-1,FC Barcelona,86,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1086/02,1086,https://www.messistats.com/en/goals
+683,27-11-2019,EUR,FC Barcelona,3-1,Borussia Dortmund,33,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1085/02,1085,https://www.messistats.com/en/goals
+682,18-11-2019,FRN,Argentina,2-2,Uruguay,90+2,2-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/1083/02,1083,https://www.messistats.com/en/goals
+681,15-11-2019,FRN,Brazil,0-1,Argentina,13,0-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/1082/02,1082,https://www.messistats.com/en/goals
+680,09-11-2019,PRM,FC Barcelona,4-1,Celta de Vigo,48,3-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1081/02,1081,https://www.messistats.com/en/goals
+679,09-11-2019,PRM,FC Barcelona,4-1,Celta de Vigo,45,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1081/02,1081,https://www.messistats.com/en/goals
+678,09-11-2019,PRM,FC Barcelona,4-1,Celta de Vigo,23,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1081/02,1081,https://www.messistats.com/en/goals
+677,02-11-2019,PRM,Levante,3-1,FC Barcelona,38,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1079/02,1079,https://www.messistats.com/en/goals
+676,29-10-2019,PRM,FC Barcelona,5-1,Real Valladolid,75,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1078/02,1078,https://www.messistats.com/en/goals
+675,29-10-2019,PRM,FC Barcelona,5-1,Real Valladolid,34,3-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1078/02,1078,https://www.messistats.com/en/goals
+674,23-10-2019,EUR,Slavia Prague,1-2,FC Barcelona,3,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1077/02,1077,https://www.messistats.com/en/goals
+673,19-10-2019,PRM,Eibar,0-3,FC Barcelona,58,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1076/02,1076,https://www.messistats.com/en/goals
+672,06-10-2019,PRM,FC Barcelona,4-0,Sevilla,78,4-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1073/02,1073,https://www.messistats.com/en/goals
+671,19-06-2019,CPA,Argentina,1-1,Paraguay,57,1-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1061/02,1061,https://www.messistats.com/en/goals
+670,08-06-2019,FRN,Argentina,5-1,Nicaragua,38,2-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1059/02,1059,https://www.messistats.com/en/goals
+669,08-06-2019,FRN,Argentina,5-1,Nicaragua,37,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1059/02,1059,https://www.messistats.com/en/goals
+668,25-05-2019,CUP,FC Barcelona,1-2,Valencia,73,1-2,Rebound,Left foot,10,https://www.messistats.com/en/detail/1058/02,1058,https://www.messistats.com/en/goals
+667,19-05-2019,PRM,Eibar,2-2,FC Barcelona,32,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1057/02,1057,https://www.messistats.com/en/goals
+666,19-05-2019,PRM,Eibar,2-2,FC Barcelona,31,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1057/02,1057,https://www.messistats.com/en/goals
+665,01-05-2019,EUR,FC Barcelona,3-0,Liverpool,82,3-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1053/02,1053,https://www.messistats.com/en/goals
+664,01-05-2019,EUR,FC Barcelona,3-0,Liverpool,75,2-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/1053/02,1053,https://www.messistats.com/en/goals
+663,27-04-2019,PRM,FC Barcelona,1-0,Levante,62,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1052/02,1052,https://www.messistats.com/en/goals
+662,16-04-2019,EUR,FC Barcelona,3-0,Manchester United,20,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1048/02,1048,https://www.messistats.com/en/goals
+661,16-04-2019,EUR,FC Barcelona,3-0,Manchester United,16,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1048/02,1048,https://www.messistats.com/en/goals
+660,06-04-2019,PRM,FC Barcelona,2-0,Atlético Madrid,87,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1046/02,1046,https://www.messistats.com/en/goals
+659,02-04-2019,PRM,Villarreal,4-4,FC Barcelona,90+1,4-3,Free kick,Left foot,10,https://www.messistats.com/en/detail/1045/02,1045,https://www.messistats.com/en/goals
+658,30-03-2019,PRM,FC Barcelona,2-0,Espanyol,89,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1043/02,1043,https://www.messistats.com/en/goals
+657,30-03-2019,PRM,FC Barcelona,2-0,Espanyol,71,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1043/02,1043,https://www.messistats.com/en/goals
+656,17-03-2019,PRM,Real Betis,1-4,FC Barcelona,85,1-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1041/02,1041,https://www.messistats.com/en/goals
+655,17-03-2019,PRM,Real Betis,1-4,FC Barcelona,45+2,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1041/02,1041,https://www.messistats.com/en/goals
+654,17-03-2019,PRM,Real Betis,1-4,FC Barcelona,18,0-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1041/02,1041,https://www.messistats.com/en/goals
+653,13-03-2019,EUR,FC Barcelona,5-1,Olympique Lyonnais,78,3-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/1040/02,1040,https://www.messistats.com/en/goals
+652,13-03-2019,EUR,FC Barcelona,5-1,Olympique Lyonnais,18,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1040/02,1040,https://www.messistats.com/en/goals
+651,09-03-2019,PRM,FC Barcelona,3-1,Rayo Vallecano,51,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/1039/02,1039,https://www.messistats.com/en/goals
+650,23-02-2019,PRM,Sevilla,2-4,FC Barcelona,85,2-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1036/02,1036,https://www.messistats.com/en/goals
+649,23-02-2019,PRM,Sevilla,2-4,FC Barcelona,67,2-2,Field goal,Right foot,10,https://www.messistats.com/en/detail/1036/02,1036,https://www.messistats.com/en/goals
+648,23-02-2019,PRM,Sevilla,2-4,FC Barcelona,26,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1036/02,1036,https://www.messistats.com/en/goals
+647,16-02-2019,PRM,FC Barcelona,1-0,Real Valladolid,43,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/1034/02,1034,https://www.messistats.com/en/goals
+646,02-02-2019,PRM,FC Barcelona,2-2,Valencia,64,2-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1031/02,1031,https://www.messistats.com/en/goals
+645,02-02-2019,PRM,FC Barcelona,2-2,Valencia,39,1-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/1031/02,1031,https://www.messistats.com/en/goals
+644,30-01-2019,CUP,FC Barcelona,6-1,Sevilla,90+2,6-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1030/02,1030,https://www.messistats.com/en/goals
+643,27-01-2019,PRM,Girona,0-2,FC Barcelona,68,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/1029/02,1029,https://www.messistats.com/en/goals
+642,20-01-2019,PRM,FC Barcelona,3-1,Leganés,90+2,3-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/1027/02,1027,https://www.messistats.com/en/goals
+641,17-01-2019,CUP,FC Barcelona,3-0,Levante,54,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1026/02,1026,https://www.messistats.com/en/goals
+640,13-01-2019,PRM,FC Barcelona,3-0,Eibar,53,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1024/02,1024,https://www.messistats.com/en/goals
+639,06-01-2019,PRM,Getafe,1-2,FC Barcelona,20,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1023/02,1023,https://www.messistats.com/en/goals
+638,22-12-2018,PRM,FC Barcelona,2-0,Celta de Vigo,45,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1022/02,1022,https://www.messistats.com/en/goals
+637,16-12-2018,PRM,Levante,0-5,FC Barcelona,60,0-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1021/02,1021,https://www.messistats.com/en/goals
+636,16-12-2018,PRM,Levante,0-5,FC Barcelona,47,0-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1021/02,1021,https://www.messistats.com/en/goals
+635,16-12-2018,PRM,Levante,0-5,FC Barcelona,43,0-2,Field goal,Right foot,10,https://www.messistats.com/en/detail/1021/02,1021,https://www.messistats.com/en/goals
+634,08-12-2018,PRM,Espanyol,0-4,FC Barcelona,65,0-4,Free kick,Left foot,10,https://www.messistats.com/en/detail/1019/02,1019,https://www.messistats.com/en/goals
+633,08-12-2018,PRM,Espanyol,0-4,FC Barcelona,18,0-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/1019/02,1019,https://www.messistats.com/en/goals
+632,28-11-2018,EUR,PSV Eindhoven,1-2,FC Barcelona,61,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1017/02,1017,https://www.messistats.com/en/goals
+631,11-11-2018,PRM,FC Barcelona,3-4,Real Betis,90+2,3-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1010/02,1010,https://www.messistats.com/en/goals
+630,11-11-2018,PRM,FC Barcelona,3-4,Real Betis,68,1-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/1010/02,1010,https://www.messistats.com/en/goals
+629,20-10-2018,PRM,FC Barcelona,4-2,Sevilla,12,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1009/02,1009,https://www.messistats.com/en/goals
+628,07-10-2018,PRM,Valencia,1-1,FC Barcelona,23,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/1008/02,1008,https://www.messistats.com/en/goals
+627,03-10-2018,EUR,Tottenham Hotspur F.C.,2-4,FC Barcelona,90,2-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/1007/02,1007,https://www.messistats.com/en/goals
+626,03-10-2018,EUR,Tottenham Hotspur F.C.,2-4,FC Barcelona,56,1-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/1007/02,1007,https://www.messistats.com/en/goals
+625,23-09-2018,PRM,FC Barcelona,2-2,Girona,19,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1004/02,1004,https://www.messistats.com/en/goals
+624,18-09-2018,EUR,FC Barcelona,4-0,PSV Eindhoven,87,4-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/1003/02,1003,https://www.messistats.com/en/goals
+623,18-09-2018,EUR,FC Barcelona,4-0,PSV Eindhoven,77,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/1003/02,1003,https://www.messistats.com/en/goals
+622,18-09-2018,EUR,FC Barcelona,4-0,PSV Eindhoven,32,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/1003/02,1003,https://www.messistats.com/en/goals
+621,02-09-2018,PRM,FC Barcelona,8-2,Huesca,61,6-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/999/02,999,https://www.messistats.com/en/goals
+620,02-09-2018,PRM,FC Barcelona,8-2,Huesca,16,1-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/999/02,999,https://www.messistats.com/en/goals
+619,18-08-2018,PRM,FC Barcelona,3-0,Alavés,90+2,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/997/02,997,https://www.messistats.com/en/goals
+618,18-08-2018,PRM,FC Barcelona,3-0,Alavés,64,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/997/02,997,https://www.messistats.com/en/goals
+617,26-06-2018,WCP,Nigeria,1-2,Argentina,14,0-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/994/02,994,https://www.messistats.com/en/goals
+616,29-05-2018,FRN,Argentina,4-0,Haiti,66,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/991/02,991,https://www.messistats.com/en/goals
+615,29-05-2018,FRN,Argentina,4-0,Haiti,58,2-0,Rebound,Right foot,10,https://www.messistats.com/en/detail/991/02,991,https://www.messistats.com/en/goals
+614,29-05-2018,FRN,Argentina,4-0,Haiti,17,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/991/02,991,https://www.messistats.com/en/goals
+613,09-05-2018,PRM,FC Barcelona,5-1,Villarreal,45,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/988/02,988,https://www.messistats.com/en/goals
+612,06-05-2018,PRM,FC Barcelona,2-2,Real Madrid,52,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/987/02,987,https://www.messistats.com/en/goals
+611,29-04-2018,PRM,Deportivo La Coruña,2-4,FC Barcelona,85,2-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/986/02,986,https://www.messistats.com/en/goals
+610,29-04-2018,PRM,Deportivo La Coruña,2-4,FC Barcelona,82,2-3,Field goal,Right foot,10,https://www.messistats.com/en/detail/986/02,986,https://www.messistats.com/en/goals
+609,29-04-2018,PRM,Deportivo La Coruña,2-4,FC Barcelona,38,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/986/02,986,https://www.messistats.com/en/goals
+608,21-04-2018,CUP,Sevilla,0-5,FC Barcelona,31,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/985/02,985,https://www.messistats.com/en/goals
+607,07-04-2018,PRM,FC Barcelona,3-1,Leganés,87,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/981/02,981,https://www.messistats.com/en/goals
+606,07-04-2018,PRM,FC Barcelona,3-1,Leganés,32,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/981/02,981,https://www.messistats.com/en/goals
+605,07-04-2018,PRM,FC Barcelona,3-1,Leganés,27,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/981/02,981,https://www.messistats.com/en/goals
+604,31-03-2018,PRM,Sevilla,2-2,FC Barcelona,89,2-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/979/02,979,https://www.messistats.com/en/goals
+603,18-03-2018,PRM,FC Barcelona,2-0,Athletic de Bilbao,30,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/976/02,976,https://www.messistats.com/en/goals
+602,14-03-2018,EUR,FC Barcelona,3-0,Chelsea,63,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/975/02,975,https://www.messistats.com/en/goals
+601,14-03-2018,EUR,FC Barcelona,3-0,Chelsea,3,1-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/975/02,975,https://www.messistats.com/en/goals
+600,04-03-2018,PRM,FC Barcelona,1-0,Atlético Madrid,26,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/973/02,973,https://www.messistats.com/en/goals
+599,01-03-2018,PRM,Las Palmas,1-1,FC Barcelona,21,0-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/972/02,972,https://www.messistats.com/en/goals
+598,24-02-2018,PRM,FC Barcelona,6-1,Girona,36,3-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/971/02,971,https://www.messistats.com/en/goals
+597,24-02-2018,PRM,FC Barcelona,6-1,Girona,30,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/971/02,971,https://www.messistats.com/en/goals
+596,20-02-2018,EUR,Chelsea,1-1,FC Barcelona,75,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/970/02,970,https://www.messistats.com/en/goals
+595,28-01-2018,PRM,FC Barcelona,2-1,Alavés,84,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/964/02,964,https://www.messistats.com/en/goals
+594,25-01-2018,CUP,FC Barcelona,2-0,Espanyol,25,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/963/02,963,https://www.messistats.com/en/goals
+593,21-01-2018,PRM,Real Betis,0-5,FC Barcelona,80,0-4,Solo run,Left foot,10,https://www.messistats.com/en/detail/962/02,962,https://www.messistats.com/en/goals
+592,21-01-2018,PRM,Real Betis,0-5,FC Barcelona,64,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/962/02,962,https://www.messistats.com/en/goals
+591,14-01-2018,PRM,Real Sociedad,2-4,FC Barcelona,85,2-4,Free kick,Left foot,10,https://www.messistats.com/en/detail/960/02,960,https://www.messistats.com/en/goals
+590,11-01-2018,CUP,FC Barcelona,5-0,Celta de Vigo,15,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/959/02,959,https://www.messistats.com/en/goals
+589,11-01-2018,CUP,FC Barcelona,5-0,Celta de Vigo,13,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/959/02,959,https://www.messistats.com/en/goals
+588,07-01-2018,PRM,FC Barcelona,3-0,Levante,12,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/958/02,958,https://www.messistats.com/en/goals
+587,23-12-2017,PRM,Real Madrid,0-3,FC Barcelona,64,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/956/02,956,https://www.messistats.com/en/goals
+586,10-12-2017,PRM,Villarreal,0-2,FC Barcelona,83,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/954/02,954,https://www.messistats.com/en/goals
+585,02-12-2017,PRM,FC Barcelona,2-2,Celta de Vigo,22,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/952/02,952,https://www.messistats.com/en/goals
+584,28-10-2017,PRM,Athletic de Bilbao,0-2,FC Barcelona,36,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/943/02,943,https://www.messistats.com/en/goals
+583,18-10-2017,EUR,FC Barcelona,3-1,Olympiacos,61,2-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/940/02,940,https://www.messistats.com/en/goals
+582,10-10-2017,WCQ,Ecuador,1-3,Argentina,63,1-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/938/02,938,https://www.messistats.com/en/goals
+581,10-10-2017,WCQ,Ecuador,1-3,Argentina,20,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/938/02,938,https://www.messistats.com/en/goals
+580,10-10-2017,WCQ,Ecuador,1-3,Argentina,12,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/938/02,938,https://www.messistats.com/en/goals
+579,01-10-2017,PRM,FC Barcelona,3-0,Las Palmas,77,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/936/02,936,https://www.messistats.com/en/goals
+578,01-10-2017,PRM,FC Barcelona,3-0,Las Palmas,71,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/936/02,936,https://www.messistats.com/en/goals
+577,19-09-2017,PRM,FC Barcelona,6-1,Eibar,87,6-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/933/02,933,https://www.messistats.com/en/goals
+576,19-09-2017,PRM,FC Barcelona,6-1,Eibar,62,5-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/933/02,933,https://www.messistats.com/en/goals
+575,19-09-2017,PRM,FC Barcelona,6-1,Eibar,59,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/933/02,933,https://www.messistats.com/en/goals
+574,19-09-2017,PRM,FC Barcelona,6-1,Eibar,20,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/933/02,933,https://www.messistats.com/en/goals
+573,12-09-2017,EUR,FC Barcelona,3-0,Juventus,69,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/930/02,930,https://www.messistats.com/en/goals
+572,12-09-2017,EUR,FC Barcelona,3-0,Juventus,45,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/930/02,930,https://www.messistats.com/en/goals
+571,09-09-2017,PRM,FC Barcelona,5-0,Espanyol,67,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/929/02,929,https://www.messistats.com/en/goals
+570,09-09-2017,PRM,FC Barcelona,5-0,Espanyol,35,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/929/02,929,https://www.messistats.com/en/goals
+569,09-09-2017,PRM,FC Barcelona,5-0,Espanyol,26,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/929/02,929,https://www.messistats.com/en/goals
+568,26-08-2017,PRM,Alavés,0-2,FC Barcelona,66,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/926/02,926,https://www.messistats.com/en/goals
+567,26-08-2017,PRM,Alavés,0-2,FC Barcelona,55,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/926/02,926,https://www.messistats.com/en/goals
+566,13-08-2017,SUP,FC Barcelona,1-3,Real Madrid,76,1-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/923/02,923,https://www.messistats.com/en/goals
+565,27-05-2017,CUP,FC Barcelona,3-1,Alavés,30,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/920/02,920,https://www.messistats.com/en/goals
+564,21-05-2017,PRM,FC Barcelona,4-2,Eibar,90+2,4-2,Solo run,Right foot,10,https://www.messistats.com/en/detail/919/02,919,https://www.messistats.com/en/goals
+563,21-05-2017,PRM,FC Barcelona,4-2,Eibar,76,3-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/919/02,919,https://www.messistats.com/en/goals
+562,06-05-2017,PRM,FC Barcelona,4-1,Villarreal,82,4-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/917/02,917,https://www.messistats.com/en/goals
+561,06-05-2017,PRM,FC Barcelona,4-1,Villarreal,45,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/917/02,917,https://www.messistats.com/en/goals
+560,26-04-2017,PRM,FC Barcelona,7-1,Osasuna,61,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/915/02,915,https://www.messistats.com/en/goals
+559,26-04-2017,PRM,FC Barcelona,7-1,Osasuna,12,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/915/02,915,https://www.messistats.com/en/goals
+558,23-04-2017,PRM,Real Madrid,2-3,FC Barcelona,90+2,2-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/914/02,914,https://www.messistats.com/en/goals
+557,23-04-2017,PRM,Real Madrid,2-3,FC Barcelona,33,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/914/02,914,https://www.messistats.com/en/goals
+556,15-04-2017,PRM,FC Barcelona,3-2,Real Sociedad,37,2-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/912/02,912,https://www.messistats.com/en/goals
+555,15-04-2017,PRM,FC Barcelona,3-2,Real Sociedad,17,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/912/02,912,https://www.messistats.com/en/goals
+554,05-04-2017,PRM,FC Barcelona,3-0,Sevilla,33,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/909/02,909,https://www.messistats.com/en/goals
+553,05-04-2017,PRM,FC Barcelona,3-0,Sevilla,28,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/909/02,909,https://www.messistats.com/en/goals
+552,23-03-2017,WCQ,Argentina,1-0,Chile,16,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/906/02,906,https://www.messistats.com/en/goals
+551,19-03-2017,PRM,FC Barcelona,4-2,Valencia,53,3-2,Field goal,Right foot,10,https://www.messistats.com/en/detail/905/02,905,https://www.messistats.com/en/goals
+550,19-03-2017,PRM,FC Barcelona,4-2,Valencia,45,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/905/02,905,https://www.messistats.com/en/goals
+549,08-03-2017,EUR,FC Barcelona,6-1,Paris Saint-Germain,50,3-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/903/02,903,https://www.messistats.com/en/goals
+548,04-03-2017,PRM,FC Barcelona,5-0,Celta de Vigo,64,5-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/902/02,902,https://www.messistats.com/en/goals
+547,04-03-2017,PRM,FC Barcelona,5-0,Celta de Vigo,24,1-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/902/02,902,https://www.messistats.com/en/goals
+546,01-03-2017,PRM,FC Barcelona,6-1,Sporting Gijón,9,1-0,Field goal,Head,10,https://www.messistats.com/en/detail/901/02,901,https://www.messistats.com/en/goals
+545,26-02-2017,PRM,Atlético Madrid,1-2,FC Barcelona,87,1-2,Rebound,Left foot,10,https://www.messistats.com/en/detail/900/02,900,https://www.messistats.com/en/goals
+544,19-02-2017,PRM,FC Barcelona,2-1,Leganés,89,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/899/02,899,https://www.messistats.com/en/goals
+543,19-02-2017,PRM,FC Barcelona,2-1,Leganés,4,1-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/899/02,899,https://www.messistats.com/en/goals
+542,11-02-2017,PRM,Alavés,0-6,FC Barcelona,59,0-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/897/02,897,https://www.messistats.com/en/goals
+541,04-02-2017,PRM,FC Barcelona,3-0,Athletic de Bilbao,40,2-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/895/02,895,https://www.messistats.com/en/goals
+540,01-02-2017,CUP,Atlético Madrid,1-2,FC Barcelona,33,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/894/02,894,https://www.messistats.com/en/goals
+539,26-01-2017,CUP,FC Barcelona,5-2,Real Sociedad,55,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/892/02,892,https://www.messistats.com/en/goals
+538,22-01-2017,PRM,Eibar,0-4,FC Barcelona,50,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/891/02,891,https://www.messistats.com/en/goals
+537,14-01-2017,PRM,FC Barcelona,5-0,Las Palmas,52,2-0,Rebound,Right foot,10,https://www.messistats.com/en/detail/889/02,889,https://www.messistats.com/en/goals
+536,11-01-2017,CUP,FC Barcelona,3-1,Athletic de Bilbao,78,3-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/888/02,888,https://www.messistats.com/en/goals
+535,08-01-2017,PRM,Villarreal,1-1,FC Barcelona,90,1-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/887/02,887,https://www.messistats.com/en/goals
+534,05-01-2017,CUP,Athletic de Bilbao,2-1,FC Barcelona,52,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/886/02,886,https://www.messistats.com/en/goals
+533,18-12-2016,PRM,FC Barcelona,4-1,Espanyol,90,4-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/884/02,884,https://www.messistats.com/en/goals
+532,10-12-2016,PRM,Osasuna,0-3,FC Barcelona,90+2,0-3,Solo run,Left foot,10,https://www.messistats.com/en/detail/883/02,883,https://www.messistats.com/en/goals
+531,10-12-2016,PRM,Osasuna,0-3,FC Barcelona,72,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/883/02,883,https://www.messistats.com/en/goals
+530,06-12-2016,EUR,FC Barcelona,4-0,Borussia Mönchengladbach,16,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/882/02,882,https://www.messistats.com/en/goals
+529,27-11-2016,PRM,Real Sociedad,1-1,FC Barcelona,59,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/879/02,879,https://www.messistats.com/en/goals
+528,23-11-2016,EUR,Celtic,0-2,FC Barcelona,55,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/878/02,878,https://www.messistats.com/en/goals
+527,23-11-2016,EUR,Celtic,0-2,FC Barcelona,24,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/878/02,878,https://www.messistats.com/en/goals
+526,15-11-2016,WCQ,Argentina,3-0,Colombia,10,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/876/02,876,https://www.messistats.com/en/goals
+525,06-11-2016,PRM,Sevilla,1-2,FC Barcelona,43,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/874/02,874,https://www.messistats.com/en/goals
+524,01-11-2016,EUR,Manchester City,3-1,FC Barcelona,21,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/873/02,873,https://www.messistats.com/en/goals
+523,22-10-2016,PRM,Valencia,2-3,FC Barcelona,90+4,2-3,Penalty,Left foot,10,https://www.messistats.com/en/detail/871/02,871,https://www.messistats.com/en/goals
+522,22-10-2016,PRM,Valencia,2-3,FC Barcelona,22,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/871/02,871,https://www.messistats.com/en/goals
+521,19-10-2016,EUR,FC Barcelona,4-0,Manchester City,69,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/870/02,870,https://www.messistats.com/en/goals
+520,19-10-2016,EUR,FC Barcelona,4-0,Manchester City,61,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/870/02,870,https://www.messistats.com/en/goals
+519,19-10-2016,EUR,FC Barcelona,4-0,Manchester City,17,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/870/02,870,https://www.messistats.com/en/goals
+518,15-10-2016,PRM,FC Barcelona,4-0,Deportivo La Coruña,58,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/869/02,869,https://www.messistats.com/en/goals
+517,17-09-2016,PRM,Leganés,1-5,FC Barcelona,55,0-4,Penalty,Left foot,10,https://www.messistats.com/en/detail/862/02,862,https://www.messistats.com/en/goals
+516,17-09-2016,PRM,Leganés,1-5,FC Barcelona,15,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/862/02,862,https://www.messistats.com/en/goals
+515,13-09-2016,EUR,FC Barcelona,7-0,Celtic,60,5-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/861/02,861,https://www.messistats.com/en/goals
+514,13-09-2016,EUR,FC Barcelona,7-0,Celtic,27,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/861/02,861,https://www.messistats.com/en/goals
+513,13-09-2016,EUR,FC Barcelona,7-0,Celtic,3,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/861/02,861,https://www.messistats.com/en/goals
+512,01-09-2016,WCQ,Argentina,1-0,Uruguay,43,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/858/02,858,https://www.messistats.com/en/goals
+511,20-08-2016,PRM,FC Barcelona,6-2,Real Betis,57,5-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/856/02,856,https://www.messistats.com/en/goals
+510,20-08-2016,PRM,FC Barcelona,6-2,Real Betis,37,2-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/856/02,856,https://www.messistats.com/en/goals
+509,17-08-2016,SUP,FC Barcelona,3-0,Sevilla,55,3-0,Field goal,Head,10,https://www.messistats.com/en/detail/855/02,855,https://www.messistats.com/en/goals
+508,21-06-2016,CPA,United States,0-4,Argentina,32,0-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/852/02,852,https://www.messistats.com/en/goals
+507,18-06-2016,CPA,Argentina,4-1,Venezuela,60,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/851/02,851,https://www.messistats.com/en/goals
+506,10-06-2016,CPA,Argentina,5-0,Panama,87,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/849/02,849,https://www.messistats.com/en/goals
+505,10-06-2016,CPA,Argentina,5-0,Panama,78,3-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/849/02,849,https://www.messistats.com/en/goals
+504,10-06-2016,CPA,Argentina,5-0,Panama,68,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/849/02,849,https://www.messistats.com/en/goals
+503,08-05-2016,PRM,FC Barcelona,5-0,Espanyol,8,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/844/02,844,https://www.messistats.com/en/goals
+502,23-04-2016,PRM,FC Barcelona,6-0,Sporting Gijón,12,1-0,Rebound,Head,10,https://www.messistats.com/en/detail/842/02,842,https://www.messistats.com/en/goals
+501,20-04-2016,PRM,Deportivo La Coruña,0-8,FC Barcelona,73,0-6,Field goal,Left foot,10,https://www.messistats.com/en/detail/841/02,841,https://www.messistats.com/en/goals
+500,17-04-2016,PRM,FC Barcelona,1-2,Valencia,63,1-2,Field goal,Right foot,10,https://www.messistats.com/en/detail/840/02,840,https://www.messistats.com/en/goals
+499,29-03-2016,WCQ,Argentina,2-0,Bolivia,30,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/835/02,835,https://www.messistats.com/en/goals
+498,16-03-2016,EUR,FC Barcelona,3-1,Arsenal,88,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/832/02,832,https://www.messistats.com/en/goals
+497,12-03-2016,PRM,FC Barcelona,6-0,Getafe,40,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/831/02,831,https://www.messistats.com/en/goals
+496,06-03-2016,PRM,Eibar,0-4,FC Barcelona,76,0-3,Penalty,Left foot,10,https://www.messistats.com/en/detail/830/02,830,https://www.messistats.com/en/goals
+495,06-03-2016,PRM,Eibar,0-4,FC Barcelona,41,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/830/02,830,https://www.messistats.com/en/goals
+494,03-03-2016,PRM,Rayo Vallecano,1-5,FC Barcelona,72,1-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/829/02,829,https://www.messistats.com/en/goals
+493,03-03-2016,PRM,Rayo Vallecano,1-5,FC Barcelona,54,0-3,Rebound,Left foot,10,https://www.messistats.com/en/detail/829/02,829,https://www.messistats.com/en/goals
+492,03-03-2016,PRM,Rayo Vallecano,1-5,FC Barcelona,23,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/829/02,829,https://www.messistats.com/en/goals
+491,28-02-2016,PRM,FC Barcelona,2-1,Sevilla,31,1-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/828/02,828,https://www.messistats.com/en/goals
+490,23-02-2016,EUR,Arsenal,0-2,FC Barcelona,83,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/827/02,827,https://www.messistats.com/en/goals
+489,23-02-2016,EUR,Arsenal,0-2,FC Barcelona,71,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/827/02,827,https://www.messistats.com/en/goals
+488,17-02-2016,PRM,Sporting Gijón,1-3,FC Barcelona,31,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/825/02,825,https://www.messistats.com/en/goals
+487,17-02-2016,PRM,Sporting Gijón,1-3,FC Barcelona,25,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/825/02,825,https://www.messistats.com/en/goals
+486,14-02-2016,PRM,FC Barcelona,6-1,Celta de Vigo,28,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/824/02,824,https://www.messistats.com/en/goals
+485,03-02-2016,CUP,FC Barcelona,7-0,Valencia,74,5-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/821/02,821,https://www.messistats.com/en/goals
+484,03-02-2016,CUP,FC Barcelona,7-0,Valencia,58,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/821/02,821,https://www.messistats.com/en/goals
+483,03-02-2016,CUP,FC Barcelona,7-0,Valencia,29,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/821/02,821,https://www.messistats.com/en/goals
+482,30-01-2016,PRM,FC Barcelona,2-1,Atlético Madrid,30,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/820/02,820,https://www.messistats.com/en/goals
+481,23-01-2016,PRM,Málaga,1-2,FC Barcelona,51,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/818/02,818,https://www.messistats.com/en/goals
+480,17-01-2016,PRM,FC Barcelona,6-0,Athletic de Bilbao,7,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/816/02,816,https://www.messistats.com/en/goals
+479,09-01-2016,PRM,FC Barcelona,4-0,Granada,58,3-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/814/02,814,https://www.messistats.com/en/goals
+478,09-01-2016,PRM,FC Barcelona,4-0,Granada,14,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/814/02,814,https://www.messistats.com/en/goals
+477,09-01-2016,PRM,FC Barcelona,4-0,Granada,8,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/814/02,814,https://www.messistats.com/en/goals
+476,06-01-2016,CUP,FC Barcelona,4-1,Espanyol,44,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/813/02,813,https://www.messistats.com/en/goals
+475,06-01-2016,CUP,FC Barcelona,4-1,Espanyol,13,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/813/02,813,https://www.messistats.com/en/goals
+474,30-12-2015,PRM,FC Barcelona,4-0,Real Betis,33,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/811/02,811,https://www.messistats.com/en/goals
+473,20-12-2015,WCT,CA River Plate,0-3,FC Barcelona,36,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/810/02,810,https://www.messistats.com/en/goals
+472,12-12-2015,PRM,FC Barcelona,2-2,Deportivo La Coruña,39,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/808/02,808,https://www.messistats.com/en/goals
+471,09-12-2015,EUR,Bayer Leverkusen,1-1,FC Barcelona,20,0-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/807/02,807,https://www.messistats.com/en/goals
+470,28-11-2015,PRM,FC Barcelona,4-0,Real Sociedad,90+1,4-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/804/02,804,https://www.messistats.com/en/goals
+469,24-11-2015,EUR,FC Barcelona,6-1,AS Roma,59,5-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/803/02,803,https://www.messistats.com/en/goals
+468,24-11-2015,EUR,FC Barcelona,6-1,AS Roma,18,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/803/02,803,https://www.messistats.com/en/goals
+467,20-09-2015,PRM,FC Barcelona,4-1,Levante,90,4-1,Solo run,Left foot,10,https://www.messistats.com/en/detail/786/02,786,https://www.messistats.com/en/goals
+466,20-09-2015,PRM,FC Barcelona,4-1,Levante,61,3-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/786/02,786,https://www.messistats.com/en/goals
+465,12-09-2015,PRM,Atlético Madrid,1-2,FC Barcelona,77,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/784/02,784,https://www.messistats.com/en/goals
+464,08-09-2015,FRN,Argentina,2-2,Mexico,88,2-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/783/02,783,https://www.messistats.com/en/goals
+463,04-09-2015,FRN,Argentina,7-0,Bolivia,74,6-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/782/02,782,https://www.messistats.com/en/goals
+462,04-09-2015,FRN,Argentina,7-0,Bolivia,66,5-0,Field goal,Head,10,https://www.messistats.com/en/detail/782/02,782,https://www.messistats.com/en/goals
+461,17-08-2015,SUP,FC Barcelona,1-1,Athletic de Bilbao,43,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/779/02,779,https://www.messistats.com/en/goals
+460,11-08-2015,IUP,FC Barcelona,5-4,Sevilla,15,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/777/02,777,https://www.messistats.com/en/goals
+459,11-08-2015,IUP,FC Barcelona,5-4,Sevilla,7,1-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/777/02,777,https://www.messistats.com/en/goals
+458,13-06-2015,CPA,Argentina,2-2,Paraguay,35,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/771/02,771,https://www.messistats.com/en/goals
+457,30-05-2015,CUP,Athletic de Bilbao,1-3,FC Barcelona,74,0-3,,Left foot,10,https://www.messistats.com/en/detail/768/02,768,https://www.messistats.com/en/goals
+456,30-05-2015,CUP,Athletic de Bilbao,1-3,FC Barcelona,20,0-1,Solo run,Left foot,10,https://www.messistats.com/en/detail/768/02,768,https://www.messistats.com/en/goals
+455,23-05-2015,PRM,FC Barcelona,2-2,Deportivo La Coruña,59,2-0,,Right foot,10,https://www.messistats.com/en/detail/767/02,767,https://www.messistats.com/en/goals
+454,23-05-2015,PRM,FC Barcelona,2-2,Deportivo La Coruña,5,1-0,,Head,10,https://www.messistats.com/en/detail/767/02,767,https://www.messistats.com/en/goals
+453,17-05-2015,PRM,Atlético Madrid,0-1,FC Barcelona,65,0-1,,Left foot,10,https://www.messistats.com/en/detail/766/02,766,https://www.messistats.com/en/goals
+452,06-05-2015,EUR,FC Barcelona,3-0,Bayern München,80,2-0,,Right foot,10,https://www.messistats.com/en/detail/763/02,763,https://www.messistats.com/en/goals
+451,06-05-2015,EUR,FC Barcelona,3-0,Bayern München,77,1-0,,Left foot,10,https://www.messistats.com/en/detail/763/02,763,https://www.messistats.com/en/goals
+450,02-05-2015,PRM,Córdoba,0-8,FC Barcelona,80,0-6,Rebound,Left foot,10,https://www.messistats.com/en/detail/762/02,762,https://www.messistats.com/en/goals
+449,02-05-2015,PRM,Córdoba,0-8,FC Barcelona,46,0-3,,Head,10,https://www.messistats.com/en/detail/762/02,762,https://www.messistats.com/en/goals
+448,28-04-2015,PRM,FC Barcelona,6-0,Getafe,47,6-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/760/02,760,https://www.messistats.com/en/goals
+447,28-04-2015,PRM,FC Barcelona,6-0,Getafe,9,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/760/02,760,https://www.messistats.com/en/goals
+446,25-04-2015,PRM,Espanyol,0-2,FC Barcelona,25,0-2,,Left foot,10,https://www.messistats.com/en/detail/759/02,759,https://www.messistats.com/en/goals
+445,18-04-2015,PRM,FC Barcelona,2-0,Valencia,90+4,2-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/757/02,757,https://www.messistats.com/en/goals
+444,11-04-2015,PRM,Sevilla,2-2,FC Barcelona,14,0-1,,Left foot,10,https://www.messistats.com/en/detail/755/02,755,https://www.messistats.com/en/goals
+443,08-04-2015,PRM,FC Barcelona,4-0,UD Almería,33,1-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/754/02,754,https://www.messistats.com/en/goals
+442,14-03-2015,PRM,Eibar,0-2,FC Barcelona,55,0-2,,Head,10,https://www.messistats.com/en/detail/750/02,750,https://www.messistats.com/en/goals
+441,14-03-2015,PRM,Eibar,0-2,FC Barcelona,31,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/750/02,750,https://www.messistats.com/en/goals
+440,08-03-2015,PRM,FC Barcelona,6-1,Rayo Vallecano,68,5-0,,Left foot,10,https://www.messistats.com/en/detail/749/02,749,https://www.messistats.com/en/goals
+439,08-03-2015,PRM,FC Barcelona,6-1,Rayo Vallecano,63,4-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/749/02,749,https://www.messistats.com/en/goals
+438,08-03-2015,PRM,FC Barcelona,6-1,Rayo Vallecano,56,3-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/749/02,749,https://www.messistats.com/en/goals
+437,28-02-2015,PRM,Granada,1-3,FC Barcelona,70,1-3,,Right foot,10,https://www.messistats.com/en/detail/748/02,748,https://www.messistats.com/en/goals
+436,15-02-2015,PRM,FC Barcelona,5-0,Levante,65,4-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/591/02,591,https://www.messistats.com/en/goals
+435,15-02-2015,PRM,FC Barcelona,5-0,Levante,59,3-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/591/02,591,https://www.messistats.com/en/goals
+434,15-02-2015,PRM,FC Barcelona,5-0,Levante,38,2-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/591/02,591,https://www.messistats.com/en/goals
+433,11-02-2015,CUP,FC Barcelona,3-1,Villarreal,41,1-0,,Left foot,10,https://www.messistats.com/en/detail/583/02,583,https://www.messistats.com/en/goals
+432,08-02-2015,PRM,Athletic de Bilbao,2-5,FC Barcelona,15,0-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/614/02,614,https://www.messistats.com/en/goals
+431,01-02-2015,PRM,FC Barcelona,3-2,Villarreal,55,3-2,Field goal,Right foot,10,https://www.messistats.com/en/detail/584/02,584,https://www.messistats.com/en/goals
+430,24-01-2015,PRM,Elche,0-6,FC Barcelona,88,0-5,Field goal,Left foot,10,https://www.messistats.com/en/detail/601/02,601,https://www.messistats.com/en/goals
+429,24-01-2015,PRM,Elche,0-6,FC Barcelona,55,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/601/02,601,https://www.messistats.com/en/goals
+428,21-01-2015,CUP,FC Barcelona,1-0,Atlético Madrid,85,1-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/615/02,615,https://www.messistats.com/en/goals
+427,18-01-2015,PRM,Deportivo La Coruña,0-4,FC Barcelona,62,0-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/603/02,603,https://www.messistats.com/en/goals
+426,18-01-2015,PRM,Deportivo La Coruña,0-4,FC Barcelona,33,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/603/02,603,https://www.messistats.com/en/goals
+425,18-01-2015,PRM,Deportivo La Coruña,0-4,FC Barcelona,10,0-1,Field goal,Head,10,https://www.messistats.com/en/detail/603/02,603,https://www.messistats.com/en/goals
+424,11-01-2015,PRM,FC Barcelona,3-1,Atlético Madrid,87,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/616/02,616,https://www.messistats.com/en/goals
+423,08-01-2015,CUP,FC Barcelona,5-0,Elche,45,3-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/585/02,585,https://www.messistats.com/en/goals
+422,20-12-2014,PRM,FC Barcelona,5-0,Córdoba,90+1,5-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/595/02,595,https://www.messistats.com/en/goals
+421,20-12-2014,PRM,FC Barcelona,5-0,Córdoba,82,4-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/595/02,595,https://www.messistats.com/en/goals
+420,10-12-2014,EUR,FC Barcelona,3-1,Paris Saint-Germain,19,1-1,,Right foot,10,https://www.messistats.com/en/detail/589/02,589,https://www.messistats.com/en/goals
+419,07-12-2014,PRM,FC Barcelona,5-1,Espanyol,81,5-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/593/02,593,https://www.messistats.com/en/goals
+418,07-12-2014,PRM,FC Barcelona,5-1,Espanyol,50,2-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/593/02,593,https://www.messistats.com/en/goals
+417,07-12-2014,PRM,FC Barcelona,5-1,Espanyol,45,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/593/02,593,https://www.messistats.com/en/goals
+416,25-11-2014,EUR,APOEL FC,0-4,FC Barcelona,87,0-4,,Right foot,10,https://www.messistats.com/en/detail/600/02,600,https://www.messistats.com/en/goals
+415,25-11-2014,EUR,APOEL FC,0-4,FC Barcelona,58,0-3,,Right foot,10,https://www.messistats.com/en/detail/600/02,600,https://www.messistats.com/en/goals
+414,25-11-2014,EUR,APOEL FC,0-4,FC Barcelona,38,0-2,,Right foot,10,https://www.messistats.com/en/detail/600/02,600,https://www.messistats.com/en/goals
+413,22-11-2014,PRM,FC Barcelona,5-1,Sevilla,78,5-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/588/02,588,https://www.messistats.com/en/goals
+412,22-11-2014,PRM,FC Barcelona,5-1,Sevilla,72,4-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/588/02,588,https://www.messistats.com/en/goals
+411,22-11-2014,PRM,FC Barcelona,5-1,Sevilla,21,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/588/02,588,https://www.messistats.com/en/goals
+410,12-11-2014,FRN,Argentina,2-1,Croatia,57,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/744/02,744,https://www.messistats.com/en/goals
+409,05-11-2014,EUR,Ajax,0-2,FC Barcelona,76,0-2,,Left foot,10,https://www.messistats.com/en/detail/599/02,599,https://www.messistats.com/en/goals
+408,05-11-2014,EUR,Ajax,0-2,FC Barcelona,36,0-1,,Head,10,https://www.messistats.com/en/detail/599/02,599,https://www.messistats.com/en/goals
+407,21-10-2014,EUR,FC Barcelona,3-1,Ajax,24,2-0,,Left foot,10,https://www.messistats.com/en/detail/587/02,587,https://www.messistats.com/en/goals
+406,18-10-2014,PRM,FC Barcelona,3-0,Eibar,74,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/580/02,580,https://www.messistats.com/en/goals
+405,14-10-2014,FRN,Hong Kong,0-7,Argentina,84,0-7,Solo run,Left foot,10,https://www.messistats.com/en/detail/743/02,743,https://www.messistats.com/en/goals
+404,14-10-2014,FRN,Hong Kong,0-7,Argentina,66,0-5,,Left foot,10,https://www.messistats.com/en/detail/743/02,743,https://www.messistats.com/en/goals
+403,04-10-2014,PRM,Rayo Vallecano,0-2,FC Barcelona,35,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/609/02,609,https://www.messistats.com/en/goals
+402,30-09-2014,EUR,Paris Saint-Germain,3-2,FC Barcelona,11,1-1,,Left foot,10,https://www.messistats.com/en/detail/597/02,597,https://www.messistats.com/en/goals
+401,27-09-2014,PRM,FC Barcelona,6-0,Granada,82,6-0,Field goal,Right foot,10,https://www.messistats.com/en/detail/592/02,592,https://www.messistats.com/en/goals
+400,27-09-2014,PRM,FC Barcelona,6-0,Granada,62,4-0,Field goal,Head,10,https://www.messistats.com/en/detail/592/02,592,https://www.messistats.com/en/goals
+399,21-09-2014,PRM,Levante,0-5,FC Barcelona,77,0-5,Field goal,Right foot,10,https://www.messistats.com/en/detail/606/02,606,https://www.messistats.com/en/goals
+398,24-08-2014,PRM,FC Barcelona,3-0,Elche,63,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/586/02,586,https://www.messistats.com/en/goals
+397,24-08-2014,PRM,FC Barcelona,3-0,Elche,42,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/586/02,586,https://www.messistats.com/en/goals
+396,25-06-2014,WCP,Nigeria,2-3,Argentina,45+1,1-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/736/02,736,https://www.messistats.com/en/goals
+395,25-06-2014,WCP,Nigeria,2-3,Argentina,3,0-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/736/02,736,https://www.messistats.com/en/goals
+394,21-06-2014,WCP,Argentina,1-0,Iran,90+1,1-0,,Left foot,10,https://www.messistats.com/en/detail/735/02,735,https://www.messistats.com/en/goals
+393,16-06-2014,WCP,Argentina,2-1,Bosnia-Herzegovina,65,2-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/734/02,734,https://www.messistats.com/en/goals
+392,07-06-2014,FRN,Argentina,2-0,Slovenia,75,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/733/02,733,https://www.messistats.com/en/goals
+391,03-05-2014,PRM,FC Barcelona,2-2,Getafe,23,1-0,,Left foot,10,https://www.messistats.com/en/detail/243/02,243,https://www.messistats.com/en/goals
+390,27-04-2014,PRM,Villarreal,2-3,FC Barcelona,83,2-3,,Right foot,10,https://www.messistats.com/en/detail/242/02,242,https://www.messistats.com/en/goals
+389,20-04-2014,PRM,FC Barcelona,2-1,Athletic de Bilbao,74,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/241/02,241,https://www.messistats.com/en/goals
+388,05-04-2014,PRM,FC Barcelona,3-1,Real Betis,86,3-1,Rebound,Right foot,10,https://www.messistats.com/en/detail/237/02,237,https://www.messistats.com/en/goals
+387,05-04-2014,PRM,FC Barcelona,3-1,Real Betis,15,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/237/02,237,https://www.messistats.com/en/goals
+386,29-03-2014,PRM,Espanyol,0-1,FC Barcelona,77,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/235/02,235,https://www.messistats.com/en/goals
+385,26-03-2014,PRM,FC Barcelona,3-0,Celta de Vigo,30,2-0,,Right foot,10,https://www.messistats.com/en/detail/234/02,234,https://www.messistats.com/en/goals
+384,23-03-2014,PRM,Real Madrid,3-4,FC Barcelona,84,3-4,Penalty,Left foot,10,https://www.messistats.com/en/detail/233/02,233,https://www.messistats.com/en/goals
+383,23-03-2014,PRM,Real Madrid,3-4,FC Barcelona,65,3-3,Penalty,Left foot,10,https://www.messistats.com/en/detail/233/02,233,https://www.messistats.com/en/goals
+382,23-03-2014,PRM,Real Madrid,3-4,FC Barcelona,42,2-2,,Left foot,10,https://www.messistats.com/en/detail/233/02,233,https://www.messistats.com/en/goals
+381,16-03-2014,PRM,FC Barcelona,7-0,Osasuna,88,6-0,,Right foot,10,https://www.messistats.com/en/detail/232/02,232,https://www.messistats.com/en/goals
+380,16-03-2014,PRM,FC Barcelona,7-0,Osasuna,63,4-0,,Left foot,10,https://www.messistats.com/en/detail/232/02,232,https://www.messistats.com/en/goals
+379,16-03-2014,PRM,FC Barcelona,7-0,Osasuna,18,1-0,,Left foot,10,https://www.messistats.com/en/detail/232/02,232,https://www.messistats.com/en/goals
+378,12-03-2014,EUR,FC Barcelona,2-1,Manchester City,67,1-0,,Left foot,10,https://www.messistats.com/en/detail/231/02,231,https://www.messistats.com/en/goals
+377,02-03-2014,PRM,FC Barcelona,4-1,UD Almería,24,2-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/229/02,229,https://www.messistats.com/en/goals
+376,22-02-2014,PRM,Real Sociedad,3-1,FC Barcelona,36,1-1,,Left foot,10,https://www.messistats.com/en/detail/228/02,228,https://www.messistats.com/en/goals
+375,18-02-2014,EUR,Manchester City,0-2,FC Barcelona,54,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/227/02,227,https://www.messistats.com/en/goals
+374,15-02-2014,PRM,FC Barcelona,6-0,Rayo Vallecano,68,5-0,,Left foot,10,https://www.messistats.com/en/detail/226/02,226,https://www.messistats.com/en/goals
+373,15-02-2014,PRM,FC Barcelona,6-0,Rayo Vallecano,36,2-0,,Left foot,10,https://www.messistats.com/en/detail/226/02,226,https://www.messistats.com/en/goals
+372,12-02-2014,CUP,Real Sociedad,1-1,FC Barcelona,27,0-1,Solo run,Left foot,10,https://www.messistats.com/en/detail/225/02,225,https://www.messistats.com/en/goals
+371,09-02-2014,PRM,Sevilla,1-4,FC Barcelona,56,1-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/224/02,224,https://www.messistats.com/en/goals
+370,09-02-2014,PRM,Sevilla,1-4,FC Barcelona,44,1-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/224/02,224,https://www.messistats.com/en/goals
+369,01-02-2014,PRM,FC Barcelona,2-3,Valencia,54,2-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/222/02,222,https://www.messistats.com/en/goals
+368,16-01-2014,CUP,Getafe,0-2,FC Barcelona,63,0-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/217/02,217,https://www.messistats.com/en/goals
+367,16-01-2014,CUP,Getafe,0-2,FC Barcelona,44,0-1,Field goal,Hip,10,https://www.messistats.com/en/detail/217/02,217,https://www.messistats.com/en/goals
+366,08-01-2014,CUP,FC Barcelona,4-0,Getafe,90+3,4-0,,Left foot,10,https://www.messistats.com/en/detail/215/02,215,https://www.messistats.com/en/goals
+365,08-01-2014,CUP,FC Barcelona,4-0,Getafe,90,3-0,,Left foot,10,https://www.messistats.com/en/detail/215/02,215,https://www.messistats.com/en/goals
+364,06-11-2013,EUR,FC Barcelona,3-1,AC Milan,83,3-1,,Left foot,10,https://www.messistats.com/en/detail/204/02,204,https://www.messistats.com/en/goals
+363,06-11-2013,EUR,FC Barcelona,3-1,AC Milan,30,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/204/02,204,https://www.messistats.com/en/goals
+362,22-10-2013,EUR,AC Milan,1-1,FC Barcelona,23,1-1,,Left foot,10,https://www.messistats.com/en/detail/200/02,200,https://www.messistats.com/en/goals
+361,28-09-2013,PRM,UD Almería,0-2,FC Barcelona,21,0-1,,Left foot,10,https://www.messistats.com/en/detail/196/02,196,https://www.messistats.com/en/goals
+360,24-09-2013,PRM,FC Barcelona,4-1,Real Sociedad,8,2-0,,Head,10,https://www.messistats.com/en/detail/195/02,195,https://www.messistats.com/en/goals
+359,18-09-2013,EUR,FC Barcelona,4-0,Ajax,75,4-0,,Left foot,10,https://www.messistats.com/en/detail/193/02,193,https://www.messistats.com/en/goals
+358,18-09-2013,EUR,FC Barcelona,4-0,Ajax,55,2-0,,Left foot,10,https://www.messistats.com/en/detail/193/02,193,https://www.messistats.com/en/goals
+357,18-09-2013,EUR,FC Barcelona,4-0,Ajax,22,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/193/02,193,https://www.messistats.com/en/goals
+356,14-09-2013,PRM,FC Barcelona,3-2,Sevilla,75,2-0,,Left foot,10,https://www.messistats.com/en/detail/192/02,192,https://www.messistats.com/en/goals
+355,11-09-2013,WCQ,Paraguay,2-5,Argentina,52,1-4,Penalty,Left foot,10,https://www.messistats.com/en/detail/726/02,726,https://www.messistats.com/en/goals
+354,11-09-2013,WCQ,Paraguay,2-5,Argentina,12,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/726/02,726,https://www.messistats.com/en/goals
+353,01-09-2013,PRM,Valencia,2-3,FC Barcelona,41,0-3,,Left foot,10,https://www.messistats.com/en/detail/191/02,191,https://www.messistats.com/en/goals
+352,01-09-2013,PRM,Valencia,2-3,FC Barcelona,39,0-2,,Right foot,10,https://www.messistats.com/en/detail/191/02,191,https://www.messistats.com/en/goals
+351,01-09-2013,PRM,Valencia,2-3,FC Barcelona,11,0-1,,Left foot,10,https://www.messistats.com/en/detail/191/02,191,https://www.messistats.com/en/goals
+350,18-08-2013,PRM,FC Barcelona,7-0,Levante,42,5-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/187/02,187,https://www.messistats.com/en/goals
+349,18-08-2013,PRM,FC Barcelona,7-0,Levante,12,2-0,,Left foot,10,https://www.messistats.com/en/detail/187/02,187,https://www.messistats.com/en/goals
+348,15-06-2013,FRN,Guatemala,0-4,Argentina,49,0-4,Field goal,Left foot,10,https://www.messistats.com/en/detail/724/02,724,https://www.messistats.com/en/goals
+347,15-06-2013,FRN,Guatemala,0-4,Argentina,40,0-3,Penalty,Left foot,10,https://www.messistats.com/en/detail/724/02,724,https://www.messistats.com/en/goals
+346,15-06-2013,FRN,Guatemala,0-4,Argentina,15,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/724/02,724,https://www.messistats.com/en/goals
+345,05-05-2013,PRM,FC Barcelona,4-2,Real Betis,71,4-2,,Left foot,10,https://www.messistats.com/en/detail/56/02,56,https://www.messistats.com/en/goals
+344,05-05-2013,PRM,FC Barcelona,4-2,Real Betis,60,3-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/56/02,56,https://www.messistats.com/en/goals
+343,27-04-2013,PRM,Athletic de Bilbao,2-2,FC Barcelona,67,1-1,Solo run,Left foot,10,https://www.messistats.com/en/detail/54/02,54,https://www.messistats.com/en/goals
+342,02-04-2013,EUR,Paris Saint-Germain,2-2,FC Barcelona,38,0-1,,Left foot,10,https://www.messistats.com/en/detail/48/02,48,https://www.messistats.com/en/goals
+341,30-03-2013,PRM,Celta de Vigo,2-2,FC Barcelona,73,1-2,,Left foot,10,https://www.messistats.com/en/detail/47/02,47,https://www.messistats.com/en/goals
+340,23-03-2013,WCQ,Argentina,3-0,Venezuela,44,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/720/02,720,https://www.messistats.com/en/goals
+339,17-03-2013,PRM,FC Barcelona,3-1,Rayo Vallecano,57,3-0,,Left foot,10,https://www.messistats.com/en/detail/46/02,46,https://www.messistats.com/en/goals
+338,17-03-2013,PRM,FC Barcelona,3-1,Rayo Vallecano,40,2-0,,Left foot,10,https://www.messistats.com/en/detail/46/02,46,https://www.messistats.com/en/goals
+337,12-03-2013,EUR,FC Barcelona,4-0,AC Milan,39,2-0,,Left foot,10,https://www.messistats.com/en/detail/45/02,45,https://www.messistats.com/en/goals
+336,12-03-2013,EUR,FC Barcelona,4-0,AC Milan,5,1-0,,Left foot,10,https://www.messistats.com/en/detail/45/02,45,https://www.messistats.com/en/goals
+335,09-03-2013,PRM,FC Barcelona,2-0,Deportivo La Coruña,88,2-0,,Left foot,10,https://www.messistats.com/en/detail/44/02,44,https://www.messistats.com/en/goals
+334,02-03-2013,PRM,Real Madrid,2-1,FC Barcelona,18,1-1,,Left foot,10,https://www.messistats.com/en/detail/43/02,43,https://www.messistats.com/en/goals
+333,23-02-2013,PRM,FC Barcelona,2-1,Sevilla,60,2-1,,Left foot,10,https://www.messistats.com/en/detail/41/02,41,https://www.messistats.com/en/goals
+332,16-02-2013,PRM,Granada,1-2,FC Barcelona,73,1-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/39/02,39,https://www.messistats.com/en/goals
+331,16-02-2013,PRM,Granada,1-2,FC Barcelona,50,1-1,Rebound,Right foot,10,https://www.messistats.com/en/detail/39/02,39,https://www.messistats.com/en/goals
+330,10-02-2013,PRM,FC Barcelona,6-1,Getafe,13,2-0,,Left foot,10,https://www.messistats.com/en/detail/38/02,38,https://www.messistats.com/en/goals
+329,03-02-2013,PRM,Valencia,1-1,FC Barcelona,39,1-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/37/02,37,https://www.messistats.com/en/goals
+328,27-01-2013,PRM,FC Barcelona,5-1,Osasuna,58,5-1,,Left foot,10,https://www.messistats.com/en/detail/35/02,35,https://www.messistats.com/en/goals
+327,27-01-2013,PRM,FC Barcelona,5-1,Osasuna,56,4-1,,Left foot,10,https://www.messistats.com/en/detail/35/02,35,https://www.messistats.com/en/goals
+326,27-01-2013,PRM,FC Barcelona,5-1,Osasuna,28,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/35/02,35,https://www.messistats.com/en/goals
+325,27-01-2013,PRM,FC Barcelona,5-1,Osasuna,11,1-0,,Right foot,10,https://www.messistats.com/en/detail/35/02,35,https://www.messistats.com/en/goals
+324,24-01-2013,CUP,Málaga,2-4,FC Barcelona,80,2-4,,Head,10,https://www.messistats.com/en/detail/34/02,34,https://www.messistats.com/en/goals
+323,19-01-2013,PRM,Real Sociedad,3-2,FC Barcelona,7,0-1,,Left foot,10,https://www.messistats.com/en/detail/33/02,33,https://www.messistats.com/en/goals
+322,16-01-2013,CUP,FC Barcelona,2-2,Málaga,29,1-1,,Left foot,10,https://www.messistats.com/en/detail/32/02,32,https://www.messistats.com/en/goals
+321,13-01-2013,PRM,Málaga,1-3,FC Barcelona,27,0-1,,Right foot,10,https://www.messistats.com/en/detail/31/02,31,https://www.messistats.com/en/goals
+320,06-01-2013,PRM,FC Barcelona,4-0,Espanyol,29,4-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/29/02,29,https://www.messistats.com/en/goals
+319,22-12-2012,PRM,Real Valladolid,1-3,FC Barcelona,59,0-2,,Left foot,10,https://www.messistats.com/en/detail/28/02,28,https://www.messistats.com/en/goals
+318,16-12-2012,PRM,FC Barcelona,4-1,Atlético Madrid,88,4-1,,Left foot,10,https://www.messistats.com/en/detail/27/02,27,https://www.messistats.com/en/goals
+317,16-12-2012,PRM,FC Barcelona,4-1,Atlético Madrid,57,3-1,,Left foot,10,https://www.messistats.com/en/detail/27/02,27,https://www.messistats.com/en/goals
+316,12-12-2012,CUP,Córdoba,0-2,FC Barcelona,74,0-2,,Left foot,10,https://www.messistats.com/en/detail/26/02,26,https://www.messistats.com/en/goals
+315,12-12-2012,CUP,Córdoba,0-2,FC Barcelona,11,0-1,,Left foot,10,https://www.messistats.com/en/detail/26/02,26,https://www.messistats.com/en/goals
+314,09-12-2012,PRM,Real Betis,1-2,FC Barcelona,25,0-2,,Left foot,10,https://www.messistats.com/en/detail/25/02,25,https://www.messistats.com/en/goals
+313,09-12-2012,PRM,Real Betis,1-2,FC Barcelona,16,0-1,,Left foot,10,https://www.messistats.com/en/detail/25/02,25,https://www.messistats.com/en/goals
+312,01-12-2012,PRM,FC Barcelona,5-1,Athletic de Bilbao,70,5-1,,Right foot,10,https://www.messistats.com/en/detail/23/02,23,https://www.messistats.com/en/goals
+311,01-12-2012,PRM,FC Barcelona,5-1,Athletic de Bilbao,25,2-0,,Left foot,10,https://www.messistats.com/en/detail/23/02,23,https://www.messistats.com/en/goals
+310,25-11-2012,PRM,Levante,0-4,FC Barcelona,52,0-2,,Left foot,10,https://www.messistats.com/en/detail/21/02,21,https://www.messistats.com/en/goals
+309,25-11-2012,PRM,Levante,0-4,FC Barcelona,47,0-1,,Left foot,10,https://www.messistats.com/en/detail/21/02,21,https://www.messistats.com/en/goals
+308,20-11-2012,EUR,Spartak Moscow,0-3,FC Barcelona,39,0-3,,Left foot,10,https://www.messistats.com/en/detail/20/02,20,https://www.messistats.com/en/goals
+307,20-11-2012,EUR,Spartak Moscow,0-3,FC Barcelona,27,0-2,Rebound,Right foot,10,https://www.messistats.com/en/detail/20/02,20,https://www.messistats.com/en/goals
+306,17-11-2012,PRM,FC Barcelona,3-1,Real Zaragoza,60,3-1,,Left foot,10,https://www.messistats.com/en/detail/19/02,19,https://www.messistats.com/en/goals
+305,17-11-2012,PRM,FC Barcelona,3-1,Real Zaragoza,16,1-0,,Left foot,10,https://www.messistats.com/en/detail/19/02,19,https://www.messistats.com/en/goals
+304,11-11-2012,PRM,Real Mallorca,2-4,FC Barcelona,70,2-4,,Left foot,10,https://www.messistats.com/en/detail/18/02,18,https://www.messistats.com/en/goals
+303,11-11-2012,PRM,Real Mallorca,2-4,FC Barcelona,44,0-2,,Left foot,10,https://www.messistats.com/en/detail/18/02,18,https://www.messistats.com/en/goals
+302,07-11-2012,EUR,Celtic,2-1,FC Barcelona,90+1,2-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/17/02,17,https://www.messistats.com/en/goals
+301,27-10-2012,PRM,Rayo Vallecano,0-5,FC Barcelona,89,0-5,,Right foot,10,https://www.messistats.com/en/detail/14/02,14,https://www.messistats.com/en/goals
+300,27-10-2012,PRM,Rayo Vallecano,0-5,FC Barcelona,48,0-2,,Left foot,10,https://www.messistats.com/en/detail/14/02,14,https://www.messistats.com/en/goals
+299,20-10-2012,PRM,Deportivo La Coruña,4-5,FC Barcelona,77,3-5,,Left foot,10,https://www.messistats.com/en/detail/12/02,12,https://www.messistats.com/en/goals
+298,20-10-2012,PRM,Deportivo La Coruña,4-5,FC Barcelona,43,2-4,,Right foot,10,https://www.messistats.com/en/detail/12/02,12,https://www.messistats.com/en/goals
+297,20-10-2012,PRM,Deportivo La Coruña,4-5,FC Barcelona,18,0-3,,Left foot,10,https://www.messistats.com/en/detail/12/02,12,https://www.messistats.com/en/goals
+296,17-10-2012,WCQ,Chile,1-2,Argentina,28,0-1,,Left foot,10,https://www.messistats.com/en/detail/716/02,716,https://www.messistats.com/en/goals
+295,13-10-2012,WCQ,Argentina,3-0,Uruguay,80,3-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/715/02,715,https://www.messistats.com/en/goals
+294,13-10-2012,WCQ,Argentina,3-0,Uruguay,65,1-0,,Right foot,10,https://www.messistats.com/en/detail/715/02,715,https://www.messistats.com/en/goals
+293,07-10-2012,PRM,FC Barcelona,2-2,Real Madrid,61,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/11/02,11,https://www.messistats.com/en/goals
+292,07-10-2012,PRM,FC Barcelona,2-2,Real Madrid,31,1-1,,Left foot,10,https://www.messistats.com/en/detail/11/02,11,https://www.messistats.com/en/goals
+291,19-09-2012,EUR,FC Barcelona,3-2,Spartak Moscow,80,3-2,,Head,10,https://www.messistats.com/en/detail/7/02,7,https://www.messistats.com/en/goals
+290,19-09-2012,EUR,FC Barcelona,3-2,Spartak Moscow,71,2-2,,Left foot,10,https://www.messistats.com/en/detail/7/02,7,https://www.messistats.com/en/goals
+289,15-09-2012,PRM,Getafe,1-4,FC Barcelona,78,0-3,,Left foot,10,https://www.messistats.com/en/detail/6/02,6,https://www.messistats.com/en/goals
+288,15-09-2012,PRM,Getafe,1-4,FC Barcelona,74,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/6/02,6,https://www.messistats.com/en/goals
+287,08-09-2012,WCQ,Argentina,3-1,Paraguay,63,3-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/711/02,711,https://www.messistats.com/en/goals
+286,29-08-2012,SUP,Real Madrid,2-1,FC Barcelona,45,2-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/4/02,4,https://www.messistats.com/en/goals
+285,26-08-2012,PRM,Osasuna,1-2,FC Barcelona,80,1-2,,Left foot,10,https://www.messistats.com/en/detail/3/02,3,https://www.messistats.com/en/goals
+284,26-08-2012,PRM,Osasuna,1-2,FC Barcelona,76,1-1,,Left foot,10,https://www.messistats.com/en/detail/3/02,3,https://www.messistats.com/en/goals
+283,23-08-2012,SUP,FC Barcelona,3-2,Real Madrid,70,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/2/02,2,https://www.messistats.com/en/goals
+282,19-08-2012,PRM,FC Barcelona,5-1,Real Sociedad,16,3-1,,Left foot,10,https://www.messistats.com/en/detail/1/02,1,https://www.messistats.com/en/goals
+281,19-08-2012,PRM,FC Barcelona,5-1,Real Sociedad,11,2-1,,Left foot,10,https://www.messistats.com/en/detail/1/02,1,https://www.messistats.com/en/goals
+280,15-08-2012,FRN,Germany,1-3,Argentina,52,0-2,,Left foot,10,https://www.messistats.com/en/detail/710/02,710,https://www.messistats.com/en/goals
+279,09-06-2012,FRN,Argentina,4-3,Brazil,85,4-3,Solo run,Left foot,10,https://www.messistats.com/en/detail/709/02,709,https://www.messistats.com/en/goals
+278,09-06-2012,FRN,Argentina,4-3,Brazil,35,2-1,,Left foot,10,https://www.messistats.com/en/detail/709/02,709,https://www.messistats.com/en/goals
+277,09-06-2012,FRN,Argentina,4-3,Brazil,31,1-1,,Left foot,10,https://www.messistats.com/en/detail/709/02,709,https://www.messistats.com/en/goals
+276,03-06-2012,WCQ,Argentina,4-0,Ecuador,31,3-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/708/02,708,https://www.messistats.com/en/goals
+275,25-05-2012,CUP,Athletic de Bilbao,0-3,FC Barcelona,20,0-2,,Right foot,10,https://www.messistats.com/en/detail/186/02,186,https://www.messistats.com/en/goals
+274,05-05-2012,PRM,FC Barcelona,4-0,Espanyol,79,4-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/184/02,184,https://www.messistats.com/en/goals
+273,05-05-2012,PRM,FC Barcelona,4-0,Espanyol,74,3-0,,Left foot,10,https://www.messistats.com/en/detail/184/02,184,https://www.messistats.com/en/goals
+272,05-05-2012,PRM,FC Barcelona,4-0,Espanyol,64,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/184/02,184,https://www.messistats.com/en/goals
+271,05-05-2012,PRM,FC Barcelona,4-0,Espanyol,12,1-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/184/02,184,https://www.messistats.com/en/goals
+270,02-05-2012,PRM,FC Barcelona,4-1,Málaga,64,4-1,,Left foot,10,https://www.messistats.com/en/detail/183/02,183,https://www.messistats.com/en/goals
+269,02-05-2012,PRM,FC Barcelona,4-1,Málaga,59,3-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/183/02,183,https://www.messistats.com/en/goals
+268,02-05-2012,PRM,FC Barcelona,4-1,Málaga,35,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/183/02,183,https://www.messistats.com/en/goals
+267,29-04-2012,PRM,Rayo Vallecano,0-7,FC Barcelona,90,0-7,,Left foot,10,https://www.messistats.com/en/detail/182/02,182,https://www.messistats.com/en/goals
+266,29-04-2012,PRM,Rayo Vallecano,0-7,FC Barcelona,16,0-1,,Left foot,10,https://www.messistats.com/en/detail/182/02,182,https://www.messistats.com/en/goals
+265,14-04-2012,PRM,Levante,1-2,FC Barcelona,72,1-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/178/02,178,https://www.messistats.com/en/goals
+264,14-04-2012,PRM,Levante,1-2,FC Barcelona,64,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/178/02,178,https://www.messistats.com/en/goals
+263,10-04-2012,PRM,FC Barcelona,4-0,Getafe,44,2-0,,Left foot,10,https://www.messistats.com/en/detail/177/02,177,https://www.messistats.com/en/goals
+262,07-04-2012,PRM,Real Zaragoza,1-4,FC Barcelona,86,1-3,Penalty,Left foot,10,https://www.messistats.com/en/detail/176/02,176,https://www.messistats.com/en/goals
+261,07-04-2012,PRM,Real Zaragoza,1-4,FC Barcelona,39,1-2,,Left foot,10,https://www.messistats.com/en/detail/176/02,176,https://www.messistats.com/en/goals
+260,03-04-2012,EUR,FC Barcelona,3-1,AC Milan,41,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/175/02,175,https://www.messistats.com/en/goals
+259,03-04-2012,EUR,FC Barcelona,3-1,AC Milan,11,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/175/02,175,https://www.messistats.com/en/goals
+258,31-03-2012,PRM,FC Barcelona,2-0,Athletic de Bilbao,58,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/174/02,174,https://www.messistats.com/en/goals
+257,24-03-2012,PRM,Real Mallorca,0-2,FC Barcelona,25,0-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/172/02,172,https://www.messistats.com/en/goals
+256,20-03-2012,PRM,FC Barcelona,5-3,Granada,86,5-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/171/02,171,https://www.messistats.com/en/goals
+255,20-03-2012,PRM,FC Barcelona,5-3,Granada,67,3-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/171/02,171,https://www.messistats.com/en/goals
+254,20-03-2012,PRM,FC Barcelona,5-3,Granada,17,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/171/02,171,https://www.messistats.com/en/goals
+253,17-03-2012,PRM,Sevilla,0-2,FC Barcelona,25,0-2,,Left foot,10,https://www.messistats.com/en/detail/170/02,170,https://www.messistats.com/en/goals
+252,11-03-2012,PRM,Racing Santander,0-2,FC Barcelona,56,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/169/02,169,https://www.messistats.com/en/goals
+251,11-03-2012,PRM,Racing Santander,0-2,FC Barcelona,29,0-1,,Left foot,10,https://www.messistats.com/en/detail/169/02,169,https://www.messistats.com/en/goals
+250,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,84,7-0,,Left foot,10,https://www.messistats.com/en/detail/168/02,168,https://www.messistats.com/en/goals
+249,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,58,5-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/168/02,168,https://www.messistats.com/en/goals
+248,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,49,3-0,,Right foot,10,https://www.messistats.com/en/detail/168/02,168,https://www.messistats.com/en/goals
+247,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,42,2-0,,Left foot,10,https://www.messistats.com/en/detail/168/02,168,https://www.messistats.com/en/goals
+246,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,25,1-0,,Left foot,10,https://www.messistats.com/en/detail/168/02,168,https://www.messistats.com/en/goals
+245,29-02-2012,FRN,Switzerland,1-3,Argentina,90+3,1-3,Penalty,Left foot,10,https://www.messistats.com/en/detail/714/02,714,https://www.messistats.com/en/goals
+244,29-02-2012,FRN,Switzerland,1-3,Argentina,88,1-2,,Left foot,10,https://www.messistats.com/en/detail/714/02,714,https://www.messistats.com/en/goals
+243,29-02-2012,FRN,Switzerland,1-3,Argentina,20,0-1,,Left foot,10,https://www.messistats.com/en/detail/714/02,714,https://www.messistats.com/en/goals
+242,26-02-2012,PRM,Atlético Madrid,1-2,FC Barcelona,81,1-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/166/02,166,https://www.messistats.com/en/goals
+241,19-02-2012,PRM,FC Barcelona,5-1,Valencia,85,4-1,,Left foot,10,https://www.messistats.com/en/detail/165/02,165,https://www.messistats.com/en/goals
+240,19-02-2012,PRM,FC Barcelona,5-1,Valencia,76,3-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/165/02,165,https://www.messistats.com/en/goals
+239,19-02-2012,PRM,FC Barcelona,5-1,Valencia,27,2-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/165/02,165,https://www.messistats.com/en/goals
+238,19-02-2012,PRM,FC Barcelona,5-1,Valencia,22,1-1,,Left foot,10,https://www.messistats.com/en/detail/165/02,165,https://www.messistats.com/en/goals
+237,14-02-2012,EUR,Bayer Leverkusen,1-3,FC Barcelona,88,1-3,Field goal,Left foot,10,https://www.messistats.com/en/detail/164/02,164,https://www.messistats.com/en/goals
+236,04-02-2012,PRM,FC Barcelona,2-1,Real Sociedad,72,2-0,,Left foot,10,https://www.messistats.com/en/detail/161/02,161,https://www.messistats.com/en/goals
+235,22-01-2012,PRM,Málaga,1-4,FC Barcelona,81,0-4,,Left foot,10,https://www.messistats.com/en/detail/157/02,157,https://www.messistats.com/en/goals
+234,22-01-2012,PRM,Málaga,1-4,FC Barcelona,51,0-3,,Left foot,10,https://www.messistats.com/en/detail/157/02,157,https://www.messistats.com/en/goals
+233,22-01-2012,PRM,Málaga,1-4,FC Barcelona,33,0-1,,Head,10,https://www.messistats.com/en/detail/157/02,157,https://www.messistats.com/en/goals
+232,15-01-2012,PRM,FC Barcelona,4-2,Real Betis,86,4-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/155/02,155,https://www.messistats.com/en/goals
+231,15-01-2012,PRM,FC Barcelona,4-2,Real Betis,12,2-0,,Left foot,10,https://www.messistats.com/en/detail/155/02,155,https://www.messistats.com/en/goals
+230,04-01-2012,CUP,FC Barcelona,4-0,Osasuna,90+2,4-0,,Left foot,10,https://www.messistats.com/en/detail/152/02,152,https://www.messistats.com/en/goals
+229,04-01-2012,CUP,FC Barcelona,4-0,Osasuna,73,3-0,,Head,10,https://www.messistats.com/en/detail/152/02,152,https://www.messistats.com/en/goals
+228,18-12-2011,WCT,Santos,0-4,FC Barcelona,82,0-4,,Left foot,10,https://www.messistats.com/en/detail/150/02,150,https://www.messistats.com/en/goals
+227,18-12-2011,WCT,Santos,0-4,FC Barcelona,17,0-1,,Left foot,10,https://www.messistats.com/en/detail/150/02,150,https://www.messistats.com/en/goals
+226,03-12-2011,PRM,FC Barcelona,5-0,Levante,55,4-0,,Left foot,10,https://www.messistats.com/en/detail/146/02,146,https://www.messistats.com/en/goals
+225,29-11-2011,PRM,FC Barcelona,4-0,Rayo Vallecano,50,4-0,,Left foot,10,https://www.messistats.com/en/detail/145/02,145,https://www.messistats.com/en/goals
+224,23-11-2011,EUR,AC Milan,2-3,FC Barcelona,31,1-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/143/02,143,https://www.messistats.com/en/goals
+223,19-11-2011,PRM,FC Barcelona,4-0,Real Zaragoza,43,2-0,,Right foot,10,https://www.messistats.com/en/detail/142/02,142,https://www.messistats.com/en/goals
+222,15-11-2011,WCQ,Colombia,1-2,Argentina,60,1-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/707/02,707,https://www.messistats.com/en/goals
+221,06-11-2011,PRM,Athletic de Bilbao,2-2,FC Barcelona,90+1,2-2,Rebound,Left foot,10,https://www.messistats.com/en/detail/140/02,140,https://www.messistats.com/en/goals
+220,01-11-2011,EUR,Viktoria Plzen,0-4,FC Barcelona,90+2,0-4,,Left foot,10,https://www.messistats.com/en/detail/139/02,139,https://www.messistats.com/en/goals
+219,01-11-2011,EUR,Viktoria Plzen,0-4,FC Barcelona,45,0-2,,Left foot,10,https://www.messistats.com/en/detail/139/02,139,https://www.messistats.com/en/goals
+218,01-11-2011,EUR,Viktoria Plzen,0-4,FC Barcelona,24,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/139/02,139,https://www.messistats.com/en/goals
+217,29-10-2011,PRM,FC Barcelona,5-0,Real Mallorca,30,3-0,,Left foot,10,https://www.messistats.com/en/detail/138/02,138,https://www.messistats.com/en/goals
+216,29-10-2011,PRM,FC Barcelona,5-0,Real Mallorca,21,2-0,,Right foot,10,https://www.messistats.com/en/detail/138/02,138,https://www.messistats.com/en/goals
+215,29-10-2011,PRM,FC Barcelona,5-0,Real Mallorca,13,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/138/02,138,https://www.messistats.com/en/goals
+214,15-10-2011,PRM,FC Barcelona,3-0,Racing Santander,68,3-0,,Right foot,10,https://www.messistats.com/en/detail/134/02,134,https://www.messistats.com/en/goals
+213,15-10-2011,PRM,FC Barcelona,3-0,Racing Santander,11,1-0,,Right foot,10,https://www.messistats.com/en/detail/134/02,134,https://www.messistats.com/en/goals
+212,08-10-2011,WCQ,Argentina,4-1,Chile,26,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/704/02,704,https://www.messistats.com/en/goals
+211,28-09-2011,EUR,BATE Borisov,0-5,FC Barcelona,55,0-4,,Left foot,10,https://www.messistats.com/en/detail/132/02,132,https://www.messistats.com/en/goals
+210,28-09-2011,EUR,BATE Borisov,0-5,FC Barcelona,38,0-3,,Head,10,https://www.messistats.com/en/detail/132/02,132,https://www.messistats.com/en/goals
+209,24-09-2011,PRM,FC Barcelona,5-0,Atlético Madrid,90+1,5-0,,Left foot,10,https://www.messistats.com/en/detail/131/02,131,https://www.messistats.com/en/goals
+208,24-09-2011,PRM,FC Barcelona,5-0,Atlético Madrid,78,4-0,,Left foot,10,https://www.messistats.com/en/detail/131/02,131,https://www.messistats.com/en/goals
+207,24-09-2011,PRM,FC Barcelona,5-0,Atlético Madrid,26,3-0,,Left foot,10,https://www.messistats.com/en/detail/131/02,131,https://www.messistats.com/en/goals
+206,17-09-2011,PRM,FC Barcelona,8-0,Osasuna,79,8-0,,Left foot,10,https://www.messistats.com/en/detail/129/02,129,https://www.messistats.com/en/goals
+205,17-09-2011,PRM,FC Barcelona,8-0,Osasuna,41,5-0,,Left foot,10,https://www.messistats.com/en/detail/129/02,129,https://www.messistats.com/en/goals
+204,17-09-2011,PRM,FC Barcelona,8-0,Osasuna,5,1-0,,Left foot,10,https://www.messistats.com/en/detail/129/02,129,https://www.messistats.com/en/goals
+203,29-08-2011,PRM,FC Barcelona,5-0,Villarreal,75,5-0,,Left foot,10,https://www.messistats.com/en/detail/126/02,126,https://www.messistats.com/en/goals
+202,29-08-2011,PRM,FC Barcelona,5-0,Villarreal,52,4-0,,Right foot,10,https://www.messistats.com/en/detail/126/02,126,https://www.messistats.com/en/goals
+201,26-08-2011,IUP,FC Barcelona,2-0,FC Porto,39,1-0,,Left foot,10,https://www.messistats.com/en/detail/125/02,125,https://www.messistats.com/en/goals
+200,17-08-2011,SUP,FC Barcelona,3-2,Real Madrid,87,3-2,Field goal,Left foot,10,https://www.messistats.com/en/detail/124/02,124,https://www.messistats.com/en/goals
+199,17-08-2011,SUP,FC Barcelona,3-2,Real Madrid,45,2-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/124/02,124,https://www.messistats.com/en/goals
+198,14-08-2011,SUP,Real Madrid,2-2,FC Barcelona,45,1-2,,Left foot,10,https://www.messistats.com/en/detail/123/02,123,https://www.messistats.com/en/goals
+197,20-06-2011,FRN,Argentina,4-0,Albania,42,2-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/695/02,695,https://www.messistats.com/en/goals
+196,28-05-2011,EUR,FC Barcelona,3-1,Manchester United,54,2-1,,Left foot,10,https://www.messistats.com/en/detail/122/02,122,https://www.messistats.com/en/goals
+195,27-04-2011,EUR,Real Madrid,0-2,FC Barcelona,87,0-2,Solo run,Right foot,10,https://www.messistats.com/en/detail/115/02,115,https://www.messistats.com/en/goals
+194,27-04-2011,EUR,Real Madrid,0-2,FC Barcelona,76,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/115/02,115,https://www.messistats.com/en/goals
+193,23-04-2011,PRM,FC Barcelona,2-0,Osasuna,87,2-0,,Right foot,10,https://www.messistats.com/en/detail/114/02,114,https://www.messistats.com/en/goals
+192,16-04-2011,PRM,Real Madrid,1-1,FC Barcelona,53,0-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/112/02,112,https://www.messistats.com/en/goals
+191,12-04-2011,EUR,Shakhtar Donetsk,0-1,FC Barcelona,43,0-1,,Left foot,10,https://www.messistats.com/en/detail/111/02,111,https://www.messistats.com/en/goals
+190,09-04-2011,PRM,FC Barcelona,3-1,UD Almería,90+2,3-1,,Left foot,10,https://www.messistats.com/en/detail/110/02,110,https://www.messistats.com/en/goals
+189,09-04-2011,PRM,FC Barcelona,3-1,UD Almería,53,1-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/110/02,110,https://www.messistats.com/en/goals
+188,08-03-2011,EUR,FC Barcelona,3-1,Arsenal,71,3-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/105/02,105,https://www.messistats.com/en/goals
+187,08-03-2011,EUR,FC Barcelona,3-1,Arsenal,45+3,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/105/02,105,https://www.messistats.com/en/goals
+186,02-03-2011,PRM,Valencia,0-1,FC Barcelona,77,0-1,,Left foot,10,https://www.messistats.com/en/detail/103/02,103,https://www.messistats.com/en/goals
+185,26-02-2011,PRM,Real Mallorca,0-3,FC Barcelona,38,0-1,,Head,10,https://www.messistats.com/en/detail/102/02,102,https://www.messistats.com/en/goals
+184,20-02-2011,PRM,FC Barcelona,2-1,Athletic de Bilbao,78,2-1,,Right foot,10,https://www.messistats.com/en/detail/101/02,101,https://www.messistats.com/en/goals
+183,09-02-2011,FRN,Argentina,2-1,Portugal,90,2-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/687/02,687,https://www.messistats.com/en/goals
+182,05-02-2011,PRM,FC Barcelona,3-0,Atlético Madrid,79,3-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/98/02,98,https://www.messistats.com/en/goals
+181,05-02-2011,PRM,FC Barcelona,3-0,Atlético Madrid,28,2-0,,Left foot,10,https://www.messistats.com/en/detail/98/02,98,https://www.messistats.com/en/goals
+180,05-02-2011,PRM,FC Barcelona,3-0,Atlético Madrid,17,1-0,,Left foot,10,https://www.messistats.com/en/detail/98/02,98,https://www.messistats.com/en/goals
+179,29-01-2011,PRM,Hercules Alicante,0-3,FC Barcelona,89,0-3,,Left foot,10,https://www.messistats.com/en/detail/96/02,96,https://www.messistats.com/en/goals
+178,29-01-2011,PRM,Hercules Alicante,0-3,FC Barcelona,87,0-2,,Left foot,10,https://www.messistats.com/en/detail/96/02,96,https://www.messistats.com/en/goals
+177,26-01-2011,CUP,FC Barcelona,5-0,UD Almería,16,3-0,,Left foot,10,https://www.messistats.com/en/detail/95/02,95,https://www.messistats.com/en/goals
+176,26-01-2011,CUP,FC Barcelona,5-0,UD Almería,9,1-0,,Left foot,10,https://www.messistats.com/en/detail/95/02,95,https://www.messistats.com/en/goals
+175,22-01-2011,PRM,FC Barcelona,3-0,Racing Santander,33,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/94/02,94,https://www.messistats.com/en/goals
+174,19-01-2011,CUP,Real Betis,3-1,FC Barcelona,38,2-1,,Left foot,10,https://www.messistats.com/en/detail/93/02,93,https://www.messistats.com/en/goals
+173,12-01-2011,CUP,FC Barcelona,5-0,Real Betis,73,3-0,,Left foot,10,https://www.messistats.com/en/detail/91/02,91,https://www.messistats.com/en/goals
+172,12-01-2011,CUP,FC Barcelona,5-0,Real Betis,62,2-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/91/02,91,https://www.messistats.com/en/goals
+171,12-01-2011,CUP,FC Barcelona,5-0,Real Betis,44,1-0,,Left foot,10,https://www.messistats.com/en/detail/91/02,91,https://www.messistats.com/en/goals
+170,08-01-2011,PRM,Deportivo La Coruña,0-4,FC Barcelona,52,0-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/90/02,90,https://www.messistats.com/en/goals
+169,12-12-2010,PRM,FC Barcelona,5-0,Real Sociedad,87,4-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/85/02,85,https://www.messistats.com/en/goals
+168,12-12-2010,PRM,FC Barcelona,5-0,Real Sociedad,47,3-0,,Left foot,10,https://www.messistats.com/en/detail/85/02,85,https://www.messistats.com/en/goals
+167,04-12-2010,PRM,Osasuna,0-3,FC Barcelona,83,0-3,Penalty,Left foot,10,https://www.messistats.com/en/detail/83/02,83,https://www.messistats.com/en/goals
+166,04-12-2010,PRM,Osasuna,0-3,FC Barcelona,65,0-2,,Left foot,10,https://www.messistats.com/en/detail/83/02,83,https://www.messistats.com/en/goals
+165,24-11-2010,EUR,Panathinaikos,0-3,FC Barcelona,62,0-2,,Left foot,10,https://www.messistats.com/en/detail/81/02,81,https://www.messistats.com/en/goals
+164,20-11-2010,PRM,UD Almería,0-8,FC Barcelona,67,0-7,Rebound,Left foot,10,https://www.messistats.com/en/detail/80/02,80,https://www.messistats.com/en/goals
+163,20-11-2010,PRM,UD Almería,0-8,FC Barcelona,37,0-5,Rebound,Left foot,10,https://www.messistats.com/en/detail/80/02,80,https://www.messistats.com/en/goals
+162,20-11-2010,PRM,UD Almería,0-8,FC Barcelona,17,0-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/80/02,80,https://www.messistats.com/en/goals
+161,17-11-2010,FRN,Argentina,1-0,Brazil,90+2,1-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/686/02,686,https://www.messistats.com/en/goals
+160,13-11-2010,PRM,FC Barcelona,3-1,Villarreal,83,3-1,,Left foot,10,https://www.messistats.com/en/detail/79/02,79,https://www.messistats.com/en/goals
+159,13-11-2010,PRM,FC Barcelona,3-1,Villarreal,58,2-1,,Right foot,10,https://www.messistats.com/en/detail/79/02,79,https://www.messistats.com/en/goals
+158,10-11-2010,CUP,FC Barcelona,5-1,AD Ceuta,68,5-1,,Left foot,10,https://www.messistats.com/en/detail/78/02,78,https://www.messistats.com/en/goals
+157,07-11-2010,PRM,Getafe,1-3,FC Barcelona,23,0-1,,Left foot,10,https://www.messistats.com/en/detail/77/02,77,https://www.messistats.com/en/goals
+156,02-11-2010,EUR,FC Copenhagen,1-1,FC Barcelona,31,0-1,,Right foot,10,https://www.messistats.com/en/detail/76/02,76,https://www.messistats.com/en/goals
+155,30-10-2010,PRM,FC Barcelona,5-0,Sevilla,64,4-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/75/02,75,https://www.messistats.com/en/goals
+154,30-10-2010,PRM,FC Barcelona,5-0,Sevilla,4,1-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/75/02,75,https://www.messistats.com/en/goals
+153,23-10-2010,PRM,Real Zaragoza,0-2,FC Barcelona,66,0-2,,Left foot,10,https://www.messistats.com/en/detail/73/02,73,https://www.messistats.com/en/goals
+152,23-10-2010,PRM,Real Zaragoza,0-2,FC Barcelona,42,0-1,,Left foot,10,https://www.messistats.com/en/detail/73/02,73,https://www.messistats.com/en/goals
+151,20-10-2010,EUR,FC Barcelona,2-0,FC Copenhagen,90+2,2-0,,Left foot,10,https://www.messistats.com/en/detail/72/02,72,https://www.messistats.com/en/goals
+150,20-10-2010,EUR,FC Barcelona,2-0,FC Copenhagen,19,1-0,,Left foot,10,https://www.messistats.com/en/detail/72/02,72,https://www.messistats.com/en/goals
+149,03-10-2010,PRM,FC Barcelona,1-1,Real Mallorca,21,1-0,,Left foot,10,https://www.messistats.com/en/detail/70/02,70,https://www.messistats.com/en/goals
+148,19-09-2010,PRM,Atlético Madrid,1-2,FC Barcelona,13,0-1,,Left foot,10,https://www.messistats.com/en/detail/66/02,66,https://www.messistats.com/en/goals
+147,14-09-2010,EUR,FC Barcelona,5-1,Panathinaikos,45,3-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/65/02,65,https://www.messistats.com/en/goals
+146,14-09-2010,EUR,FC Barcelona,5-1,Panathinaikos,22,1-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/65/02,65,https://www.messistats.com/en/goals
+145,07-09-2010,FRN,Argentina,4-1,Spain,10,1-0,Field goal,Left foot,10,https://www.messistats.com/en/detail/684/02,684,https://www.messistats.com/en/goals
+144,29-08-2010,PRM,Racing Santander,0-3,FC Barcelona,3,0-1,,Right foot,10,https://www.messistats.com/en/detail/63/02,63,https://www.messistats.com/en/goals
+143,21-08-2010,SUP,FC Barcelona,4-0,Sevilla,90,4-0,,Left foot,10,https://www.messistats.com/en/detail/62/02,62,https://www.messistats.com/en/goals
+142,21-08-2010,SUP,FC Barcelona,4-0,Sevilla,43,3-0,,Right foot,10,https://www.messistats.com/en/detail/62/02,62,https://www.messistats.com/en/goals
+141,21-08-2010,SUP,FC Barcelona,4-0,Sevilla,24,2-0,,Left foot,10,https://www.messistats.com/en/detail/62/02,62,https://www.messistats.com/en/goals
+140,16-05-2010,PRM,FC Barcelona,4-0,Real Valladolid,76,4-0,,Left foot,10,https://www.messistats.com/en/detail/534/02,534,https://www.messistats.com/en/goals
+139,16-05-2010,PRM,FC Barcelona,4-0,Real Valladolid,62,3-0,,Right foot,10,https://www.messistats.com/en/detail/534/02,534,https://www.messistats.com/en/goals
+138,08-05-2010,PRM,Sevilla,2-3,FC Barcelona,5,0-1,,Left foot,10,https://www.messistats.com/en/detail/558/02,558,https://www.messistats.com/en/goals
+137,04-05-2010,PRM,FC Barcelona,4-1,Tenerife,90+3,4-1,,Right foot,10,https://www.messistats.com/en/detail/570/02,570,https://www.messistats.com/en/goals
+136,04-05-2010,PRM,FC Barcelona,4-1,Tenerife,17,1-0,,Right foot,10,https://www.messistats.com/en/detail/570/02,570,https://www.messistats.com/en/goals
+135,01-05-2010,PRM,Villarreal,1-4,FC Barcelona,88,1-4,,Left foot,10,https://www.messistats.com/en/detail/565/02,565,https://www.messistats.com/en/goals
+134,01-05-2010,PRM,Villarreal,1-4,FC Barcelona,19,0-1,,Left foot,10,https://www.messistats.com/en/detail/565/02,565,https://www.messistats.com/en/goals
+133,10-04-2010,PRM,Real Madrid,0-2,FC Barcelona,33,0-1,,Right foot,10,https://www.messistats.com/en/detail/553/02,553,https://www.messistats.com/en/goals
+132,06-04-2010,EUR,FC Barcelona,4-1,Arsenal,88,4-1,Rebound,Left foot,10,https://www.messistats.com/en/detail/528/02,528,https://www.messistats.com/en/goals
+131,06-04-2010,EUR,FC Barcelona,4-1,Arsenal,42,3-1,,Left foot,10,https://www.messistats.com/en/detail/528/02,528,https://www.messistats.com/en/goals
+130,06-04-2010,EUR,FC Barcelona,4-1,Arsenal,37,2-1,,Right foot,10,https://www.messistats.com/en/detail/528/02,528,https://www.messistats.com/en/goals
+129,06-04-2010,EUR,FC Barcelona,4-1,Arsenal,21,1-1,,Left foot,10,https://www.messistats.com/en/detail/528/02,528,https://www.messistats.com/en/goals
+128,03-04-2010,PRM,FC Barcelona,4-1,Athletic de Bilbao,67,4-0,,Left foot,10,https://www.messistats.com/en/detail/578/02,578,https://www.messistats.com/en/goals
+127,21-03-2010,PRM,Real Zaragoza,2-4,FC Barcelona,78,0-3,,Left foot,10,https://www.messistats.com/en/detail/556/02,556,https://www.messistats.com/en/goals
+126,21-03-2010,PRM,Real Zaragoza,2-4,FC Barcelona,66,0-2,Solo run,Left foot,10,https://www.messistats.com/en/detail/556/02,556,https://www.messistats.com/en/goals
+125,21-03-2010,PRM,Real Zaragoza,2-4,FC Barcelona,5,0-1,,Head,10,https://www.messistats.com/en/detail/556/02,556,https://www.messistats.com/en/goals
+124,17-03-2010,EUR,FC Barcelona,4-0,VfB Stuttgart,60,3-0,,Left foot,10,https://www.messistats.com/en/detail/527/02,527,https://www.messistats.com/en/goals
+123,17-03-2010,EUR,FC Barcelona,4-0,VfB Stuttgart,13,1-0,Solo run,Left foot,10,https://www.messistats.com/en/detail/527/02,527,https://www.messistats.com/en/goals
+122,14-03-2010,PRM,FC Barcelona,3-0,Valencia,83,3-0,,Right foot,10,https://www.messistats.com/en/detail/577/02,577,https://www.messistats.com/en/goals
+121,14-03-2010,PRM,FC Barcelona,3-0,Valencia,81,2-0,,Left foot,10,https://www.messistats.com/en/detail/577/02,577,https://www.messistats.com/en/goals
+120,14-03-2010,PRM,FC Barcelona,3-0,Valencia,56,1-0,,Left foot,10,https://www.messistats.com/en/detail/577/02,577,https://www.messistats.com/en/goals
+119,06-03-2010,PRM,UD Almería,2-2,FC Barcelona,66,2-2,,Left foot,10,https://www.messistats.com/en/detail/562/02,562,https://www.messistats.com/en/goals
+118,06-03-2010,PRM,UD Almería,2-2,FC Barcelona,42,1-1,Free kick,Left foot,10,https://www.messistats.com/en/detail/562/02,562,https://www.messistats.com/en/goals
+117,27-02-2010,PRM,FC Barcelona,2-1,Málaga,84,2-1,Field goal,Right foot,10,https://www.messistats.com/en/detail/523/02,523,https://www.messistats.com/en/goals
+116,06-02-2010,PRM,FC Barcelona,2-1,Getafe,7,1-0,,Left foot,10,https://www.messistats.com/en/detail/573/02,573,https://www.messistats.com/en/goals
+115,23-01-2010,PRM,Real Valladolid,0-3,FC Barcelona,56,0-3,,Left foot,10,https://www.messistats.com/en/detail/555/02,555,https://www.messistats.com/en/goals
+114,16-01-2010,PRM,FC Barcelona,4-0,Sevilla,90+1,4-0,,Left foot,10,https://www.messistats.com/en/detail/575/02,575,https://www.messistats.com/en/goals
+113,16-01-2010,PRM,FC Barcelona,4-0,Sevilla,85,3-0,,Left foot,10,https://www.messistats.com/en/detail/575/02,575,https://www.messistats.com/en/goals
+112,10-01-2010,PRM,Tenerife,0-5,FC Barcelona,75,0-4,,Left foot,10,https://www.messistats.com/en/detail/561/02,561,https://www.messistats.com/en/goals
+111,10-01-2010,PRM,Tenerife,0-5,FC Barcelona,45,0-3,,Right foot,10,https://www.messistats.com/en/detail/561/02,561,https://www.messistats.com/en/goals
+110,10-01-2010,PRM,Tenerife,0-5,FC Barcelona,36,0-1,,Left foot,10,https://www.messistats.com/en/detail/561/02,561,https://www.messistats.com/en/goals
+109,19-12-2009,WCT,Estudiantes La Plata,1-2,FC Barcelona,110,1-2,,Chest,10,https://www.messistats.com/en/detail/546/02,546,https://www.messistats.com/en/goals
+108,16-12-2009,WCT,Atlante,1-3,FC Barcelona,55,1-2,,Left foot,10,https://www.messistats.com/en/detail/540/02,540,https://www.messistats.com/en/goals
+107,09-12-2009,EUR,Dynamo Kyiv,1-2,FC Barcelona,86,1-2,Free kick,Left foot,10,https://www.messistats.com/en/detail/544/02,544,https://www.messistats.com/en/goals
+106,05-12-2009,PRM,Deportivo La Coruña,1-3,FC Barcelona,80,1-2,,Head,10,https://www.messistats.com/en/detail/543/02,543,https://www.messistats.com/en/goals
+105,05-12-2009,PRM,Deportivo La Coruña,1-3,FC Barcelona,27,0-1,,Left foot,10,https://www.messistats.com/en/detail/543/02,543,https://www.messistats.com/en/goals
+104,14-11-2009,FRN,Spain,2-1,Argentina,61,1-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/672/02,672,https://www.messistats.com/en/goals
+103,10-11-2009,CUP,FC Barcelona,5-0,Cultural Leonesa,64,4-0,,Left foot,10,https://www.messistats.com/en/detail/521/02,521,https://www.messistats.com/en/goals
+102,07-11-2009,PRM,FC Barcelona,4-2,Real Mallorca,87,4-1,Penalty,Left foot,10,https://www.messistats.com/en/detail/574/02,574,https://www.messistats.com/en/goals
+101,25-10-2009,PRM,FC Barcelona,6-1,Real Zaragoza,80,5-1,Field goal,Left foot,10,https://www.messistats.com/en/detail/522/02,522,https://www.messistats.com/en/goals
+100,29-09-2009,EUR,FC Barcelona,2-0,Dynamo Kyiv,26,1-0,,Left foot,10,https://www.messistats.com/en/detail/525/02,525,https://www.messistats.com/en/goals
+99,22-09-2009,PRM,Racing Santander,1-4,FC Barcelona,63,0-4,,Left foot,10,https://www.messistats.com/en/detail/552/02,552,https://www.messistats.com/en/goals
+98,22-09-2009,PRM,Racing Santander,1-4,FC Barcelona,24,0-2,,Left foot,10,https://www.messistats.com/en/detail/552/02,552,https://www.messistats.com/en/goals
+97,19-09-2009,PRM,FC Barcelona,5-2,Atlético Madrid,90+4,5-2,,Right foot,10,https://www.messistats.com/en/detail/568/02,568,https://www.messistats.com/en/goals
+96,19-09-2009,PRM,FC Barcelona,5-2,Atlético Madrid,16,2-0,,Left foot,10,https://www.messistats.com/en/detail/568/02,568,https://www.messistats.com/en/goals
+95,12-09-2009,PRM,Getafe,0-2,FC Barcelona,80,0-2,,Head,10,https://www.messistats.com/en/detail/547/02,547,https://www.messistats.com/en/goals
+94,23-08-2009,SUP,FC Barcelona,3-0,Athletic de Bilbao,68,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/579/02,579,https://www.messistats.com/en/goals
+93,23-08-2009,SUP,FC Barcelona,3-0,Athletic de Bilbao,50,1-0,,Right foot,10,https://www.messistats.com/en/detail/579/02,579,https://www.messistats.com/en/goals
+92,27-05-2009,EUR,FC Barcelona,2-0,Manchester United,70,2-0,,Head,10,https://www.messistats.com/en/detail/519/02,519,https://www.messistats.com/en/goals
+91,13-05-2009,CUP,Athletic de Bilbao,1-4,FC Barcelona,55,1-2,,Left foot,10,https://www.messistats.com/en/detail/516/02,516,https://www.messistats.com/en/goals
+90,02-05-2009,PRM,Real Madrid,2-6,FC Barcelona,75,2-5,,Left foot,10,https://www.messistats.com/en/detail/513/02,513,https://www.messistats.com/en/goals
+89,02-05-2009,PRM,Real Madrid,2-6,FC Barcelona,36,1-3,,Left foot,10,https://www.messistats.com/en/detail/513/02,513,https://www.messistats.com/en/goals
+88,25-04-2009,PRM,Valencia,2-2,FC Barcelona,24,0-1,,Left foot,10,https://www.messistats.com/en/detail/511/02,511,https://www.messistats.com/en/goals
+87,18-04-2009,PRM,Getafe,0-1,FC Barcelona,19,0-1,,Left foot,10,https://www.messistats.com/en/detail/509/02,509,https://www.messistats.com/en/goals
+86,08-04-2009,EUR,FC Barcelona,4-0,Bayern München,38,3-0,,Right foot,10,https://www.messistats.com/en/detail/506/02,506,https://www.messistats.com/en/goals
+85,08-04-2009,EUR,FC Barcelona,4-0,Bayern München,9,1-0,,Left foot,10,https://www.messistats.com/en/detail/506/02,506,https://www.messistats.com/en/goals
+84,28-03-2009,WCQ,Argentina,4-0,Venezuela,26,1-0,,Left foot,10,https://www.messistats.com/en/detail/661/02,661,https://www.messistats.com/en/goals
+83,22-03-2009,PRM,FC Barcelona,6-0,Málaga,25,2-0,,Right foot,10,https://www.messistats.com/en/detail/504/02,504,https://www.messistats.com/en/goals
+82,11-03-2009,EUR,FC Barcelona,5-2,Olympique Lyonnais,40,3-0,,Left foot,10,https://www.messistats.com/en/detail/502/02,502,https://www.messistats.com/en/goals
+81,07-03-2009,PRM,FC Barcelona,2-0,Athletic de Bilbao,32,2-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/501/02,501,https://www.messistats.com/en/goals
+80,04-03-2009,CUP,Real Mallorca,1-1,FC Barcelona,81,1-1,,Left foot,10,https://www.messistats.com/en/detail/500/02,500,https://www.messistats.com/en/goals
+79,01-03-2009,PRM,Atlético Madrid,4-3,FC Barcelona,30,0-2,,Left foot,10,https://www.messistats.com/en/detail/499/02,499,https://www.messistats.com/en/goals
+78,11-02-2009,FRN,France,0-2,Argentina,83,0-2,Solo run,Left foot,18,https://www.messistats.com/en/detail/660/02,660,https://www.messistats.com/en/goals
+77,01-02-2009,PRM,Racing Santander,1-2,FC Barcelona,81,1-2,,Right foot,10,https://www.messistats.com/en/detail/493/02,493,https://www.messistats.com/en/goals
+76,01-02-2009,PRM,Racing Santander,1-2,FC Barcelona,65,1-1,Rebound,Right foot,10,https://www.messistats.com/en/detail/493/02,493,https://www.messistats.com/en/goals
+75,24-01-2009,PRM,FC Barcelona,4-1,Numancia,76,4-1,Rebound,Right foot,10,https://www.messistats.com/en/detail/491/02,491,https://www.messistats.com/en/goals
+74,24-01-2009,PRM,FC Barcelona,4-1,Numancia,49,1-0,,Left foot,10,https://www.messistats.com/en/detail/491/02,491,https://www.messistats.com/en/goals
+73,17-01-2009,PRM,FC Barcelona,5-0,Deportivo La Coruña,21,1-0,,Left foot,10,https://www.messistats.com/en/detail/489/02,489,https://www.messistats.com/en/goals
+72,11-01-2009,PRM,Osasuna,2-3,FC Barcelona,85,2-3,,Left foot,10,https://www.messistats.com/en/detail/487/02,487,https://www.messistats.com/en/goals
+71,06-01-2009,CUP,Atlético Madrid,1-3,FC Barcelona,80,1-3,,Right foot,10,https://www.messistats.com/en/detail/486/02,486,https://www.messistats.com/en/goals
+70,06-01-2009,CUP,Atlético Madrid,1-3,FC Barcelona,57,0-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/486/02,486,https://www.messistats.com/en/goals
+69,06-01-2009,CUP,Atlético Madrid,1-3,FC Barcelona,13,0-1,,Left foot,10,https://www.messistats.com/en/detail/486/02,486,https://www.messistats.com/en/goals
+68,13-12-2008,PRM,FC Barcelona,2-0,Real Madrid,90+1,2-0,,Left foot,10,https://www.messistats.com/en/detail/483/02,483,https://www.messistats.com/en/goals
+67,29-11-2008,PRM,Sevilla,0-3,FC Barcelona,90+2,0-3,,Left foot,10,https://www.messistats.com/en/detail/480/02,480,https://www.messistats.com/en/goals
+66,29-11-2008,PRM,Sevilla,0-3,FC Barcelona,78,0-2,,Left foot,10,https://www.messistats.com/en/detail/480/02,480,https://www.messistats.com/en/goals
+65,26-11-2008,EUR,Sporting Lisbon,2-5,FC Barcelona,49,0-3,,Left foot,10,https://www.messistats.com/en/detail/479/02,479,https://www.messistats.com/en/goals
+64,16-11-2008,PRM,Recreativo Huelva,0-2,FC Barcelona,52,0-1,,Left foot,10,https://www.messistats.com/en/detail/477/02,477,https://www.messistats.com/en/goals
+63,12-11-2008,CUP,FC Barcelona,1-0,Benidorm,87,1-0,Rebound,Left foot,10,https://www.messistats.com/en/detail/476/02,476,https://www.messistats.com/en/goals
+62,04-11-2008,EUR,FC Barcelona,1-1,FC Basel,62,1-0,,Left foot,10,https://www.messistats.com/en/detail/474/02,474,https://www.messistats.com/en/goals
+61,01-11-2008,PRM,Málaga,1-4,FC Barcelona,19,1-2,,Left foot,10,https://www.messistats.com/en/detail/473/02,473,https://www.messistats.com/en/goals
+60,22-10-2008,EUR,FC Basel,0-5,FC Barcelona,4,0-1,,Left foot,10,https://www.messistats.com/en/detail/470/02,470,https://www.messistats.com/en/goals
+59,11-10-2008,WCQ,Argentina,2-1,Uruguay,6,1-0,,Head,18,https://www.messistats.com/en/detail/657/02,657,https://www.messistats.com/en/goals
+58,04-10-2008,PRM,FC Barcelona,6-1,Atlético Madrid,9,3-0,Free kick,Left foot,10,https://www.messistats.com/en/detail/468/02,468,https://www.messistats.com/en/goals
+57,01-10-2008,EUR,Shakhtar Donetsk,1-2,FC Barcelona,90+4,1-2,,Left foot,10,https://www.messistats.com/en/detail/467/02,467,https://www.messistats.com/en/goals
+56,01-10-2008,EUR,Shakhtar Donetsk,1-2,FC Barcelona,87,1-1,Rebound,Right foot,10,https://www.messistats.com/en/detail/467/02,467,https://www.messistats.com/en/goals
+55,27-09-2008,PRM,Espanyol,1-2,FC Barcelona,90+7,1-2,Penalty,Left foot,10,https://www.messistats.com/en/detail/466/02,466,https://www.messistats.com/en/goals
+54,21-09-2008,PRM,Sporting Gijón,1-6,FC Barcelona,89,1-6,Field goal,Head,10,https://www.messistats.com/en/detail/464/02,464,https://www.messistats.com/en/goals
+53,21-09-2008,PRM,Sporting Gijón,1-6,FC Barcelona,85,1-5,Field goal,Left foot,10,https://www.messistats.com/en/detail/464/02,464,https://www.messistats.com/en/goals
+52,13-09-2008,PRM,FC Barcelona,1-1,Racing Santander,71,1-0,Penalty,Left foot,10,https://www.messistats.com/en/detail/462/02,462,https://www.messistats.com/en/goals
+51,05-06-2008,FRN,Mexico,1-4,Argentina,18,0-2,Field goal,Left foot,18,https://www.messistats.com/en/detail/650/02,650,https://www.messistats.com/en/goals
+50,04-05-2008,PRM,FC Barcelona,6-0,Valencia,6,1-0,Penalty,Left foot,19,https://www.messistats.com/en/detail/455/02,455,https://www.messistats.com/en/goals
+49,24-02-2008,PRM,FC Barcelona,5-1,Levante,44,2-1,,Left foot,19,https://www.messistats.com/en/detail/438/02,438,https://www.messistats.com/en/goals
+48,20-02-2008,EUR,Celtic,2-3,FC Barcelona,79,2-3,,Left foot,19,https://www.messistats.com/en/detail/437/02,437,https://www.messistats.com/en/goals
+47,20-02-2008,EUR,Celtic,2-3,FC Barcelona,18,1-1,,Left foot,19,https://www.messistats.com/en/detail/437/02,437,https://www.messistats.com/en/goals
+46,27-11-2007,EUR,Olympique Lyonnais,2-2,FC Barcelona,58,1-2,Penalty,Left foot,19,https://www.messistats.com/en/detail/419/02,419,https://www.messistats.com/en/goals
+45,24-11-2007,PRM,FC Barcelona,3-0,Recreativo Huelva,82,3-0,Penalty,Left foot,19,https://www.messistats.com/en/detail/418/02,418,https://www.messistats.com/en/goals
+44,21-11-2007,WCQ,Colombia,2-1,Argentina,36,0-1,Solo run,Left foot,18,https://www.messistats.com/en/detail/648/02,648,https://www.messistats.com/en/goals
+43,07-11-2007,EUR,FC Barcelona,2-0,Glasgow Rangers,43,2-0,Rebound,Left foot,19,https://www.messistats.com/en/detail/415/02,415,https://www.messistats.com/en/goals
+42,28-10-2007,PRM,FC Barcelona,2-0,UD Almería,81,2-0,Penalty,Left foot,19,https://www.messistats.com/en/detail/412/02,412,https://www.messistats.com/en/goals
+41,17-10-2007,WCQ,Venezuela,0-2,Argentina,43,0-2,Field goal,Left foot,18,https://www.messistats.com/en/detail/646/02,646,https://www.messistats.com/en/goals
+40,07-10-2007,PRM,FC Barcelona,3-0,Atlético Madrid,19,2-0,,Left foot,19,https://www.messistats.com/en/detail/409/02,409,https://www.messistats.com/en/goals
+39,02-10-2007,EUR,VfB Stuttgart,0-2,FC Barcelona,67,0-2,,Right foot,19,https://www.messistats.com/en/detail/408/02,408,https://www.messistats.com/en/goals
+38,29-09-2007,PRM,Levante,1-4,FC Barcelona,51,0-4,,Left foot,19,https://www.messistats.com/en/detail/407/02,407,https://www.messistats.com/en/goals
+37,26-09-2007,PRM,FC Barcelona,4-1,Real Zaragoza,11,2-1,,Left foot,19,https://www.messistats.com/en/detail/406/02,406,https://www.messistats.com/en/goals
+36,26-09-2007,PRM,FC Barcelona,4-1,Real Zaragoza,5,1-0,,Left foot,19,https://www.messistats.com/en/detail/406/02,406,https://www.messistats.com/en/goals
+35,22-09-2007,PRM,FC Barcelona,2-1,Sevilla,80,2-0,Penalty,Left foot,19,https://www.messistats.com/en/detail/405/02,405,https://www.messistats.com/en/goals
+34,22-09-2007,PRM,FC Barcelona,2-1,Sevilla,74,1-0,,Left foot,19,https://www.messistats.com/en/detail/405/02,405,https://www.messistats.com/en/goals
+33,19-09-2007,EUR,FC Barcelona,3-0,Olympique Lyonnais,83,2-0,,Left foot,19,https://www.messistats.com/en/detail/404/02,404,https://www.messistats.com/en/goals
+32,12-07-2007,CPA,Mexico,0-3,Argentina,61,0-2,,Left foot,18,https://www.messistats.com/en/detail/641/02,641,https://www.messistats.com/en/goals
+31,09-07-2007,CPA,Argentina,4-0,Peru,61,2-0,,Left foot,18,https://www.messistats.com/en/detail/640/02,640,https://www.messistats.com/en/goals
+30,17-06-2007,PRM,Gimnàstic,1-5,FC Barcelona,51,0-4,,Left foot,19,https://www.messistats.com/en/detail/400/02,400,https://www.messistats.com/en/goals
+29,17-06-2007,PRM,Gimnàstic,1-5,FC Barcelona,35,0-2,,Left foot,19,https://www.messistats.com/en/detail/400/02,400,https://www.messistats.com/en/goals
+28,09-06-2007,PRM,FC Barcelona,2-2,Espanyol,57,2-1,,Right foot,19,https://www.messistats.com/en/detail/399/02,399,https://www.messistats.com/en/goals
+27,09-06-2007,PRM,FC Barcelona,2-2,Espanyol,43,1-1,,Hand,19,https://www.messistats.com/en/detail/399/02,399,https://www.messistats.com/en/goals
+26,05-06-2007,FRN,Argentina,4-3,Algeria,73,4-2,,Left foot,18,https://www.messistats.com/en/detail/636/02,636,https://www.messistats.com/en/goals
+25,05-06-2007,FRN,Argentina,4-3,Algeria,54,2-2,Penalty,Left foot,18,https://www.messistats.com/en/detail/636/02,636,https://www.messistats.com/en/goals
+24,20-05-2007,PRM,Atlético Madrid,0-6,FC Barcelona,80,0-5,,Left foot,19,https://www.messistats.com/en/detail/397/02,397,https://www.messistats.com/en/goals
+23,20-05-2007,PRM,Atlético Madrid,0-6,FC Barcelona,39,0-1,,Left foot,19,https://www.messistats.com/en/detail/397/02,397,https://www.messistats.com/en/goals
+22,18-04-2007,CUP,FC Barcelona,5-2,Getafe,45,3-0,,Left foot,19,https://www.messistats.com/en/detail/391/02,391,https://www.messistats.com/en/goals
+21,18-04-2007,CUP,FC Barcelona,5-2,Getafe,29,2-0,Solo run,Right foot,19,https://www.messistats.com/en/detail/391/02,391,https://www.messistats.com/en/goals
+20,31-03-2007,PRM,FC Barcelona,2-1,Deportivo La Coruña,45,1-0,,Left foot,19,https://www.messistats.com/en/detail/388/02,388,https://www.messistats.com/en/goals
+19,17-03-2007,PRM,Recreativo Huelva,0-4,FC Barcelona,86,0-4,,Left foot,19,https://www.messistats.com/en/detail/387/02,387,https://www.messistats.com/en/goals
+18,10-03-2007,PRM,FC Barcelona,3-3,Real Madrid,90,3-3,,Left foot,19,https://www.messistats.com/en/detail/386/02,386,https://www.messistats.com/en/goals
+17,10-03-2007,PRM,FC Barcelona,3-3,Real Madrid,28,2-2,Rebound,Left foot,19,https://www.messistats.com/en/detail/386/02,386,https://www.messistats.com/en/goals
+16,10-03-2007,PRM,FC Barcelona,3-3,Real Madrid,11,1-1,,Left foot,19,https://www.messistats.com/en/detail/386/02,386,https://www.messistats.com/en/goals
+15,15-10-2006,PRM,FC Barcelona,3-1,Sevilla,81,3-1,,Right foot,19,https://www.messistats.com/en/detail/352/02,352,https://www.messistats.com/en/goals
+14,27-09-2006,EUR,Werder Bremen,1-1,FC Barcelona,89,1-1,,Left foot,19,https://www.messistats.com/en/detail/350/02,350,https://www.messistats.com/en/goals
+13,09-09-2006,PRM,FC Barcelona,3-0,Osasuna,37,3-0,,Left foot,19,https://www.messistats.com/en/detail/346/02,346,https://www.messistats.com/en/goals
+12,28-08-2006,PRM,Celta de Vigo,2-3,FC Barcelona,60,1-2,,Left foot,19,https://www.messistats.com/en/detail/345/02,345,https://www.messistats.com/en/goals
+11,16-06-2006,WCP,Argentina,6-0,Serbia and Montenegro,88,6-0,,Right foot,19,https://www.messistats.com/en/detail/627/02,627,https://www.messistats.com/en/goals
+10,01-03-2006,FRN,Croatia,3-2,Argentina,6,1-2,,Left foot,19,https://www.messistats.com/en/detail/624/02,624,https://www.messistats.com/en/goals
+9,18-02-2006,PRM,FC Barcelona,5-1,Real Betis,85,5-1,Rebound,Left foot,19,https://www.messistats.com/en/detail/320/02,320,https://www.messistats.com/en/goals
+8,01-02-2006,CUP,FC Barcelona,2-1,Real Zaragoza,42,1-0,Field goal,Head,30,https://www.messistats.com/en/detail/317/02,317,https://www.messistats.com/en/goals
+7,29-01-2006,PRM,Real Mallorca,0-3,FC Barcelona,81,0-3,Field goal,Left foot,30,https://www.messistats.com/en/detail/316/02,316,https://www.messistats.com/en/goals
+6,29-01-2006,PRM,Real Mallorca,0-3,FC Barcelona,75,0-2,Field goal,Right foot,30,https://www.messistats.com/en/detail/316/02,316,https://www.messistats.com/en/goals
+5,22-01-2006,PRM,FC Barcelona,2-0,Alavés,81,2-0,Rebound,Left foot,30,https://www.messistats.com/en/detail/314/02,314,https://www.messistats.com/en/goals
+4,15-01-2006,PRM,FC Barcelona,2-1,Athletic de Bilbao,51,2-1,Rebound,Left foot,30,https://www.messistats.com/en/detail/313/02,313,https://www.messistats.com/en/goals
+3,27-11-2005,PRM,FC Barcelona,4-1,Racing Santander,52,2-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/304/02,304,https://www.messistats.com/en/goals
+2,02-11-2005,EUR,FC Barcelona,5-0,Panathinaikos,34,3-0,Field goal,Left foot,30,https://www.messistats.com/en/detail/300/02,300,https://www.messistats.com/en/goals
+1,01-05-2005,PRM,FC Barcelona,2-0,Albacete,90,2-0,,Left foot,30,https://www.messistats.com/en/detail/280/02,280,https://www.messistats.com/en/goals

@@ -1,0 +1,601 @@
+﻿index,date,competition,home_team,result,away_team,minute,assist_from,score,detail_url,match_id,source_url
+600,01-11-2026,PRM,New England Revolution,1-2,Inter Miami CF,83,"Segovia, Telasco",1-2,https://www.messistats.com/en/detail/1526/05,1526,https://www.messistats.com/en/received
+599,17-10-2026,PRM,Atlanta United FC,1-3,Inter Miami CF,56,"Berterame, German",0-2,https://www.messistats.com/en/detail/1525/05,1525,https://www.messistats.com/en/received
+598,17-10-2026,PRM,Atlanta United FC,1-3,Inter Miami CF,60,"Suárez, Luis",0-3,https://www.messistats.com/en/detail/1525/05,1525,https://www.messistats.com/en/received
+597,10-10-2026,PRM,Inter Miami CF,4-0,D.C. United,47,"Suárez, Luis",3-0,https://www.messistats.com/en/detail/1523/05,1523,https://www.messistats.com/en/received
+596,10-10-2026,PRM,Inter Miami CF,4-0,D.C. United,60,"De Paul, Rodrigo",4-0,https://www.messistats.com/en/detail/1523/05,1523,https://www.messistats.com/en/received
+595,16-09-2026,IUP,Inter Miami CF,2-0,Cruz Azul,24,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/1517/05,1517,https://www.messistats.com/en/received
+594,12-09-2026,PRM,Inter Miami CF,2-2,Nashville SC,62,"De Paul, Rodrigo",2-1,https://www.messistats.com/en/detail/1516/05,1516,https://www.messistats.com/en/received
+593,29-08-2026,PRM,Inter Miami CF,7-1,CF Montreal,83,"De Paul, Rodrigo",5-1,https://www.messistats.com/en/detail/1504/05,1504,https://www.messistats.com/en/received
+592,22-08-2026,PRM,Inter Miami CF,1-2,Toronto FC,82,"De Paul, Rodrigo",1-2,https://www.messistats.com/en/detail/1505/05,1505,https://www.messistats.com/en/received
+591,19-08-2026,PRM,Philadelphia Union,2-2,Inter Miami CF,26,"Fray, Ian",1-2,https://www.messistats.com/en/detail/1506/05,1506,https://www.messistats.com/en/received
+590,05-08-2026,NAM,Inter Miami CF,4-2,Atlético San Luis,11,"Allen, Noah",1-1,https://www.messistats.com/en/detail/1511/05,1511,https://www.messistats.com/en/received
+589,05-08-2026,NAM,Inter Miami CF,4-2,Atlético San Luis,44,"Allen, Noah",3-1,https://www.messistats.com/en/detail/1511/05,1511,https://www.messistats.com/en/received
+588,07-07-2026,WCP,Argentina,3-2,Egypt,84,"Montiel, Gonzalo",2-2,https://www.messistats.com/en/detail/1500/05,1500,https://www.messistats.com/en/received
+587,03-07-2026,WCP,Argentina,3-2,Cape Verde,29,"Martínez, Lisandro",1-0,https://www.messistats.com/en/detail/1499/05,1499,https://www.messistats.com/en/received
+586,22-06-2026,WCP,Argentina,2-0,Austria,38,"Medina, Facundo",1-0,https://www.messistats.com/en/detail/1497/05,1497,https://www.messistats.com/en/received
+585,16-06-2026,WCP,Argentina,3-0,Algeria,17,"De Paul, Rodrigo",1-0,https://www.messistats.com/en/detail/1496/05,1496,https://www.messistats.com/en/received
+584,16-06-2026,WCP,Argentina,3-0,Algeria,76,"González, Nicolás Iván",3-0,https://www.messistats.com/en/detail/1496/05,1496,https://www.messistats.com/en/received
+583,17-05-2026,PRM,Inter Miami CF,2-0,Portland Timbers,31,"Segovia, Telasco",1-0,https://www.messistats.com/en/detail/1492/05,1492,https://www.messistats.com/en/received
+582,13-05-2026,PRM,FC Cincinnati,3-5,Inter Miami CF,55,"De Paul, Rodrigo",2-2,https://www.messistats.com/en/detail/1491/05,1491,https://www.messistats.com/en/received
+581,09-05-2026,PRM,Toronto FC,2-4,Inter Miami CF,75,"De Paul, Rodrigo",0-4,https://www.messistats.com/en/detail/1490/05,1490,https://www.messistats.com/en/received
+580,02-05-2026,PRM,Inter Miami CF,3-4,Orlando City,34,"Suárez, Luis",3-0,https://www.messistats.com/en/detail/1488/05,1488,https://www.messistats.com/en/received
+579,18-04-2026,PRM,Colorado Rapids,2-3,Inter Miami CF,79,"De Paul, Rodrigo",2-3,https://www.messistats.com/en/detail/1484/05,1484,https://www.messistats.com/en/received
+578,04-04-2026,PRM,Inter Miami CF,2-2,Austin FC,10,"Fray, Ian",1-1,https://www.messistats.com/en/detail/1482/05,1482,https://www.messistats.com/en/received
+577,31-03-2026,FRN,Argentina,5-0,Zambia,43,"Mac Allister, Alexis",2-0,https://www.messistats.com/en/detail/1486/05,1486,https://www.messistats.com/en/received
+576,18-03-2026,NAM,Inter Miami CF,1-1,Nashville SC,7,"Reguilon, Sergio",1-0,https://www.messistats.com/en/detail/1480/05,1480,https://www.messistats.com/en/received
+575,07-03-2026,PRM,D.C. United,1-2,Inter Miami CF,27,"Silvetti, Mateo",0-2,https://www.messistats.com/en/detail/1478/05,1478,https://www.messistats.com/en/received
+574,01-03-2026,PRM,Orlando City,2-4,Inter Miami CF,57,"Segovia, Telasco",2-2,https://www.messistats.com/en/detail/1475/05,1475,https://www.messistats.com/en/received
+573,23-11-2025,PRM,FC Cincinnati,0-4,Inter Miami CF,19,"Silvetti, Mateo",0-1,https://www.messistats.com/en/detail/1472/05,1472,https://www.messistats.com/en/received
+572,14-11-2025,FRN,Angola,0-2,Argentina,82,"Martínez, Lautaro",0-2,https://www.messistats.com/en/detail/1471/05,1471,https://www.messistats.com/en/received
+571,08-11-2025,PRM,Inter Miami CF,4-0,Nashville SC,39,"Silvetti, Mateo",2-0,https://www.messistats.com/en/detail/1470/05,1470,https://www.messistats.com/en/received
+570,01-11-2025,PRM,Nashville SC,2-1,Inter Miami CF,90,"De Paul, Rodrigo",2-1,https://www.messistats.com/en/detail/1469/05,1469,https://www.messistats.com/en/received
+569,24-10-2025,PRM,Inter Miami CF,3-1,Nashville SC,19,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/1468/05,1468,https://www.messistats.com/en/received
+568,19-10-2025,PRM,Nashville SC,2-5,Inter Miami CF,35,"Alba, Jordi",0-1,https://www.messistats.com/en/detail/1465/05,1465,https://www.messistats.com/en/received
+567,19-10-2025,PRM,Nashville SC,2-5,Inter Miami CF,81,"Fray, Ian",2-4,https://www.messistats.com/en/detail/1465/05,1465,https://www.messistats.com/en/received
+566,11-10-2025,PRM,Inter Miami CF,4-0,Atlanta United FC,39,"Rodriguez, Baltasar",1-0,https://www.messistats.com/en/detail/1464/05,1464,https://www.messistats.com/en/received
+565,11-10-2025,PRM,Inter Miami CF,4-0,Atlanta United FC,87,"Alba, Jordi",4-0,https://www.messistats.com/en/detail/1464/05,1464,https://www.messistats.com/en/received
+564,24-09-2025,PRM,New York City FC,0-4,Inter Miami CF,74,"Busquets, Sergio",0-2,https://www.messistats.com/en/detail/1460/05,1460,https://www.messistats.com/en/received
+563,24-09-2025,PRM,New York City FC,0-4,Inter Miami CF,86,"Weigandt, Marcelo",0-4,https://www.messistats.com/en/detail/1460/05,1460,https://www.messistats.com/en/received
+562,20-09-2025,PRM,Inter Miami CF,3-2,D.C. United,66,"Alba, Jordi",2-1,https://www.messistats.com/en/detail/1459/05,1459,https://www.messistats.com/en/received
+561,20-09-2025,PRM,Inter Miami CF,3-2,D.C. United,85,"Busquets, Sergio",3-1,https://www.messistats.com/en/detail/1459/05,1459,https://www.messistats.com/en/received
+560,16-09-2025,PRM,Inter Miami CF,3-1,Seatlle Sounders,41,"Alba, Jordi",2-0,https://www.messistats.com/en/detail/1457/05,1457,https://www.messistats.com/en/received
+559,04-09-2025,WCQ,Argentina,3-0,Venezuela,39,"Álvarez, Julián",1-0,https://www.messistats.com/en/detail/1453/05,1453,https://www.messistats.com/en/received
+558,04-09-2025,WCQ,Argentina,3-0,Venezuela,80,"Almada, Thiago",3-0,https://www.messistats.com/en/detail/1453/05,1453,https://www.messistats.com/en/received
+557,27-08-2025,NAM,Inter Miami CF,3-1,Orlando City,88,"Alba, Jordi",2-1,https://www.messistats.com/en/detail/1452/05,1452,https://www.messistats.com/en/received
+556,16-08-2025,PRM,Inter Miami CF,3-1,Los Angeles Galaxy,84,"De Paul, Rodrigo",2-1,https://www.messistats.com/en/detail/1448/05,1448,https://www.messistats.com/en/received
+555,19-07-2025,PRM,New York Red Bulls,1-5,Inter Miami CF,60,"Busquets, Sergio",1-4,https://www.messistats.com/en/detail/1443/05,1443,https://www.messistats.com/en/received
+554,19-07-2025,PRM,New York Red Bulls,1-5,Inter Miami CF,75,"Suárez, Luis",1-5,https://www.messistats.com/en/detail/1443/05,1443,https://www.messistats.com/en/received
+553,09-07-2025,PRM,New England Revolution,1-2,Inter Miami CF,38,"Busquets, Sergio",0-2,https://www.messistats.com/en/detail/1440/05,1440,https://www.messistats.com/en/received
+552,05-07-2025,PRM,CF Montreal,1-4,Inter Miami CF,40,"Suárez, Luis",1-2,https://www.messistats.com/en/detail/1438/05,1438,https://www.messistats.com/en/received
+551,31-05-2025,PRM,Inter Miami CF,5-1,Columbus Crew,24,"Busquets, Sergio",3-0,https://www.messistats.com/en/detail/1432/05,1432,https://www.messistats.com/en/received
+550,28-05-2025,PRM,Inter Miami CF,4-2,CF Montreal,27,"Busquets, Sergio",1-0,https://www.messistats.com/en/detail/1431/05,1431,https://www.messistats.com/en/received
+549,28-05-2025,PRM,Inter Miami CF,4-2,CF Montreal,87,"Suárez, Luis",4-1,https://www.messistats.com/en/detail/1431/05,1431,https://www.messistats.com/en/received
+548,10-05-2025,PRM,Minnesota United FC,4-1,Inter Miami CF,48,"Alba, Jordi",2-1,https://www.messistats.com/en/detail/1430/05,1430,https://www.messistats.com/en/received
+547,03-05-2025,PRM,Inter Miami CF,4-1,New York Red Bulls,67,"Segovia, Telasco",4-1,https://www.messistats.com/en/detail/1426/05,1426,https://www.messistats.com/en/received
+546,06-04-2025,PRM,Inter Miami CF,1-1,Toronto FC,45+5,"Segovia, Telasco",1-1,https://www.messistats.com/en/detail/1419/05,1419,https://www.messistats.com/en/received
+545,29-03-2025,PRM,Inter Miami CF,2-1,Philadelphia Union,57,"Suárez, Luis",2-0,https://www.messistats.com/en/detail/1415/05,1415,https://www.messistats.com/en/received
+544,13-03-2025,NAM,Cavalier F.C.,0-2,Inter Miami CF,90+2,"Morales, Santiago",0-2,https://www.messistats.com/en/detail/1413/05,1413,https://www.messistats.com/en/received
+543,25-02-2025,NAM,Inter Miami CF,3-1,Sporting Kansas City,19,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/1409/05,1409,https://www.messistats.com/en/received
+542,19-02-2025,NAM,Sporting Kansas City,0-1,Inter Miami CF,56,"Busquets, Sergio",0-1,https://www.messistats.com/en/detail/1407/05,1407,https://www.messistats.com/en/received
+541,09-11-2024,PRM,Inter Miami CF,2-3,Atlanta United FC,65,"Weigandt, Marcelo",2-2,https://www.messistats.com/en/detail/1390/05,1390,https://www.messistats.com/en/received
+540,19-10-2024,PRM,Inter Miami CF,6-2,New England Revolution,78,"Suárez, Luis",4-2,https://www.messistats.com/en/detail/1387/05,1387,https://www.messistats.com/en/received
+539,19-10-2024,PRM,Inter Miami CF,6-2,New England Revolution,81,"Alba, Jordi",5-2,https://www.messistats.com/en/detail/1387/05,1387,https://www.messistats.com/en/received
+538,19-10-2024,PRM,Inter Miami CF,6-2,New England Revolution,89,"Suárez, Luis",6-2,https://www.messistats.com/en/detail/1387/05,1387,https://www.messistats.com/en/received
+537,15-10-2024,WCQ,Argentina,6-0,Bolivia,19,"Martínez, Lautaro",1-0,https://www.messistats.com/en/detail/1383/05,1383,https://www.messistats.com/en/received
+536,15-10-2024,WCQ,Argentina,6-0,Bolivia,84,"Palacios, Exequiel",5-0,https://www.messistats.com/en/detail/1383/05,1383,https://www.messistats.com/en/received
+535,15-10-2024,WCQ,Argentina,6-0,Bolivia,86,"Paz, Nico",6-0,https://www.messistats.com/en/detail/1383/05,1383,https://www.messistats.com/en/received
+534,29-09-2024,PRM,Inter Miami CF,1-1,Charlotte FC,67,"Weigandt, Marcelo",1-1,https://www.messistats.com/en/detail/1378/05,1378,https://www.messistats.com/en/received
+533,15-09-2024,PRM,Inter Miami CF,3-1,Philadelphia Union,26,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/1381/05,1381,https://www.messistats.com/en/received
+532,15-09-2024,PRM,Inter Miami CF,3-1,Philadelphia Union,30,"Alba, Jordi",2-1,https://www.messistats.com/en/detail/1381/05,1381,https://www.messistats.com/en/received
+531,09-07-2024,CPA,Argentina,2-0,Canada,51,"Fernandez, Enzo",2-0,https://www.messistats.com/en/detail/1377/05,1377,https://www.messistats.com/en/received
+530,14-06-2024,FRN,Guatemala,1-4,Argentina,77,"Di María, Ángel",1-4,https://www.messistats.com/en/detail/1372/05,1372,https://www.messistats.com/en/received
+529,01-06-2024,PRM,Inter Miami CF,3-3,St. Louis City,25,"Alba, Jordi",1-1,https://www.messistats.com/en/detail/1370/05,1370,https://www.messistats.com/en/received
+528,29-05-2024,PRM,Inter Miami CF,1-3,Atlanta United FC,62,"Busquets, Sergio",1-1,https://www.messistats.com/en/detail/1369/05,1369,https://www.messistats.com/en/received
+527,04-05-2024,PRM,Inter Miami CF,6-2,New York Red Bulls,50,"Suárez, Luis",2-1,https://www.messistats.com/en/detail/1364/05,1364,https://www.messistats.com/en/received
+526,27-04-2024,PRM,New England Revolution,1-4,Inter Miami CF,32,"Taylor, Robert",1-1,https://www.messistats.com/en/detail/1363/05,1363,https://www.messistats.com/en/received
+525,27-04-2024,PRM,New England Revolution,1-4,Inter Miami CF,67,"Busquets, Sergio",1-2,https://www.messistats.com/en/detail/1363/05,1363,https://www.messistats.com/en/received
+524,20-04-2024,PRM,Inter Miami CF,3-1,Nashville SC,11,"Suárez, Luis",1-1,https://www.messistats.com/en/detail/1362/05,1362,https://www.messistats.com/en/received
+523,13-04-2024,PRM,Sporting Kansas City,2-3,Inter Miami CF,51,"Ruíz, David",1-2,https://www.messistats.com/en/detail/1361/05,1361,https://www.messistats.com/en/received
+522,06-04-2024,PRM,Inter Miami CF,2-2,Colorado Rapids,58,"Negri, Franco",1-1,https://www.messistats.com/en/detail/1359/05,1359,https://www.messistats.com/en/received
+521,13-03-2024,NAM,Inter Miami CF,3-1,Nashville SC,23,"Gómez, Diego",2-0,https://www.messistats.com/en/detail/1351/05,1351,https://www.messistats.com/en/received
+520,07-03-2024,NAM,Nashville SC,2-2,Inter Miami CF,52,"Suárez, Luis",2-1,https://www.messistats.com/en/detail/1350/05,1350,https://www.messistats.com/en/received
+519,02-03-2024,PRM,Inter Miami CF,5-0,Orlando City,62,"Suárez, Luis",5-0,https://www.messistats.com/en/detail/1349/05,1349,https://www.messistats.com/en/received
+518,25-02-2024,PRM,Los Angeles Galaxy,1-1,Inter Miami CF,90+2,"Alba, Jordi",1-1,https://www.messistats.com/en/detail/1348/05,1348,https://www.messistats.com/en/received
+517,17-10-2023,WCQ,Peru,0-2,Argentina,32,"González, Nicolás Iván",0-1,https://www.messistats.com/en/detail/1342/05,1342,https://www.messistats.com/en/received
+516,17-10-2023,WCQ,Peru,0-2,Argentina,42,"Fernandez, Enzo",0-2,https://www.messistats.com/en/detail/1342/05,1342,https://www.messistats.com/en/received
+515,26-08-2023,PRM,New York Red Bulls,0-2,Inter Miami CF,89,"Cremaschi, Benja",0-2,https://www.messistats.com/en/detail/1323/05,1323,https://www.messistats.com/en/received
+514,15-08-2023,NAM,Philadelphia Union,1-4,Inter Miami CF,20,"Martínez, Josef",0-2,https://www.messistats.com/en/detail/1320/05,1320,https://www.messistats.com/en/received
+513,11-08-2023,NAM,Inter Miami CF,4-0,Charlotte FC,86,"Campana, Leonardo",4-0,https://www.messistats.com/en/detail/1319/05,1319,https://www.messistats.com/en/received
+512,06-08-2023,NAM,FC Dallas,4-4,Inter Miami CF,6,"Alba, Jordi",0-1,https://www.messistats.com/en/detail/1318/05,1318,https://www.messistats.com/en/received
+511,02-08-2023,NAM,Inter Miami CF,3-1,Orlando City,7,"Taylor, Robert",1-0,https://www.messistats.com/en/detail/1317/05,1317,https://www.messistats.com/en/received
+510,02-08-2023,NAM,Inter Miami CF,3-1,Orlando City,72,"Martínez, Josef",3-1,https://www.messistats.com/en/detail/1317/05,1317,https://www.messistats.com/en/received
+509,25-07-2023,NAM,Inter Miami CF,4-0,Atlanta United FC,22,"Taylor, Robert",2-0,https://www.messistats.com/en/detail/1316/05,1316,https://www.messistats.com/en/received
+508,15-06-2023,FRN,Argentina,2-0,Australia,2,"Fernandez, Enzo",1-0,https://www.messistats.com/en/detail/1313/05,1313,https://www.messistats.com/en/received
+507,27-05-2023,PRM,RC Strasbourg Alsace,1-1,Paris Saint-Germain,59,"Mbappé, Kylian",0-1,https://www.messistats.com/en/detail/1306/05,1306,https://www.messistats.com/en/received
+506,15-04-2023,PRM,Paris Saint-Germain,3-1,RC Lens,40,"Mbappé, Kylian",3-0,https://www.messistats.com/en/detail/1303/05,1303,https://www.messistats.com/en/received
+505,08-04-2023,PRM,OGC Nice,0-2,Paris Saint-Germain,26,"Mendes, Nuno",0-1,https://www.messistats.com/en/detail/1304/05,1304,https://www.messistats.com/en/received
+504,28-03-2023,FRN,Argentina,7-0,Curaçao,20,"Lo Celso, Giovani",1-0,https://www.messistats.com/en/detail/1302/05,1302,https://www.messistats.com/en/received
+503,28-03-2023,FRN,Argentina,7-0,Curaçao,33,"González, Nicolás Iván",3-0,https://www.messistats.com/en/detail/1302/05,1302,https://www.messistats.com/en/received
+502,28-03-2023,FRN,Argentina,7-0,Curaçao,37,"Lo Celso, Giovani",5-0,https://www.messistats.com/en/detail/1302/05,1302,https://www.messistats.com/en/received
+501,26-02-2023,PRM,Olympique Marseille,0-3,Paris Saint-Germain,29,"Mbappé, Kylian",0-2,https://www.messistats.com/en/detail/1296/05,1296,https://www.messistats.com/en/received
+500,04-02-2023,PRM,Paris Saint-Germain,2-1,Toulouse FC,58,"Hakimi, Achraf",2-1,https://www.messistats.com/en/detail/1287/05,1287,https://www.messistats.com/en/received
+499,01-02-2023,PRM,Montpellier Hérault SC,1-3,Paris Saint-Germain,72,"Ruiz, Fabian",0-2,https://www.messistats.com/en/detail/1286/05,1286,https://www.messistats.com/en/received
+498,11-01-2023,PRM,Paris Saint-Germain,2-0,Angers SCO,72,"Mukiele, Nordi",2-0,https://www.messistats.com/en/detail/1283/05,1283,https://www.messistats.com/en/received
+497,03-12-2022,WCP,Argentina,2-1,Australia,35,"Otamendi, Nicolás",1-0,https://www.messistats.com/en/detail/1277/05,1277,https://www.messistats.com/en/received
+496,26-11-2022,WCP,Argentina,2-0,Mexico,64,"Di María, Ángel",1-0,https://www.messistats.com/en/detail/1275/05,1275,https://www.messistats.com/en/received
+495,16-11-2022,FRN,United Arab Emirates,0-5,Argentina,44,"Di María, Ángel",0-4,https://www.messistats.com/en/detail/1273/05,1273,https://www.messistats.com/en/received
+494,29-10-2022,PRM,Paris Saint-Germain,4-3,ES Troyes AC,55,"Ramos, Sergio",2-2,https://www.messistats.com/en/detail/1269/05,1269,https://www.messistats.com/en/received
+493,25-10-2022,EUR,Paris Saint-Germain,7-2,Maccabi Haifa,19,"Mbappé, Kylian",1-0,https://www.messistats.com/en/detail/1267/05,1267,https://www.messistats.com/en/received
+492,25-10-2022,EUR,Paris Saint-Germain,7-2,Maccabi Haifa,44,"Mbappé, Kylian",4-1,https://www.messistats.com/en/detail/1267/05,1267,https://www.messistats.com/en/received
+491,21-10-2022,PRM,AC Ajaccio,0-3,Paris Saint-Germain,78,"Mbappé, Kylian",0-2,https://www.messistats.com/en/detail/1268/05,1268,https://www.messistats.com/en/received
+490,05-10-2022,EUR,Benfica,1-1,Paris Saint-Germain,22,Neymar,0-1,https://www.messistats.com/en/detail/1263/05,1263,https://www.messistats.com/en/received
+489,27-09-2022,FRN,Argentina,3-0,Jamaica,87,"Lo Celso, Giovani",2-0,https://www.messistats.com/en/detail/1261/05,1261,https://www.messistats.com/en/received
+488,18-09-2022,PRM,Olympique Lyonnais,0-1,Paris Saint-Germain,5,Neymar,0-1,https://www.messistats.com/en/detail/1259/05,1259,https://www.messistats.com/en/received
+487,21-08-2022,PRM,Lille OSC,1-7,Paris Saint-Germain,28,"Mendes, Nuno",0-2,https://www.messistats.com/en/detail/1252/05,1252,https://www.messistats.com/en/received
+486,06-08-2022,PRM,Clermont Foot 63,0-5,Paris Saint-Germain,80,Neymar,0-4,https://www.messistats.com/en/detail/1250/05,1250,https://www.messistats.com/en/received
+485,06-08-2022,PRM,Clermont Foot 63,0-5,Paris Saint-Germain,86,"Paredes, Leandro",0-5,https://www.messistats.com/en/detail/1250/05,1250,https://www.messistats.com/en/received
+484,05-06-2022,FRN,Argentina,5-0,Estonia,45,"Gomez, Papu",2-0,https://www.messistats.com/en/detail/1245/05,1245,https://www.messistats.com/en/received
+483,05-06-2022,FRN,Argentina,5-0,Estonia,47,"Molina, Nahuel",3-0,https://www.messistats.com/en/detail/1245/05,1245,https://www.messistats.com/en/received
+482,14-05-2022,PRM,Montpellier Hérault SC,0-4,Paris Saint-Germain,6,"Mbappé, Kylian",0-1,https://www.messistats.com/en/detail/1247/05,1247,https://www.messistats.com/en/received
+481,14-05-2022,PRM,Montpellier Hérault SC,0-4,Paris Saint-Germain,20,"Mbappé, Kylian",0-2,https://www.messistats.com/en/detail/1247/05,1247,https://www.messistats.com/en/received
+480,23-04-2022,PRM,Paris Saint-Germain,1-1,RC Lens,68,Neymar,1-0,https://www.messistats.com/en/detail/1236/05,1236,https://www.messistats.com/en/received
+479,03-04-2022,PRM,Paris Saint-Germain,5-1,FC Lorient,73,"Mbappé, Kylian",4-1,https://www.messistats.com/en/detail/1232/05,1232,https://www.messistats.com/en/received
+478,26-03-2022,WCQ,Argentina,3-0,Venezuela,82,"Di María, Ángel",3-0,https://www.messistats.com/en/detail/1229/05,1229,https://www.messistats.com/en/received
+477,07-12-2021,EUR,Paris Saint-Germain,4-1,Club Brugge,38,"Mbappé, Kylian",3-0,https://www.messistats.com/en/detail/1213/05,1213,https://www.messistats.com/en/received
+476,20-11-2021,PRM,Paris Saint-Germain,3-1,FC Nantes,87,"Mbappé, Kylian",3-1,https://www.messistats.com/en/detail/1208/05,1208,https://www.messistats.com/en/received
+475,10-10-2021,WCQ,Argentina,3-0,Uruguay,38,"Lo Celso, Giovani",1-0,https://www.messistats.com/en/detail/1200/05,1200,https://www.messistats.com/en/received
+474,28-09-2021,EUR,Paris Saint-Germain,2-0,Manchester City,74,"Mbappé, Kylian",2-0,https://www.messistats.com/en/detail/1197/05,1197,https://www.messistats.com/en/received
+473,09-09-2021,WCQ,Argentina,3-0,Bolivia,14,"Paredes, Leandro",1-0,https://www.messistats.com/en/detail/1192/05,1192,https://www.messistats.com/en/received
+472,28-06-2021,CPA,Bolivia,1-4,Argentina,42,"Agüero, Sergio",0-3,https://www.messistats.com/en/detail/1180/05,1180,https://www.messistats.com/en/received
+471,16-05-2021,PRM,FC Barcelona,1-2,Celta de Vigo,28,"Busquets, Sergio",1-0,https://www.messistats.com/en/detail/1174/05,1174,https://www.messistats.com/en/received
+470,29-04-2021,PRM,FC Barcelona,1-2,Granada,23,"Griezmann, Antoine",1-0,https://www.messistats.com/en/detail/1170/05,1170,https://www.messistats.com/en/received
+469,22-04-2021,PRM,FC Barcelona,5-2,Getafe,8,"Busquets, Sergio",1-0,https://www.messistats.com/en/detail/1169/05,1169,https://www.messistats.com/en/received
+468,17-04-2021,CUP,Athletic de Bilbao,0-4,FC Barcelona,68,"de Jong, Frenkie",0-3,https://www.messistats.com/en/detail/1168/05,1168,https://www.messistats.com/en/received
+467,17-04-2021,CUP,Athletic de Bilbao,0-4,FC Barcelona,72,"Alba, Jordi",0-4,https://www.messistats.com/en/detail/1168/05,1168,https://www.messistats.com/en/received
+466,21-03-2021,PRM,Real Sociedad,1-6,FC Barcelona,57,"Busquets, Sergio",0-4,https://www.messistats.com/en/detail/1165/05,1165,https://www.messistats.com/en/received
+465,21-03-2021,PRM,Real Sociedad,1-6,FC Barcelona,89,"Alba, Jordi",1-6,https://www.messistats.com/en/detail/1165/05,1165,https://www.messistats.com/en/received
+464,15-03-2021,PRM,FC Barcelona,4-1,Huesca,13,"Busquets, Sergio",1-0,https://www.messistats.com/en/detail/1164/05,1164,https://www.messistats.com/en/received
+463,15-03-2021,PRM,FC Barcelona,4-1,Huesca,90,Trincão,4-1,https://www.messistats.com/en/detail/1164/05,1164,https://www.messistats.com/en/received
+462,10-03-2021,EUR,Paris Saint-Germain,1-1,FC Barcelona,37,Pedri,1-1,https://www.messistats.com/en/detail/1163/05,1163,https://www.messistats.com/en/received
+461,24-02-2021,PRM,FC Barcelona,3-0,Elche,48,"Braithwaite, Martin",1-0,https://www.messistats.com/en/detail/1159/05,1159,https://www.messistats.com/en/received
+460,24-02-2021,PRM,FC Barcelona,3-0,Elche,68,"de Jong, Frenkie",2-0,https://www.messistats.com/en/detail/1159/05,1159,https://www.messistats.com/en/received
+459,13-02-2021,PRM,FC Barcelona,5-1,Alavés,45+1,"Busquets, Sergio",2-0,https://www.messistats.com/en/detail/1156/05,1156,https://www.messistats.com/en/received
+458,13-02-2021,PRM,FC Barcelona,5-1,Alavés,75,"Griezmann, Antoine",4-1,https://www.messistats.com/en/detail/1156/05,1156,https://www.messistats.com/en/received
+457,07-02-2021,PRM,Real Betis,2-3,FC Barcelona,60,"Dembélé, Ousmane",1-1,https://www.messistats.com/en/detail/1154/05,1154,https://www.messistats.com/en/received
+456,27-01-2021,CUP,Rayo Vallecano,1-2,FC Barcelona,70,"Griezmann, Antoine",1-1,https://www.messistats.com/en/detail/1151/05,1151,https://www.messistats.com/en/received
+455,09-01-2021,PRM,Granada,0-4,FC Barcelona,35,"Griezmann, Antoine",0-2,https://www.messistats.com/en/detail/1146/05,1146,https://www.messistats.com/en/received
+454,06-01-2021,PRM,Athletic de Bilbao,2-3,FC Barcelona,38,Pedri,1-2,https://www.messistats.com/en/detail/1145/05,1145,https://www.messistats.com/en/received
+453,06-01-2021,PRM,Athletic de Bilbao,2-3,FC Barcelona,62,"Griezmann, Antoine",1-3,https://www.messistats.com/en/detail/1145/05,1145,https://www.messistats.com/en/received
+452,22-12-2020,PRM,Real Valladolid,0-3,FC Barcelona,65,Pedri,0-3,https://www.messistats.com/en/detail/1142/05,1142,https://www.messistats.com/en/received
+451,13-12-2020,PRM,FC Barcelona,1-0,Levante,76,"de Jong, Frenkie",1-0,https://www.messistats.com/en/detail/1139/05,1139,https://www.messistats.com/en/received
+450,29-11-2020,PRM,FC Barcelona,4-0,Osasuna,73,Trincão,4-0,https://www.messistats.com/en/detail/1135/05,1135,https://www.messistats.com/en/received
+449,07-11-2020,PRM,FC Barcelona,5-2,Real Betis,82,"Roberto, Sergi",4-2,https://www.messistats.com/en/detail/1130/05,1130,https://www.messistats.com/en/received
+448,19-07-2020,PRM,Alavés,0-5,FC Barcelona,34,"Puig, Ricard",0-2,https://www.messistats.com/en/detail/1116/05,1116,https://www.messistats.com/en/received
+447,19-07-2020,PRM,Alavés,0-5,FC Barcelona,75,"Alba, Jordi",0-5,https://www.messistats.com/en/detail/1116/05,1116,https://www.messistats.com/en/received
+446,13-06-2020,PRM,Real Mallorca,0-4,FC Barcelona,90+3,"Suárez, Luis",0-4,https://www.messistats.com/en/detail/1106/05,1106,https://www.messistats.com/en/received
+445,22-02-2020,PRM,FC Barcelona,5-0,Eibar,14,"Rakitić, Ivan",1-0,https://www.messistats.com/en/detail/1102/05,1102,https://www.messistats.com/en/received
+444,22-02-2020,PRM,FC Barcelona,5-0,Eibar,37,"Vidal, Arturo",2-0,https://www.messistats.com/en/detail/1102/05,1102,https://www.messistats.com/en/received
+443,30-01-2020,CUP,FC Barcelona,5-0,Leganés,89,"Rakitić, Ivan",5-0,https://www.messistats.com/en/detail/1097/05,1097,https://www.messistats.com/en/received
+442,19-01-2020,PRM,FC Barcelona,1-0,Granada,76,"Vidal, Arturo",1-0,https://www.messistats.com/en/detail/1094/05,1094,https://www.messistats.com/en/received
+441,09-01-2020,SUP,FC Barcelona,2-3,Atlético Madrid,51,"Suárez, Luis",1-1,https://www.messistats.com/en/detail/1093/05,1093,https://www.messistats.com/en/received
+440,21-12-2019,PRM,FC Barcelona,4-1,Alavés,69,"Suárez, Luis",3-1,https://www.messistats.com/en/detail/1091/05,1091,https://www.messistats.com/en/received
+439,07-12-2019,PRM,FC Barcelona,5-2,Real Mallorca,17,"Griezmann, Antoine",2-0,https://www.messistats.com/en/detail/1087/05,1087,https://www.messistats.com/en/received
+438,07-12-2019,PRM,FC Barcelona,5-2,Real Mallorca,41,"Rakitić, Ivan",3-1,https://www.messistats.com/en/detail/1087/05,1087,https://www.messistats.com/en/received
+437,07-12-2019,PRM,FC Barcelona,5-2,Real Mallorca,83,"Suárez, Luis",5-2,https://www.messistats.com/en/detail/1087/05,1087,https://www.messistats.com/en/received
+436,01-12-2019,PRM,Atlético Madrid,0-1,FC Barcelona,86,"Suárez, Luis",0-1,https://www.messistats.com/en/detail/1086/05,1086,https://www.messistats.com/en/received
+435,27-11-2019,EUR,FC Barcelona,3-1,Borussia Dortmund,33,"Suárez, Luis",2-0,https://www.messistats.com/en/detail/1085/05,1085,https://www.messistats.com/en/received
+434,29-10-2019,PRM,FC Barcelona,5-1,Real Valladolid,75,"Rakitić, Ivan",4-1,https://www.messistats.com/en/detail/1078/05,1078,https://www.messistats.com/en/received
+433,23-10-2019,EUR,Slavia Prague,1-2,FC Barcelona,3,Arthur,0-1,https://www.messistats.com/en/detail/1077/05,1077,https://www.messistats.com/en/received
+432,19-10-2019,PRM,Eibar,0-3,FC Barcelona,58,"Griezmann, Antoine",0-2,https://www.messistats.com/en/detail/1076/05,1076,https://www.messistats.com/en/received
+431,08-06-2019,FRN,Argentina,5-1,Nicaragua,37,"Lo Celso, Giovani",1-0,https://www.messistats.com/en/detail/1059/05,1059,https://www.messistats.com/en/received
+430,19-05-2019,PRM,Eibar,2-2,FC Barcelona,31,"Vidal, Arturo",0-1,https://www.messistats.com/en/detail/1057/05,1057,https://www.messistats.com/en/received
+429,19-05-2019,PRM,Eibar,2-2,FC Barcelona,32,"Rakitić, Ivan",0-2,https://www.messistats.com/en/detail/1057/05,1057,https://www.messistats.com/en/received
+428,27-04-2019,PRM,FC Barcelona,1-0,Levante,62,"Vidal, Arturo",1-0,https://www.messistats.com/en/detail/1052/05,1052,https://www.messistats.com/en/received
+427,30-03-2019,PRM,FC Barcelona,2-0,Espanyol,89,"Malcom, Malcom",2-0,https://www.messistats.com/en/detail/1043/05,1043,https://www.messistats.com/en/received
+426,17-03-2019,PRM,Real Betis,1-4,FC Barcelona,45+2,"Suárez, Luis",0-2,https://www.messistats.com/en/detail/1041/05,1041,https://www.messistats.com/en/received
+425,17-03-2019,PRM,Real Betis,1-4,FC Barcelona,85,"Rakitić, Ivan",1-4,https://www.messistats.com/en/detail/1041/05,1041,https://www.messistats.com/en/received
+424,23-02-2019,PRM,Sevilla,2-4,FC Barcelona,26,"Rakitić, Ivan",1-1,https://www.messistats.com/en/detail/1036/05,1036,https://www.messistats.com/en/received
+423,23-02-2019,PRM,Sevilla,2-4,FC Barcelona,67,"Dembélé, Ousmane",2-2,https://www.messistats.com/en/detail/1036/05,1036,https://www.messistats.com/en/received
+422,02-02-2019,PRM,FC Barcelona,2-2,Valencia,64,"Vidal, Arturo",2-2,https://www.messistats.com/en/detail/1031/05,1031,https://www.messistats.com/en/received
+421,30-01-2019,CUP,FC Barcelona,6-1,Sevilla,90+2,"Alba, Jordi",6-1,https://www.messistats.com/en/detail/1030/05,1030,https://www.messistats.com/en/received
+420,27-01-2019,PRM,Girona,0-2,FC Barcelona,68,"Alba, Jordi",0-2,https://www.messistats.com/en/detail/1029/05,1029,https://www.messistats.com/en/received
+419,20-01-2019,PRM,FC Barcelona,3-1,Leganés,90+2,"Alba, Jordi",3-1,https://www.messistats.com/en/detail/1027/05,1027,https://www.messistats.com/en/received
+418,17-01-2019,CUP,FC Barcelona,3-0,Levante,54,"Semedo, Nelson",3-0,https://www.messistats.com/en/detail/1026/05,1026,https://www.messistats.com/en/received
+417,13-01-2019,PRM,FC Barcelona,3-0,Eibar,53,"Suárez, Luis",2-0,https://www.messistats.com/en/detail/1024/05,1024,https://www.messistats.com/en/received
+416,22-12-2018,PRM,FC Barcelona,2-0,Celta de Vigo,45,"Alba, Jordi",2-0,https://www.messistats.com/en/detail/1022/05,1022,https://www.messistats.com/en/received
+415,16-12-2018,PRM,Levante,0-5,FC Barcelona,43,"Busquets, Sergio",0-2,https://www.messistats.com/en/detail/1021/05,1021,https://www.messistats.com/en/received
+414,16-12-2018,PRM,Levante,0-5,FC Barcelona,60,"Vidal, Arturo",0-4,https://www.messistats.com/en/detail/1021/05,1021,https://www.messistats.com/en/received
+413,28-11-2018,EUR,PSV Eindhoven,1-2,FC Barcelona,61,"Dembélé, Ousmane",0-1,https://www.messistats.com/en/detail/1017/05,1017,https://www.messistats.com/en/received
+412,11-11-2018,PRM,FC Barcelona,3-4,Real Betis,90+2,"Vidal, Arturo",3-4,https://www.messistats.com/en/detail/1010/05,1010,https://www.messistats.com/en/received
+411,20-10-2018,PRM,FC Barcelona,4-2,Sevilla,12,"Suárez, Luis",2-0,https://www.messistats.com/en/detail/1009/05,1009,https://www.messistats.com/en/received
+410,07-10-2018,PRM,Valencia,1-1,FC Barcelona,23,"Suárez, Luis",1-1,https://www.messistats.com/en/detail/1008/05,1008,https://www.messistats.com/en/received
+409,03-10-2018,EUR,Tottenham Hotspur F.C.,2-4,FC Barcelona,56,"Alba, Jordi",1-3,https://www.messistats.com/en/detail/1007/05,1007,https://www.messistats.com/en/received
+408,03-10-2018,EUR,Tottenham Hotspur F.C.,2-4,FC Barcelona,90,"Alba, Jordi",2-4,https://www.messistats.com/en/detail/1007/05,1007,https://www.messistats.com/en/received
+407,23-09-2018,PRM,FC Barcelona,2-2,Girona,19,"Vidal, Arturo",1-0,https://www.messistats.com/en/detail/1004/05,1004,https://www.messistats.com/en/received
+406,18-09-2018,EUR,FC Barcelona,4-0,PSV Eindhoven,77,"Rakitić, Ivan",3-0,https://www.messistats.com/en/detail/1003/05,1003,https://www.messistats.com/en/received
+405,18-09-2018,EUR,FC Barcelona,4-0,PSV Eindhoven,87,"Suárez, Luis",4-0,https://www.messistats.com/en/detail/1003/05,1003,https://www.messistats.com/en/received
+404,02-09-2018,PRM,FC Barcelona,8-2,Huesca,16,"Rakitić, Ivan",1-1,https://www.messistats.com/en/detail/999/05,999,https://www.messistats.com/en/received
+403,02-09-2018,PRM,FC Barcelona,8-2,Huesca,61,"Coutinho, Phillipe",6-2,https://www.messistats.com/en/detail/999/05,999,https://www.messistats.com/en/received
+402,18-08-2018,PRM,FC Barcelona,3-0,Alavés,90+2,"Suárez, Luis",3-0,https://www.messistats.com/en/detail/997/05,997,https://www.messistats.com/en/received
+401,26-06-2018,WCP,Nigeria,1-2,Argentina,14,"Banega, Éver",0-1,https://www.messistats.com/en/detail/994/05,994,https://www.messistats.com/en/received
+400,29-05-2018,FRN,Argentina,4-0,Haiti,66,"Pavón, Cristian",3-0,https://www.messistats.com/en/detail/991/05,991,https://www.messistats.com/en/received
+399,09-05-2018,PRM,FC Barcelona,5-1,Villarreal,45,"Iniesta, Andrés",3-0,https://www.messistats.com/en/detail/988/05,988,https://www.messistats.com/en/received
+398,06-05-2018,PRM,FC Barcelona,2-2,Real Madrid,52,"Suárez, Luis",2-1,https://www.messistats.com/en/detail/987/05,987,https://www.messistats.com/en/received
+397,29-04-2018,PRM,Deportivo La Coruña,2-4,FC Barcelona,38,"Suárez, Luis",0-2,https://www.messistats.com/en/detail/986/05,986,https://www.messistats.com/en/received
+396,29-04-2018,PRM,Deportivo La Coruña,2-4,FC Barcelona,82,"Suárez, Luis",2-3,https://www.messistats.com/en/detail/986/05,986,https://www.messistats.com/en/received
+395,29-04-2018,PRM,Deportivo La Coruña,2-4,FC Barcelona,85,"Suárez, Luis",2-4,https://www.messistats.com/en/detail/986/05,986,https://www.messistats.com/en/received
+394,21-04-2018,CUP,Sevilla,0-5,FC Barcelona,31,"Alba, Jordi",0-2,https://www.messistats.com/en/detail/985/05,985,https://www.messistats.com/en/received
+393,07-04-2018,PRM,FC Barcelona,3-1,Leganés,32,"Coutinho, Phillipe",2-0,https://www.messistats.com/en/detail/981/05,981,https://www.messistats.com/en/received
+392,07-04-2018,PRM,FC Barcelona,3-1,Leganés,87,"Dembélé, Ousmane",3-1,https://www.messistats.com/en/detail/981/05,981,https://www.messistats.com/en/received
+391,31-03-2018,PRM,Sevilla,2-2,FC Barcelona,89,"Coutinho, Phillipe",2-2,https://www.messistats.com/en/detail/979/05,979,https://www.messistats.com/en/received
+390,18-03-2018,PRM,FC Barcelona,2-0,Athletic de Bilbao,30,"Dembélé, Ousmane",2-0,https://www.messistats.com/en/detail/976/05,976,https://www.messistats.com/en/received
+389,14-03-2018,EUR,FC Barcelona,3-0,Chelsea,3,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/975/05,975,https://www.messistats.com/en/received
+388,14-03-2018,EUR,FC Barcelona,3-0,Chelsea,63,"Suárez, Luis",3-0,https://www.messistats.com/en/detail/975/05,975,https://www.messistats.com/en/received
+387,24-02-2018,PRM,FC Barcelona,6-1,Girona,30,"Suárez, Luis",2-1,https://www.messistats.com/en/detail/971/05,971,https://www.messistats.com/en/received
+386,20-02-2018,EUR,Chelsea,1-1,FC Barcelona,75,"Iniesta, Andrés",1-1,https://www.messistats.com/en/detail/970/05,970,https://www.messistats.com/en/received
+385,21-01-2018,PRM,Real Betis,0-5,FC Barcelona,64,"Busquets, Sergio",0-2,https://www.messistats.com/en/detail/962/05,962,https://www.messistats.com/en/received
+384,21-01-2018,PRM,Real Betis,0-5,FC Barcelona,80,"Suárez, Luis",0-4,https://www.messistats.com/en/detail/962/05,962,https://www.messistats.com/en/received
+383,11-01-2018,CUP,FC Barcelona,5-0,Celta de Vigo,13,"Alba, Jordi",1-0,https://www.messistats.com/en/detail/959/05,959,https://www.messistats.com/en/received
+382,11-01-2018,CUP,FC Barcelona,5-0,Celta de Vigo,15,"Alba, Jordi",2-0,https://www.messistats.com/en/detail/959/05,959,https://www.messistats.com/en/received
+381,07-01-2018,PRM,FC Barcelona,3-0,Levante,12,"Alba, Jordi",1-0,https://www.messistats.com/en/detail/958/05,958,https://www.messistats.com/en/received
+380,10-12-2017,PRM,Villarreal,0-2,FC Barcelona,83,"Busquets, Sergio",0-2,https://www.messistats.com/en/detail/954/05,954,https://www.messistats.com/en/received
+379,02-12-2017,PRM,FC Barcelona,2-2,Celta de Vigo,22,Paulinho,1-1,https://www.messistats.com/en/detail/952/05,952,https://www.messistats.com/en/received
+378,28-10-2017,PRM,Athletic de Bilbao,0-2,FC Barcelona,36,"Alba, Jordi",0-1,https://www.messistats.com/en/detail/943/05,943,https://www.messistats.com/en/received
+377,10-10-2017,WCQ,Ecuador,1-3,Argentina,12,"Di María, Ángel",1-1,https://www.messistats.com/en/detail/938/05,938,https://www.messistats.com/en/received
+376,10-10-2017,WCQ,Ecuador,1-3,Argentina,63,"Pérez, Enzo",1-3,https://www.messistats.com/en/detail/938/05,938,https://www.messistats.com/en/received
+375,01-10-2017,PRM,FC Barcelona,3-0,Las Palmas,71,"Suarez, Denis",2-0,https://www.messistats.com/en/detail/936/05,936,https://www.messistats.com/en/received
+374,01-10-2017,PRM,FC Barcelona,3-0,Las Palmas,77,"Suárez, Luis",3-0,https://www.messistats.com/en/detail/936/05,936,https://www.messistats.com/en/received
+373,19-09-2017,PRM,FC Barcelona,6-1,Eibar,59,"Busquets, Sergio",4-1,https://www.messistats.com/en/detail/933/05,933,https://www.messistats.com/en/received
+372,19-09-2017,PRM,FC Barcelona,6-1,Eibar,62,Paulinho,5-1,https://www.messistats.com/en/detail/933/05,933,https://www.messistats.com/en/received
+371,19-09-2017,PRM,FC Barcelona,6-1,Eibar,87,"Vidal, Aleix",6-1,https://www.messistats.com/en/detail/933/05,933,https://www.messistats.com/en/received
+370,12-09-2017,EUR,FC Barcelona,3-0,Juventus,45,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/930/05,930,https://www.messistats.com/en/received
+369,12-09-2017,EUR,FC Barcelona,3-0,Juventus,69,"Iniesta, Andrés",3-0,https://www.messistats.com/en/detail/930/05,930,https://www.messistats.com/en/received
+368,09-09-2017,PRM,FC Barcelona,5-0,Espanyol,26,"Rakitić, Ivan",1-0,https://www.messistats.com/en/detail/929/05,929,https://www.messistats.com/en/received
+367,09-09-2017,PRM,FC Barcelona,5-0,Espanyol,35,"Alba, Jordi",2-0,https://www.messistats.com/en/detail/929/05,929,https://www.messistats.com/en/received
+366,09-09-2017,PRM,FC Barcelona,5-0,Espanyol,67,"Alba, Jordi",3-0,https://www.messistats.com/en/detail/929/05,929,https://www.messistats.com/en/received
+365,26-08-2017,PRM,Alavés,0-2,FC Barcelona,55,"Alba, Jordi",0-1,https://www.messistats.com/en/detail/926/05,926,https://www.messistats.com/en/received
+364,26-08-2017,PRM,Alavés,0-2,FC Barcelona,66,"Alcacér, Paco",0-2,https://www.messistats.com/en/detail/926/05,926,https://www.messistats.com/en/received
+363,27-05-2017,CUP,FC Barcelona,3-1,Alavés,30,Neymar,1-0,https://www.messistats.com/en/detail/920/05,920,https://www.messistats.com/en/received
+362,06-05-2017,PRM,FC Barcelona,4-1,Villarreal,45,"Busquets, Sergio",2-1,https://www.messistats.com/en/detail/917/05,917,https://www.messistats.com/en/received
+361,26-04-2017,PRM,FC Barcelona,7-1,Osasuna,61,"Rakitić, Ivan",4-1,https://www.messistats.com/en/detail/915/05,915,https://www.messistats.com/en/received
+360,23-04-2017,PRM,Real Madrid,2-3,FC Barcelona,33,"Rakitić, Ivan",1-1,https://www.messistats.com/en/detail/914/05,914,https://www.messistats.com/en/received
+359,23-04-2017,PRM,Real Madrid,2-3,FC Barcelona,90+2,"Alba, Jordi",2-3,https://www.messistats.com/en/detail/914/05,914,https://www.messistats.com/en/received
+358,15-04-2017,PRM,FC Barcelona,3-2,Real Sociedad,17,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/912/05,912,https://www.messistats.com/en/received
+357,05-04-2017,PRM,FC Barcelona,3-0,Sevilla,28,"Suárez, Luis",2-0,https://www.messistats.com/en/detail/909/05,909,https://www.messistats.com/en/received
+356,19-03-2017,PRM,FC Barcelona,4-2,Valencia,53,"Mascherano, Javier",3-2,https://www.messistats.com/en/detail/905/05,905,https://www.messistats.com/en/received
+355,01-03-2017,PRM,FC Barcelona,6-1,Sporting Gijón,9,"Mascherano, Javier",1-0,https://www.messistats.com/en/detail/901/05,901,https://www.messistats.com/en/received
+354,19-02-2017,PRM,FC Barcelona,2-1,Leganés,4,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/899/05,899,https://www.messistats.com/en/received
+353,01-02-2017,CUP,Atlético Madrid,1-2,FC Barcelona,33,"Rakitić, Ivan",0-2,https://www.messistats.com/en/detail/894/05,894,https://www.messistats.com/en/received
+352,22-01-2017,PRM,Eibar,0-4,FC Barcelona,50,"Suárez, Luis",0-2,https://www.messistats.com/en/detail/891/05,891,https://www.messistats.com/en/received
+351,18-12-2016,PRM,FC Barcelona,4-1,Espanyol,90,"Suárez, Luis",4-1,https://www.messistats.com/en/detail/884/05,884,https://www.messistats.com/en/received
+350,10-12-2016,PRM,Osasuna,0-3,FC Barcelona,72,"Alba, Jordi",0-2,https://www.messistats.com/en/detail/883/05,883,https://www.messistats.com/en/received
+349,06-12-2016,EUR,FC Barcelona,4-0,Borussia Mönchengladbach,16,"Turan, Arda",1-0,https://www.messistats.com/en/detail/882/05,882,https://www.messistats.com/en/received
+348,27-11-2016,PRM,Real Sociedad,1-1,FC Barcelona,59,Neymar,1-1,https://www.messistats.com/en/detail/879/05,879,https://www.messistats.com/en/received
+347,23-11-2016,EUR,Celtic,0-2,FC Barcelona,24,Neymar,0-1,https://www.messistats.com/en/detail/878/05,878,https://www.messistats.com/en/received
+346,06-11-2016,PRM,Sevilla,1-2,FC Barcelona,43,Neymar,1-1,https://www.messistats.com/en/detail/874/05,874,https://www.messistats.com/en/received
+345,01-11-2016,EUR,Manchester City,3-1,FC Barcelona,21,Neymar,0-1,https://www.messistats.com/en/detail/873/05,873,https://www.messistats.com/en/received
+344,22-10-2016,PRM,Valencia,2-3,FC Barcelona,22,"Rakitić, Ivan",0-1,https://www.messistats.com/en/detail/871/05,871,https://www.messistats.com/en/received
+343,19-10-2016,EUR,FC Barcelona,4-0,Manchester City,17,"Iniesta, Andrés",1-0,https://www.messistats.com/en/detail/870/05,870,https://www.messistats.com/en/received
+342,19-10-2016,EUR,FC Barcelona,4-0,Manchester City,61,"Iniesta, Andrés",2-0,https://www.messistats.com/en/detail/870/05,870,https://www.messistats.com/en/received
+341,19-10-2016,EUR,FC Barcelona,4-0,Manchester City,69,"Suárez, Luis",3-0,https://www.messistats.com/en/detail/870/05,870,https://www.messistats.com/en/received
+340,15-10-2016,PRM,FC Barcelona,4-0,Deportivo La Coruña,58,Neymar,4-0,https://www.messistats.com/en/detail/869/05,869,https://www.messistats.com/en/received
+339,17-09-2016,PRM,Leganés,1-5,FC Barcelona,15,"Suárez, Luis",0-1,https://www.messistats.com/en/detail/862/05,862,https://www.messistats.com/en/received
+338,13-09-2016,EUR,FC Barcelona,7-0,Celtic,3,Neymar,1-0,https://www.messistats.com/en/detail/861/05,861,https://www.messistats.com/en/received
+337,13-09-2016,EUR,FC Barcelona,7-0,Celtic,27,Neymar,2-0,https://www.messistats.com/en/detail/861/05,861,https://www.messistats.com/en/received
+336,13-09-2016,EUR,FC Barcelona,7-0,Celtic,60,"Suárez, Luis",5-0,https://www.messistats.com/en/detail/861/05,861,https://www.messistats.com/en/received
+335,20-08-2016,PRM,FC Barcelona,6-2,Real Betis,37,"Roberto, Sergi",2-1,https://www.messistats.com/en/detail/856/05,856,https://www.messistats.com/en/received
+334,20-08-2016,PRM,FC Barcelona,6-2,Real Betis,57,"Turan, Arda",5-1,https://www.messistats.com/en/detail/856/05,856,https://www.messistats.com/en/received
+333,17-08-2016,SUP,FC Barcelona,3-0,Sevilla,55,"Digne, Lucas",3-0,https://www.messistats.com/en/detail/855/05,855,https://www.messistats.com/en/received
+332,18-06-2016,CPA,Argentina,4-1,Venezuela,60,"Gaitan, Osvaldo",3-0,https://www.messistats.com/en/detail/851/05,851,https://www.messistats.com/en/received
+331,10-06-2016,CPA,Argentina,5-0,Panama,68,"Higuaín, Gonzalo",2-0,https://www.messistats.com/en/detail/849/05,849,https://www.messistats.com/en/received
+330,10-06-2016,CPA,Argentina,5-0,Panama,87,"Rojo, Marcos",4-0,https://www.messistats.com/en/detail/849/05,849,https://www.messistats.com/en/received
+329,20-04-2016,PRM,Deportivo La Coruña,0-8,FC Barcelona,73,"Suárez, Luis",0-6,https://www.messistats.com/en/detail/841/05,841,https://www.messistats.com/en/received
+328,17-04-2016,PRM,FC Barcelona,1-2,Valencia,63,"Alba, Jordi",1-2,https://www.messistats.com/en/detail/840/05,840,https://www.messistats.com/en/received
+327,12-03-2016,PRM,FC Barcelona,6-0,Getafe,40,"Turan, Arda",4-0,https://www.messistats.com/en/detail/831/05,831,https://www.messistats.com/en/received
+326,06-03-2016,PRM,Eibar,0-4,FC Barcelona,41,"El Haddadi, Munir",0-2,https://www.messistats.com/en/detail/830/05,830,https://www.messistats.com/en/received
+325,03-03-2016,PRM,Rayo Vallecano,1-5,FC Barcelona,23,Neymar,0-2,https://www.messistats.com/en/detail/829/05,829,https://www.messistats.com/en/received
+324,03-03-2016,PRM,Rayo Vallecano,1-5,FC Barcelona,72,"Busquets, Sergio",1-4,https://www.messistats.com/en/detail/829/05,829,https://www.messistats.com/en/received
+323,23-02-2016,EUR,Arsenal,0-2,FC Barcelona,71,Neymar,0-1,https://www.messistats.com/en/detail/827/05,827,https://www.messistats.com/en/received
+322,17-02-2016,PRM,Sporting Gijón,1-3,FC Barcelona,25,"Suárez, Luis",0-1,https://www.messistats.com/en/detail/825/05,825,https://www.messistats.com/en/received
+321,17-02-2016,PRM,Sporting Gijón,1-3,FC Barcelona,31,"Suárez, Luis",1-2,https://www.messistats.com/en/detail/825/05,825,https://www.messistats.com/en/received
+320,03-02-2016,CUP,FC Barcelona,7-0,Valencia,29,Neymar,3-0,https://www.messistats.com/en/detail/821/05,821,https://www.messistats.com/en/received
+319,03-02-2016,CUP,FC Barcelona,7-0,Valencia,58,"Suárez, Luis",4-0,https://www.messistats.com/en/detail/821/05,821,https://www.messistats.com/en/received
+318,30-01-2016,PRM,FC Barcelona,2-1,Atlético Madrid,30,"Alba, Jordi",1-1,https://www.messistats.com/en/detail/820/05,820,https://www.messistats.com/en/received
+317,23-01-2016,PRM,Málaga,1-2,FC Barcelona,51,"Correia, Adriano",1-2,https://www.messistats.com/en/detail/818/05,818,https://www.messistats.com/en/received
+316,09-01-2016,PRM,FC Barcelona,4-0,Granada,8,"Turan, Arda",1-0,https://www.messistats.com/en/detail/814/05,814,https://www.messistats.com/en/received
+315,09-01-2016,PRM,FC Barcelona,4-0,Granada,14,"Suárez, Luis",2-0,https://www.messistats.com/en/detail/814/05,814,https://www.messistats.com/en/received
+314,06-01-2016,CUP,FC Barcelona,4-1,Espanyol,13,"Iniesta, Andrés",1-1,https://www.messistats.com/en/detail/813/05,813,https://www.messistats.com/en/received
+313,30-12-2015,PRM,FC Barcelona,4-0,Real Betis,33,Neymar,2-0,https://www.messistats.com/en/detail/811/05,811,https://www.messistats.com/en/received
+312,20-12-2015,WCT,CA River Plate,0-3,FC Barcelona,36,Neymar,0-1,https://www.messistats.com/en/detail/810/05,810,https://www.messistats.com/en/received
+311,09-12-2015,EUR,Bayer Leverkusen,1-1,FC Barcelona,20,"Rakitić, Ivan",0-1,https://www.messistats.com/en/detail/807/05,807,https://www.messistats.com/en/received
+310,28-11-2015,PRM,FC Barcelona,4-0,Real Sociedad,90+1,Neymar,4-0,https://www.messistats.com/en/detail/804/05,804,https://www.messistats.com/en/received
+309,24-11-2015,EUR,FC Barcelona,6-1,AS Roma,18,"Suárez, Luis",2-0,https://www.messistats.com/en/detail/803/05,803,https://www.messistats.com/en/received
+308,12-09-2015,PRM,Atlético Madrid,1-2,FC Barcelona,77,"Suárez, Luis",1-2,https://www.messistats.com/en/detail/784/05,784,https://www.messistats.com/en/received
+307,08-09-2015,FRN,Argentina,2-2,Mexico,88,"Agüero, Sergio",2-2,https://www.messistats.com/en/detail/783/05,783,https://www.messistats.com/en/received
+306,04-09-2015,FRN,Argentina,7-0,Bolivia,66,"Casco, Milton",5-0,https://www.messistats.com/en/detail/782/05,782,https://www.messistats.com/en/received
+305,04-09-2015,FRN,Argentina,7-0,Bolivia,74,"Agüero, Sergio",6-0,https://www.messistats.com/en/detail/782/05,782,https://www.messistats.com/en/received
+304,17-08-2015,SUP,FC Barcelona,1-1,Athletic de Bilbao,43,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/779/05,779,https://www.messistats.com/en/received
+303,30-05-2015,CUP,Athletic de Bilbao,1-3,FC Barcelona,74,"Alves, Dani",0-3,https://www.messistats.com/en/detail/768/05,768,https://www.messistats.com/en/received
+302,23-05-2015,PRM,FC Barcelona,2-2,Deportivo La Coruña,5,Rafinha,1-0,https://www.messistats.com/en/detail/767/05,767,https://www.messistats.com/en/received
+301,23-05-2015,PRM,FC Barcelona,2-2,Deportivo La Coruña,59,Neymar,2-0,https://www.messistats.com/en/detail/767/05,767,https://www.messistats.com/en/received
+300,17-05-2015,PRM,Atlético Madrid,0-1,FC Barcelona,65,"Rodriguez, Pedro",0-1,https://www.messistats.com/en/detail/766/05,766,https://www.messistats.com/en/received
+299,06-05-2015,EUR,FC Barcelona,3-0,Bayern München,77,"Alves, Dani",1-0,https://www.messistats.com/en/detail/763/05,763,https://www.messistats.com/en/received
+298,06-05-2015,EUR,FC Barcelona,3-0,Bayern München,80,"Rakitić, Ivan",2-0,https://www.messistats.com/en/detail/763/05,763,https://www.messistats.com/en/received
+297,02-05-2015,PRM,Córdoba,0-8,FC Barcelona,46,"Alves, Dani",0-3,https://www.messistats.com/en/detail/762/05,762,https://www.messistats.com/en/received
+296,02-05-2015,PRM,Córdoba,0-8,FC Barcelona,80,"Suárez, Luis",0-6,https://www.messistats.com/en/detail/762/05,762,https://www.messistats.com/en/received
+295,28-04-2015,PRM,FC Barcelona,6-0,Getafe,47,"Suárez, Luis",6-0,https://www.messistats.com/en/detail/760/05,760,https://www.messistats.com/en/received
+294,25-04-2015,PRM,Espanyol,0-2,FC Barcelona,25,"Suárez, Luis",0-2,https://www.messistats.com/en/detail/759/05,759,https://www.messistats.com/en/received
+293,11-04-2015,PRM,Sevilla,2-2,FC Barcelona,14,Neymar,0-1,https://www.messistats.com/en/detail/755/05,755,https://www.messistats.com/en/received
+292,14-03-2015,PRM,Eibar,0-2,FC Barcelona,55,"Rakitić, Ivan",0-2,https://www.messistats.com/en/detail/750/05,750,https://www.messistats.com/en/received
+291,08-03-2015,PRM,FC Barcelona,6-1,Rayo Vallecano,68,"Rodriguez, Pedro",5-0,https://www.messistats.com/en/detail/749/05,749,https://www.messistats.com/en/received
+290,28-02-2015,PRM,Granada,1-3,FC Barcelona,70,"Suárez, Luis",1-3,https://www.messistats.com/en/detail/748/05,748,https://www.messistats.com/en/received
+289,15-02-2015,PRM,FC Barcelona,5-0,Levante,38,"Bartra, Marc",2-0,https://www.messistats.com/en/detail/591/05,591,https://www.messistats.com/en/received
+288,15-02-2015,PRM,FC Barcelona,5-0,Levante,59,"Rodriguez, Pedro",3-0,https://www.messistats.com/en/detail/591/05,591,https://www.messistats.com/en/received
+287,11-02-2015,CUP,FC Barcelona,3-1,Villarreal,41,"Suárez, Luis",1-0,https://www.messistats.com/en/detail/583/05,583,https://www.messistats.com/en/received
+286,01-02-2015,PRM,FC Barcelona,3-2,Villarreal,55,"Suárez, Luis",3-2,https://www.messistats.com/en/detail/584/05,584,https://www.messistats.com/en/received
+285,24-01-2015,PRM,Elche,0-6,FC Barcelona,88,"Bartra, Marc",0-5,https://www.messistats.com/en/detail/601/05,601,https://www.messistats.com/en/received
+284,18-01-2015,PRM,Deportivo La Coruña,0-4,FC Barcelona,10,"Rakitić, Ivan",0-1,https://www.messistats.com/en/detail/603/05,603,https://www.messistats.com/en/received
+283,18-01-2015,PRM,Deportivo La Coruña,0-4,FC Barcelona,33,"Suárez, Luis",0-2,https://www.messistats.com/en/detail/603/05,603,https://www.messistats.com/en/received
+282,18-01-2015,PRM,Deportivo La Coruña,0-4,FC Barcelona,62,"Rakitić, Ivan",0-3,https://www.messistats.com/en/detail/603/05,603,https://www.messistats.com/en/received
+281,10-12-2014,EUR,FC Barcelona,3-1,Paris Saint-Germain,19,"Suárez, Luis",1-1,https://www.messistats.com/en/detail/589/05,589,https://www.messistats.com/en/received
+280,07-12-2014,PRM,FC Barcelona,5-1,Espanyol,45,Xavi,1-1,https://www.messistats.com/en/detail/593/05,593,https://www.messistats.com/en/received
+279,07-12-2014,PRM,FC Barcelona,5-1,Espanyol,50,"Suárez, Luis",2-1,https://www.messistats.com/en/detail/593/05,593,https://www.messistats.com/en/received
+278,07-12-2014,PRM,FC Barcelona,5-1,Espanyol,81,"Rodriguez, Pedro",5-1,https://www.messistats.com/en/detail/593/05,593,https://www.messistats.com/en/received
+277,25-11-2014,EUR,APOEL FC,0-4,FC Barcelona,38,Rafinha,0-2,https://www.messistats.com/en/detail/600/05,600,https://www.messistats.com/en/received
+276,25-11-2014,EUR,APOEL FC,0-4,FC Barcelona,58,"Alves, Dani",0-3,https://www.messistats.com/en/detail/600/05,600,https://www.messistats.com/en/received
+275,25-11-2014,EUR,APOEL FC,0-4,FC Barcelona,87,"Rodriguez, Pedro",0-4,https://www.messistats.com/en/detail/600/05,600,https://www.messistats.com/en/received
+274,22-11-2014,PRM,FC Barcelona,5-1,Sevilla,72,Neymar,4-1,https://www.messistats.com/en/detail/588/05,588,https://www.messistats.com/en/received
+273,22-11-2014,PRM,FC Barcelona,5-1,Sevilla,78,Neymar,5-1,https://www.messistats.com/en/detail/588/05,588,https://www.messistats.com/en/received
+272,05-11-2014,EUR,Ajax,0-2,FC Barcelona,36,"Bartra, Marc",0-1,https://www.messistats.com/en/detail/599/05,599,https://www.messistats.com/en/received
+271,05-11-2014,EUR,Ajax,0-2,FC Barcelona,76,"Rodriguez, Pedro",0-2,https://www.messistats.com/en/detail/599/05,599,https://www.messistats.com/en/received
+270,21-10-2014,EUR,FC Barcelona,3-1,Ajax,24,"Iniesta, Andrés",2-0,https://www.messistats.com/en/detail/587/05,587,https://www.messistats.com/en/received
+269,18-10-2014,PRM,FC Barcelona,3-0,Eibar,74,Neymar,3-0,https://www.messistats.com/en/detail/580/05,580,https://www.messistats.com/en/received
+268,14-10-2014,FRN,Hong Kong,0-7,Argentina,66,"Banega, Éver",0-5,https://www.messistats.com/en/detail/743/05,743,https://www.messistats.com/en/received
+267,04-10-2014,PRM,Rayo Vallecano,0-2,FC Barcelona,35,"Piqué, Gerard",0-1,https://www.messistats.com/en/detail/609/05,609,https://www.messistats.com/en/received
+266,30-09-2014,EUR,Paris Saint-Germain,3-2,FC Barcelona,11,"Iniesta, Andrés",1-1,https://www.messistats.com/en/detail/597/05,597,https://www.messistats.com/en/received
+265,27-09-2014,PRM,FC Barcelona,6-0,Granada,62,"Alves, Dani",4-0,https://www.messistats.com/en/detail/592/05,592,https://www.messistats.com/en/received
+264,24-08-2014,PRM,FC Barcelona,3-0,Elche,42,"Busquets, Sergio",1-0,https://www.messistats.com/en/detail/586/05,586,https://www.messistats.com/en/received
+263,21-06-2014,WCP,Argentina,1-0,Iran,90+1,"Lavezzi, Ezequeil",1-0,https://www.messistats.com/en/detail/735/05,735,https://www.messistats.com/en/received
+262,07-06-2014,FRN,Argentina,2-0,Slovenia,75,"Agüero, Sergio",2-0,https://www.messistats.com/en/detail/733/05,733,https://www.messistats.com/en/received
+261,03-05-2014,PRM,FC Barcelona,2-2,Getafe,23,"Alves, Dani",1-0,https://www.messistats.com/en/detail/243/05,243,https://www.messistats.com/en/received
+260,27-04-2014,PRM,Villarreal,2-3,FC Barcelona,83,"Fábregas, Cesc",2-3,https://www.messistats.com/en/detail/242/05,242,https://www.messistats.com/en/received
+259,26-03-2014,PRM,FC Barcelona,3-0,Celta de Vigo,30,"Iniesta, Andrés",2-0,https://www.messistats.com/en/detail/234/05,234,https://www.messistats.com/en/received
+258,16-03-2014,PRM,FC Barcelona,7-0,Osasuna,18,"Sánchez, Alexis",1-0,https://www.messistats.com/en/detail/232/05,232,https://www.messistats.com/en/received
+257,16-03-2014,PRM,FC Barcelona,7-0,Osasuna,63,"Iniesta, Andrés",4-0,https://www.messistats.com/en/detail/232/05,232,https://www.messistats.com/en/received
+256,16-03-2014,PRM,FC Barcelona,7-0,Osasuna,88,"Alves, Dani",6-0,https://www.messistats.com/en/detail/232/05,232,https://www.messistats.com/en/received
+255,22-02-2014,PRM,Real Sociedad,3-1,FC Barcelona,36,"Montoya, Martín",1-1,https://www.messistats.com/en/detail/228/05,228,https://www.messistats.com/en/received
+254,15-02-2014,PRM,FC Barcelona,6-0,Rayo Vallecano,36,"Fábregas, Cesc",2-0,https://www.messistats.com/en/detail/226/05,226,https://www.messistats.com/en/received
+253,15-02-2014,PRM,FC Barcelona,6-0,Rayo Vallecano,68,"Sánchez, Alexis",5-0,https://www.messistats.com/en/detail/226/05,226,https://www.messistats.com/en/received
+252,09-02-2014,PRM,Sevilla,1-4,FC Barcelona,44,"Rodriguez, Pedro",1-2,https://www.messistats.com/en/detail/224/05,224,https://www.messistats.com/en/received
+251,09-02-2014,PRM,Sevilla,1-4,FC Barcelona,56,"Iniesta, Andrés",1-3,https://www.messistats.com/en/detail/224/05,224,https://www.messistats.com/en/received
+250,16-01-2014,CUP,Getafe,0-2,FC Barcelona,44,"Tello, Cristian",0-1,https://www.messistats.com/en/detail/217/05,217,https://www.messistats.com/en/received
+249,08-01-2014,CUP,FC Barcelona,4-0,Getafe,90+3,"Song, Alexandre",4-0,https://www.messistats.com/en/detail/215/05,215,https://www.messistats.com/en/received
+248,08-01-2014,CUP,FC Barcelona,4-0,Getafe,90,"Montoya, Martín",3-0,https://www.messistats.com/en/detail/215/05,215,https://www.messistats.com/en/received
+247,06-11-2013,EUR,FC Barcelona,3-1,AC Milan,83,"Fábregas, Cesc",3-1,https://www.messistats.com/en/detail/204/05,204,https://www.messistats.com/en/received
+246,22-10-2013,EUR,AC Milan,1-1,FC Barcelona,23,"Iniesta, Andrés",1-1,https://www.messistats.com/en/detail/200/05,200,https://www.messistats.com/en/received
+245,28-09-2013,PRM,UD Almería,0-2,FC Barcelona,21,"Rodriguez, Pedro",0-1,https://www.messistats.com/en/detail/196/05,196,https://www.messistats.com/en/received
+244,24-09-2013,PRM,FC Barcelona,4-1,Real Sociedad,8,Neymar,2-0,https://www.messistats.com/en/detail/195/05,195,https://www.messistats.com/en/received
+243,18-09-2013,EUR,FC Barcelona,4-0,Ajax,55,"Busquets, Sergio",2-0,https://www.messistats.com/en/detail/193/05,193,https://www.messistats.com/en/received
+242,18-09-2013,EUR,FC Barcelona,4-0,Ajax,75,Xavi,4-0,https://www.messistats.com/en/detail/193/05,193,https://www.messistats.com/en/received
+241,14-09-2013,PRM,FC Barcelona,3-2,Sevilla,75,Neymar,2-0,https://www.messistats.com/en/detail/192/05,192,https://www.messistats.com/en/received
+240,01-09-2013,PRM,Valencia,2-3,FC Barcelona,11,"Fábregas, Cesc",0-1,https://www.messistats.com/en/detail/191/05,191,https://www.messistats.com/en/received
+239,01-09-2013,PRM,Valencia,2-3,FC Barcelona,39,"Fábregas, Cesc",0-2,https://www.messistats.com/en/detail/191/05,191,https://www.messistats.com/en/received
+238,01-09-2013,PRM,Valencia,2-3,FC Barcelona,41,Neymar,0-3,https://www.messistats.com/en/detail/191/05,191,https://www.messistats.com/en/received
+237,18-08-2013,PRM,FC Barcelona,7-0,Levante,12,"Rodriguez, Pedro",2-0,https://www.messistats.com/en/detail/187/05,187,https://www.messistats.com/en/received
+236,15-06-2013,FRN,Guatemala,0-4,Argentina,15,"Lavezzi, Ezequeil",0-1,https://www.messistats.com/en/detail/724/05,724,https://www.messistats.com/en/received
+235,15-06-2013,FRN,Guatemala,0-4,Argentina,49,"Lavezzi, Ezequeil",0-4,https://www.messistats.com/en/detail/724/05,724,https://www.messistats.com/en/received
+234,05-05-2013,PRM,FC Barcelona,4-2,Real Betis,71,"Sánchez, Alexis",4-2,https://www.messistats.com/en/detail/56/05,56,https://www.messistats.com/en/received
+233,02-04-2013,EUR,Paris Saint-Germain,2-2,FC Barcelona,38,"Alves, Dani",0-1,https://www.messistats.com/en/detail/48/05,48,https://www.messistats.com/en/received
+232,30-03-2013,PRM,Celta de Vigo,2-2,FC Barcelona,73,"Tello, Cristian",1-2,https://www.messistats.com/en/detail/47/05,47,https://www.messistats.com/en/received
+231,17-03-2013,PRM,FC Barcelona,3-1,Rayo Vallecano,40,"Villa, David",2-0,https://www.messistats.com/en/detail/46/05,46,https://www.messistats.com/en/received
+230,17-03-2013,PRM,FC Barcelona,3-1,Rayo Vallecano,57,"Villa, David",3-0,https://www.messistats.com/en/detail/46/05,46,https://www.messistats.com/en/received
+229,12-03-2013,EUR,FC Barcelona,4-0,AC Milan,5,Xavi,1-0,https://www.messistats.com/en/detail/45/05,45,https://www.messistats.com/en/received
+228,12-03-2013,EUR,FC Barcelona,4-0,AC Milan,39,"Iniesta, Andrés",2-0,https://www.messistats.com/en/detail/45/05,45,https://www.messistats.com/en/received
+227,09-03-2013,PRM,FC Barcelona,2-0,Deportivo La Coruña,88,"Sánchez, Alexis",2-0,https://www.messistats.com/en/detail/44/05,44,https://www.messistats.com/en/received
+226,02-03-2013,PRM,Real Madrid,2-1,FC Barcelona,18,"Alves, Dani",1-1,https://www.messistats.com/en/detail/43/05,43,https://www.messistats.com/en/received
+225,23-02-2013,PRM,FC Barcelona,2-1,Sevilla,60,"Tello, Cristian",2-1,https://www.messistats.com/en/detail/41/05,41,https://www.messistats.com/en/received
+224,10-02-2013,PRM,FC Barcelona,6-1,Getafe,13,"Alcântara, Thiago",2-0,https://www.messistats.com/en/detail/38/05,38,https://www.messistats.com/en/received
+223,27-01-2013,PRM,FC Barcelona,5-1,Osasuna,11,Xavi,1-0,https://www.messistats.com/en/detail/35/05,35,https://www.messistats.com/en/received
+222,27-01-2013,PRM,FC Barcelona,5-1,Osasuna,56,"Villa, David",4-1,https://www.messistats.com/en/detail/35/05,35,https://www.messistats.com/en/received
+221,27-01-2013,PRM,FC Barcelona,5-1,Osasuna,58,"Correia, Adriano",5-1,https://www.messistats.com/en/detail/35/05,35,https://www.messistats.com/en/received
+220,24-01-2013,CUP,Málaga,2-4,FC Barcelona,80,"Alves, Dani",2-4,https://www.messistats.com/en/detail/34/05,34,https://www.messistats.com/en/received
+219,19-01-2013,PRM,Real Sociedad,3-2,FC Barcelona,7,"Iniesta, Andrés",0-1,https://www.messistats.com/en/detail/33/05,33,https://www.messistats.com/en/received
+218,22-12-2012,PRM,Real Valladolid,1-3,FC Barcelona,59,Xavi,0-2,https://www.messistats.com/en/detail/28/05,28,https://www.messistats.com/en/received
+217,16-12-2012,PRM,FC Barcelona,4-1,Atlético Madrid,57,"Sánchez, Alexis",3-1,https://www.messistats.com/en/detail/27/05,27,https://www.messistats.com/en/received
+216,12-12-2012,CUP,Córdoba,0-2,FC Barcelona,11,"Villa, David",0-1,https://www.messistats.com/en/detail/26/05,26,https://www.messistats.com/en/received
+215,12-12-2012,CUP,Córdoba,0-2,FC Barcelona,74,"Sánchez, Alexis",0-2,https://www.messistats.com/en/detail/26/05,26,https://www.messistats.com/en/received
+214,09-12-2012,PRM,Real Betis,1-2,FC Barcelona,16,"Iniesta, Andrés",0-1,https://www.messistats.com/en/detail/25/05,25,https://www.messistats.com/en/received
+213,09-12-2012,PRM,Real Betis,1-2,FC Barcelona,25,"Iniesta, Andrés",0-2,https://www.messistats.com/en/detail/25/05,25,https://www.messistats.com/en/received
+212,01-12-2012,PRM,FC Barcelona,5-1,Athletic de Bilbao,25,Xavi,2-0,https://www.messistats.com/en/detail/23/05,23,https://www.messistats.com/en/received
+211,01-12-2012,PRM,FC Barcelona,5-1,Athletic de Bilbao,70,"Rodriguez, Pedro",5-1,https://www.messistats.com/en/detail/23/05,23,https://www.messistats.com/en/received
+210,25-11-2012,PRM,Levante,0-4,FC Barcelona,47,"Iniesta, Andrés",0-1,https://www.messistats.com/en/detail/21/05,21,https://www.messistats.com/en/received
+209,25-11-2012,PRM,Levante,0-4,FC Barcelona,52,"Iniesta, Andrés",0-2,https://www.messistats.com/en/detail/21/05,21,https://www.messistats.com/en/received
+208,20-11-2012,EUR,Spartak Moscow,0-3,FC Barcelona,39,"Rodriguez, Pedro",0-3,https://www.messistats.com/en/detail/20/05,20,https://www.messistats.com/en/received
+207,17-11-2012,PRM,FC Barcelona,3-1,Real Zaragoza,16,"Alba, Jordi",1-0,https://www.messistats.com/en/detail/19/05,19,https://www.messistats.com/en/received
+206,17-11-2012,PRM,FC Barcelona,3-1,Real Zaragoza,60,"Montoya, Martín",3-1,https://www.messistats.com/en/detail/19/05,19,https://www.messistats.com/en/received
+205,11-11-2012,PRM,Real Mallorca,2-4,FC Barcelona,44,"Busquets, Sergio",0-2,https://www.messistats.com/en/detail/18/05,18,https://www.messistats.com/en/received
+204,11-11-2012,PRM,Real Mallorca,2-4,FC Barcelona,70,"Sánchez, Alexis",2-4,https://www.messistats.com/en/detail/18/05,18,https://www.messistats.com/en/received
+203,27-10-2012,PRM,Rayo Vallecano,0-5,FC Barcelona,48,"Montoya, Martín",0-2,https://www.messistats.com/en/detail/14/05,14,https://www.messistats.com/en/received
+202,27-10-2012,PRM,Rayo Vallecano,0-5,FC Barcelona,89,"Fábregas, Cesc",0-5,https://www.messistats.com/en/detail/14/05,14,https://www.messistats.com/en/received
+201,20-10-2012,PRM,Deportivo La Coruña,4-5,FC Barcelona,18,"Fábregas, Cesc",0-3,https://www.messistats.com/en/detail/12/05,12,https://www.messistats.com/en/received
+200,20-10-2012,PRM,Deportivo La Coruña,4-5,FC Barcelona,43,"Fábregas, Cesc",2-4,https://www.messistats.com/en/detail/12/05,12,https://www.messistats.com/en/received
+199,20-10-2012,PRM,Deportivo La Coruña,4-5,FC Barcelona,77,Xavi,3-5,https://www.messistats.com/en/detail/12/05,12,https://www.messistats.com/en/received
+198,17-10-2012,WCQ,Chile,1-2,Argentina,28,"Gago, Fernando",0-1,https://www.messistats.com/en/detail/716/05,716,https://www.messistats.com/en/received
+197,13-10-2012,WCQ,Argentina,3-0,Uruguay,65,"Di María, Ángel",1-0,https://www.messistats.com/en/detail/715/05,715,https://www.messistats.com/en/received
+196,19-09-2012,EUR,FC Barcelona,3-2,Spartak Moscow,71,"Tello, Cristian",2-2,https://www.messistats.com/en/detail/7/05,7,https://www.messistats.com/en/received
+195,19-09-2012,EUR,FC Barcelona,3-2,Spartak Moscow,80,"Sánchez, Alexis",3-2,https://www.messistats.com/en/detail/7/05,7,https://www.messistats.com/en/received
+194,26-08-2012,PRM,Osasuna,1-2,FC Barcelona,76,"Sánchez, Alexis",1-1,https://www.messistats.com/en/detail/3/05,3,https://www.messistats.com/en/received
+193,26-08-2012,PRM,Osasuna,1-2,FC Barcelona,80,"Alba, Jordi",1-2,https://www.messistats.com/en/detail/3/05,3,https://www.messistats.com/en/received
+192,19-08-2012,PRM,FC Barcelona,5-1,Real Sociedad,11,"Rodriguez, Pedro",2-1,https://www.messistats.com/en/detail/1/05,1,https://www.messistats.com/en/received
+191,19-08-2012,PRM,FC Barcelona,5-1,Real Sociedad,16,"Tello, Cristian",3-1,https://www.messistats.com/en/detail/1/05,1,https://www.messistats.com/en/received
+190,15-08-2012,FRN,Germany,1-3,Argentina,52,"Higuaín, Gonzalo",0-2,https://www.messistats.com/en/detail/710/05,710,https://www.messistats.com/en/received
+189,09-06-2012,FRN,Argentina,4-3,Brazil,31,"Higuaín, Gonzalo",1-1,https://www.messistats.com/en/detail/709/05,709,https://www.messistats.com/en/received
+188,09-06-2012,FRN,Argentina,4-3,Brazil,35,"Di María, Ángel",2-1,https://www.messistats.com/en/detail/709/05,709,https://www.messistats.com/en/received
+187,03-06-2012,WCQ,Argentina,4-0,Ecuador,31,"Higuaín, Gonzalo",3-0,https://www.messistats.com/en/detail/708/05,708,https://www.messistats.com/en/received
+186,25-05-2012,CUP,Athletic de Bilbao,0-3,FC Barcelona,20,"Iniesta, Andrés",0-2,https://www.messistats.com/en/detail/186/05,186,https://www.messistats.com/en/received
+185,05-05-2012,PRM,FC Barcelona,4-0,Espanyol,74,"Correia, Adriano",3-0,https://www.messistats.com/en/detail/184/05,184,https://www.messistats.com/en/received
+184,02-05-2012,PRM,FC Barcelona,4-1,Málaga,64,"Iniesta, Andrés",4-1,https://www.messistats.com/en/detail/183/05,183,https://www.messistats.com/en/received
+183,29-04-2012,PRM,Rayo Vallecano,0-7,FC Barcelona,16,"Rodriguez, Pedro",0-1,https://www.messistats.com/en/detail/182/05,182,https://www.messistats.com/en/received
+182,29-04-2012,PRM,Rayo Vallecano,0-7,FC Barcelona,90,"Rodriguez, Pedro",0-7,https://www.messistats.com/en/detail/182/05,182,https://www.messistats.com/en/received
+181,14-04-2012,PRM,Levante,1-2,FC Barcelona,64,"Sánchez, Alexis",1-1,https://www.messistats.com/en/detail/178/05,178,https://www.messistats.com/en/received
+180,10-04-2012,PRM,FC Barcelona,4-0,Getafe,44,"Iniesta, Andrés",2-0,https://www.messistats.com/en/detail/177/05,177,https://www.messistats.com/en/received
+179,07-04-2012,PRM,Real Zaragoza,1-4,FC Barcelona,39,"Sánchez, Alexis",1-2,https://www.messistats.com/en/detail/176/05,176,https://www.messistats.com/en/received
+178,20-03-2012,PRM,FC Barcelona,5-3,Granada,67,"Alves, Dani",3-2,https://www.messistats.com/en/detail/171/05,171,https://www.messistats.com/en/received
+177,20-03-2012,PRM,FC Barcelona,5-3,Granada,86,"Alves, Dani",5-2,https://www.messistats.com/en/detail/171/05,171,https://www.messistats.com/en/received
+176,17-03-2012,PRM,Sevilla,0-2,FC Barcelona,25,"Iniesta, Andrés",0-2,https://www.messistats.com/en/detail/170/05,170,https://www.messistats.com/en/received
+175,11-03-2012,PRM,Racing Santander,0-2,FC Barcelona,29,"Fábregas, Cesc",0-1,https://www.messistats.com/en/detail/169/05,169,https://www.messistats.com/en/received
+174,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,25,Xavi,1-0,https://www.messistats.com/en/detail/168/05,168,https://www.messistats.com/en/received
+173,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,42,"Iniesta, Andrés",2-0,https://www.messistats.com/en/detail/168/05,168,https://www.messistats.com/en/received
+172,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,49,"Fábregas, Cesc",3-0,https://www.messistats.com/en/detail/168/05,168,https://www.messistats.com/en/received
+171,07-03-2012,EUR,FC Barcelona,7-1,Bayer Leverkusen,84,"Keita, Seydou",7-0,https://www.messistats.com/en/detail/168/05,168,https://www.messistats.com/en/received
+170,29-02-2012,FRN,Switzerland,1-3,Argentina,20,"Agüero, Sergio",0-1,https://www.messistats.com/en/detail/714/05,714,https://www.messistats.com/en/received
+169,29-02-2012,FRN,Switzerland,1-3,Argentina,88,"Agüero, Sergio",1-2,https://www.messistats.com/en/detail/714/05,714,https://www.messistats.com/en/received
+168,19-02-2012,PRM,FC Barcelona,5-1,Valencia,85,"Busquets, Sergio",4-1,https://www.messistats.com/en/detail/165/05,165,https://www.messistats.com/en/received
+167,14-02-2012,EUR,Bayer Leverkusen,1-3,FC Barcelona,88,"Alves, Dani",1-3,https://www.messistats.com/en/detail/164/05,164,https://www.messistats.com/en/received
+166,04-02-2012,PRM,FC Barcelona,2-1,Real Sociedad,72,"Alves, Dani",2-0,https://www.messistats.com/en/detail/161/05,161,https://www.messistats.com/en/received
+165,22-01-2012,PRM,Málaga,1-4,FC Barcelona,33,"Correia, Adriano",0-1,https://www.messistats.com/en/detail/157/05,157,https://www.messistats.com/en/received
+164,22-01-2012,PRM,Málaga,1-4,FC Barcelona,51,"Alcântara, Thiago",0-3,https://www.messistats.com/en/detail/157/05,157,https://www.messistats.com/en/received
+163,22-01-2012,PRM,Málaga,1-4,FC Barcelona,81,"Rodriguez, Pedro",0-4,https://www.messistats.com/en/detail/157/05,157,https://www.messistats.com/en/received
+162,15-01-2012,PRM,FC Barcelona,4-2,Real Betis,12,"Sánchez, Alexis",2-0,https://www.messistats.com/en/detail/155/05,155,https://www.messistats.com/en/received
+161,04-01-2012,CUP,FC Barcelona,4-0,Osasuna,73,"Fábregas, Cesc",3-0,https://www.messistats.com/en/detail/152/05,152,https://www.messistats.com/en/received
+160,04-01-2012,CUP,FC Barcelona,4-0,Osasuna,90+2,Xavi,4-0,https://www.messistats.com/en/detail/152/05,152,https://www.messistats.com/en/received
+159,18-12-2011,WCT,Santos,0-4,FC Barcelona,17,Xavi,0-1,https://www.messistats.com/en/detail/150/05,150,https://www.messistats.com/en/received
+158,18-12-2011,WCT,Santos,0-4,FC Barcelona,82,"Alves, Dani",0-4,https://www.messistats.com/en/detail/150/05,150,https://www.messistats.com/en/received
+157,03-12-2011,PRM,FC Barcelona,5-0,Levante,55,"Alves, Dani",4-0,https://www.messistats.com/en/detail/146/05,146,https://www.messistats.com/en/received
+156,29-11-2011,PRM,FC Barcelona,4-0,Rayo Vallecano,50,"Alves, Dani",4-0,https://www.messistats.com/en/detail/145/05,145,https://www.messistats.com/en/received
+155,19-11-2011,PRM,FC Barcelona,4-0,Real Zaragoza,43,"Fábregas, Cesc",2-0,https://www.messistats.com/en/detail/142/05,142,https://www.messistats.com/en/received
+154,01-11-2011,EUR,Viktoria Plzen,0-4,FC Barcelona,45,"Correia, Adriano",0-2,https://www.messistats.com/en/detail/139/05,139,https://www.messistats.com/en/received
+153,01-11-2011,EUR,Viktoria Plzen,0-4,FC Barcelona,90+2,"Piqué, Gerard",0-4,https://www.messistats.com/en/detail/139/05,139,https://www.messistats.com/en/received
+152,29-10-2011,PRM,FC Barcelona,5-0,Real Mallorca,21,"Correia, Adriano",2-0,https://www.messistats.com/en/detail/138/05,138,https://www.messistats.com/en/received
+151,29-10-2011,PRM,FC Barcelona,5-0,Real Mallorca,30,"Alves, Dani",3-0,https://www.messistats.com/en/detail/138/05,138,https://www.messistats.com/en/received
+150,15-10-2011,PRM,FC Barcelona,3-0,Racing Santander,11,"Iniesta, Andrés",1-0,https://www.messistats.com/en/detail/134/05,134,https://www.messistats.com/en/received
+149,08-10-2011,WCQ,Argentina,4-1,Chile,26,"Higuaín, Gonzalo",2-0,https://www.messistats.com/en/detail/704/05,704,https://www.messistats.com/en/received
+148,28-09-2011,EUR,BATE Borisov,0-5,FC Barcelona,55,"Alves, Dani",0-4,https://www.messistats.com/en/detail/132/05,132,https://www.messistats.com/en/received
+147,24-09-2011,PRM,FC Barcelona,5-0,Atlético Madrid,26,"Rodriguez, Pedro",3-0,https://www.messistats.com/en/detail/131/05,131,https://www.messistats.com/en/received
+146,24-09-2011,PRM,FC Barcelona,5-0,Atlético Madrid,90+1,"Villa, David",5-0,https://www.messistats.com/en/detail/131/05,131,https://www.messistats.com/en/received
+145,17-09-2011,PRM,FC Barcelona,8-0,Osasuna,5,"Alves, Dani",1-0,https://www.messistats.com/en/detail/129/05,129,https://www.messistats.com/en/received
+144,17-09-2011,PRM,FC Barcelona,8-0,Osasuna,41,"Fábregas, Cesc",5-0,https://www.messistats.com/en/detail/129/05,129,https://www.messistats.com/en/received
+143,17-09-2011,PRM,FC Barcelona,8-0,Osasuna,79,"Villa, David",8-0,https://www.messistats.com/en/detail/129/05,129,https://www.messistats.com/en/received
+142,29-08-2011,PRM,FC Barcelona,5-0,Villarreal,52,"Iniesta, Andrés",4-0,https://www.messistats.com/en/detail/126/05,126,https://www.messistats.com/en/received
+141,29-08-2011,PRM,FC Barcelona,5-0,Villarreal,75,"Alcântara, Thiago",5-0,https://www.messistats.com/en/detail/126/05,126,https://www.messistats.com/en/received
+140,17-08-2011,SUP,FC Barcelona,3-2,Real Madrid,45,"Piqué, Gerard",2-1,https://www.messistats.com/en/detail/124/05,124,https://www.messistats.com/en/received
+139,17-08-2011,SUP,FC Barcelona,3-2,Real Madrid,87,"Correia, Adriano",3-2,https://www.messistats.com/en/detail/124/05,124,https://www.messistats.com/en/received
+138,20-06-2011,FRN,Argentina,4-0,Albania,42,"Lavezzi, Ezequeil",2-0,https://www.messistats.com/en/detail/695/05,695,https://www.messistats.com/en/received
+137,28-05-2011,EUR,FC Barcelona,3-1,Manchester United,54,"Iniesta, Andrés",2-1,https://www.messistats.com/en/detail/122/05,122,https://www.messistats.com/en/received
+136,27-04-2011,EUR,Real Madrid,0-2,FC Barcelona,76,"Afellay, Ibrahim",0-1,https://www.messistats.com/en/detail/115/05,115,https://www.messistats.com/en/received
+135,27-04-2011,EUR,Real Madrid,0-2,FC Barcelona,87,"Busquets, Sergio",0-2,https://www.messistats.com/en/detail/115/05,115,https://www.messistats.com/en/received
+134,23-04-2011,PRM,FC Barcelona,2-0,Osasuna,87,"Alves, Dani",2-0,https://www.messistats.com/en/detail/114/05,114,https://www.messistats.com/en/received
+133,12-04-2011,EUR,Shakhtar Donetsk,0-1,FC Barcelona,43,"Alves, Dani",0-1,https://www.messistats.com/en/detail/111/05,111,https://www.messistats.com/en/received
+132,08-03-2011,EUR,FC Barcelona,3-1,Arsenal,45+3,"Iniesta, Andrés",1-0,https://www.messistats.com/en/detail/105/05,105,https://www.messistats.com/en/received
+131,02-03-2011,PRM,Valencia,0-1,FC Barcelona,77,"Correia, Adriano",0-1,https://www.messistats.com/en/detail/103/05,103,https://www.messistats.com/en/received
+130,26-02-2011,PRM,Real Mallorca,0-3,FC Barcelona,38,"Keita, Seydou",0-1,https://www.messistats.com/en/detail/102/05,102,https://www.messistats.com/en/received
+129,20-02-2011,PRM,FC Barcelona,2-1,Athletic de Bilbao,78,"Alves, Dani",2-1,https://www.messistats.com/en/detail/101/05,101,https://www.messistats.com/en/received
+128,05-02-2011,PRM,FC Barcelona,3-0,Atlético Madrid,17,"Alves, Dani",1-0,https://www.messistats.com/en/detail/98/05,98,https://www.messistats.com/en/received
+127,29-01-2011,PRM,Hercules Alicante,0-3,FC Barcelona,87,"Alves, Dani",0-2,https://www.messistats.com/en/detail/96/05,96,https://www.messistats.com/en/received
+126,29-01-2011,PRM,Hercules Alicante,0-3,FC Barcelona,89,"Alves, Dani",0-3,https://www.messistats.com/en/detail/96/05,96,https://www.messistats.com/en/received
+125,26-01-2011,CUP,FC Barcelona,5-0,UD Almería,9,"Rodriguez, Pedro",1-0,https://www.messistats.com/en/detail/95/05,95,https://www.messistats.com/en/received
+124,26-01-2011,CUP,FC Barcelona,5-0,UD Almería,16,"Iniesta, Andrés",3-0,https://www.messistats.com/en/detail/95/05,95,https://www.messistats.com/en/received
+123,19-01-2011,CUP,Real Betis,3-1,FC Barcelona,38,Xavi,2-1,https://www.messistats.com/en/detail/93/05,93,https://www.messistats.com/en/received
+122,12-01-2011,CUP,FC Barcelona,5-0,Real Betis,44,"Iniesta, Andrés",1-0,https://www.messistats.com/en/detail/91/05,91,https://www.messistats.com/en/received
+121,12-01-2011,CUP,FC Barcelona,5-0,Real Betis,73,Xavi,3-0,https://www.messistats.com/en/detail/91/05,91,https://www.messistats.com/en/received
+120,12-12-2010,PRM,FC Barcelona,5-0,Real Sociedad,47,"Alves, Dani",3-0,https://www.messistats.com/en/detail/85/05,85,https://www.messistats.com/en/received
+119,04-12-2010,PRM,Osasuna,0-3,FC Barcelona,65,"Villa, David",0-2,https://www.messistats.com/en/detail/83/05,83,https://www.messistats.com/en/received
+118,24-11-2010,EUR,Panathinaikos,0-3,FC Barcelona,62,"Correia, Adriano",0-2,https://www.messistats.com/en/detail/81/05,81,https://www.messistats.com/en/received
+117,20-11-2010,PRM,UD Almería,0-8,FC Barcelona,17,"Villa, David",0-1,https://www.messistats.com/en/detail/80/05,80,https://www.messistats.com/en/received
+116,17-11-2010,FRN,Argentina,1-0,Brazil,90+2,"Lavezzi, Ezequeil",1-0,https://www.messistats.com/en/detail/686/05,686,https://www.messistats.com/en/received
+115,13-11-2010,PRM,FC Barcelona,3-1,Villarreal,58,"Rodriguez, Pedro",2-1,https://www.messistats.com/en/detail/79/05,79,https://www.messistats.com/en/received
+114,13-11-2010,PRM,FC Barcelona,3-1,Villarreal,83,"Rodriguez, Pedro",3-1,https://www.messistats.com/en/detail/79/05,79,https://www.messistats.com/en/received
+113,10-11-2010,CUP,FC Barcelona,5-1,AD Ceuta,68,"Alcântara, Thiago",5-1,https://www.messistats.com/en/detail/78/05,78,https://www.messistats.com/en/received
+112,07-11-2010,PRM,Getafe,1-3,FC Barcelona,23,"Villa, David",0-1,https://www.messistats.com/en/detail/77/05,77,https://www.messistats.com/en/received
+111,23-10-2010,PRM,Real Zaragoza,0-2,FC Barcelona,42,"Villa, David",0-1,https://www.messistats.com/en/detail/73/05,73,https://www.messistats.com/en/received
+110,20-10-2010,EUR,FC Barcelona,2-0,FC Copenhagen,19,"Iniesta, Andrés",1-0,https://www.messistats.com/en/detail/72/05,72,https://www.messistats.com/en/received
+109,20-10-2010,EUR,FC Barcelona,2-0,FC Copenhagen,90+2,"Abidal, Éric",2-0,https://www.messistats.com/en/detail/72/05,72,https://www.messistats.com/en/received
+108,03-10-2010,PRM,FC Barcelona,1-1,Real Mallorca,21,"Rodriguez, Pedro",1-0,https://www.messistats.com/en/detail/70/05,70,https://www.messistats.com/en/received
+107,19-09-2010,PRM,Atlético Madrid,1-2,FC Barcelona,13,"Rodriguez, Pedro",0-1,https://www.messistats.com/en/detail/66/05,66,https://www.messistats.com/en/received
+106,14-09-2010,EUR,FC Barcelona,5-1,Panathinaikos,22,Xavi,1-1,https://www.messistats.com/en/detail/65/05,65,https://www.messistats.com/en/received
+105,14-09-2010,EUR,FC Barcelona,5-1,Panathinaikos,45,"Rodriguez, Pedro",3-1,https://www.messistats.com/en/detail/65/05,65,https://www.messistats.com/en/received
+104,07-09-2010,FRN,Argentina,4-1,Spain,10,"Tévez, Carlos",1-0,https://www.messistats.com/en/detail/684/05,684,https://www.messistats.com/en/received
+103,29-08-2010,PRM,Racing Santander,0-3,FC Barcelona,3,"Iniesta, Andrés",0-1,https://www.messistats.com/en/detail/63/05,63,https://www.messistats.com/en/received
+102,21-08-2010,SUP,FC Barcelona,4-0,Sevilla,24,Xavi,2-0,https://www.messistats.com/en/detail/62/05,62,https://www.messistats.com/en/received
+101,21-08-2010,SUP,FC Barcelona,4-0,Sevilla,43,"Alves, Dani",3-0,https://www.messistats.com/en/detail/62/05,62,https://www.messistats.com/en/received
+100,21-08-2010,SUP,FC Barcelona,4-0,Sevilla,90,"Iniesta, Andrés",4-0,https://www.messistats.com/en/detail/62/05,62,https://www.messistats.com/en/received
+99,16-05-2010,PRM,FC Barcelona,4-0,Real Valladolid,62,"Touré, Yaya",3-0,https://www.messistats.com/en/detail/534/05,534,https://www.messistats.com/en/received
+98,16-05-2010,PRM,FC Barcelona,4-0,Real Valladolid,76,"Touré, Yaya",4-0,https://www.messistats.com/en/detail/534/05,534,https://www.messistats.com/en/received
+97,08-05-2010,PRM,Sevilla,2-3,FC Barcelona,5,Maxwell,0-1,https://www.messistats.com/en/detail/558/05,558,https://www.messistats.com/en/received
+96,04-05-2010,PRM,FC Barcelona,4-1,Tenerife,17,"Ibrahimović, Zlatan",1-0,https://www.messistats.com/en/detail/570/05,570,https://www.messistats.com/en/received
+95,04-05-2010,PRM,FC Barcelona,4-1,Tenerife,90+3,"Alves, Dani",4-1,https://www.messistats.com/en/detail/570/05,570,https://www.messistats.com/en/received
+94,01-05-2010,PRM,Villarreal,1-4,FC Barcelona,19,Xavi,0-1,https://www.messistats.com/en/detail/565/05,565,https://www.messistats.com/en/received
+93,01-05-2010,PRM,Villarreal,1-4,FC Barcelona,88,"Alves, Dani",1-4,https://www.messistats.com/en/detail/565/05,565,https://www.messistats.com/en/received
+92,10-04-2010,PRM,Real Madrid,0-2,FC Barcelona,33,Xavi,0-1,https://www.messistats.com/en/detail/553/05,553,https://www.messistats.com/en/received
+91,06-04-2010,EUR,FC Barcelona,4-1,Arsenal,37,"Rodriguez, Pedro",2-1,https://www.messistats.com/en/detail/528/05,528,https://www.messistats.com/en/received
+90,06-04-2010,EUR,FC Barcelona,4-1,Arsenal,42,"Keita, Seydou",3-1,https://www.messistats.com/en/detail/528/05,528,https://www.messistats.com/en/received
+89,03-04-2010,PRM,FC Barcelona,4-1,Athletic de Bilbao,67,"Rodriguez, Pedro",4-0,https://www.messistats.com/en/detail/578/05,578,https://www.messistats.com/en/received
+88,21-03-2010,PRM,Real Zaragoza,2-4,FC Barcelona,5,"Rodriguez, Pedro",0-1,https://www.messistats.com/en/detail/556/05,556,https://www.messistats.com/en/received
+87,21-03-2010,PRM,Real Zaragoza,2-4,FC Barcelona,78,"Iniesta, Andrés",0-3,https://www.messistats.com/en/detail/556/05,556,https://www.messistats.com/en/received
+86,17-03-2010,EUR,FC Barcelona,4-0,VfB Stuttgart,60,"Alves, Dani",3-0,https://www.messistats.com/en/detail/527/05,527,https://www.messistats.com/en/received
+85,14-03-2010,PRM,FC Barcelona,3-0,Valencia,56,Xavi,1-0,https://www.messistats.com/en/detail/577/05,577,https://www.messistats.com/en/received
+84,14-03-2010,PRM,FC Barcelona,3-0,Valencia,81,"Henry, Thierry",2-0,https://www.messistats.com/en/detail/577/05,577,https://www.messistats.com/en/received
+83,14-03-2010,PRM,FC Barcelona,3-0,Valencia,83,"Henry, Thierry",3-0,https://www.messistats.com/en/detail/577/05,577,https://www.messistats.com/en/received
+82,27-02-2010,PRM,FC Barcelona,2-1,Málaga,84,"Alves, Dani",2-1,https://www.messistats.com/en/detail/523/05,523,https://www.messistats.com/en/received
+81,06-02-2010,PRM,FC Barcelona,2-1,Getafe,7,"Touré, Yaya",1-0,https://www.messistats.com/en/detail/573/05,573,https://www.messistats.com/en/received
+80,23-01-2010,PRM,Real Valladolid,0-3,FC Barcelona,56,"Ibrahimović, Zlatan",0-3,https://www.messistats.com/en/detail/555/05,555,https://www.messistats.com/en/received
+79,16-01-2010,PRM,FC Barcelona,4-0,Sevilla,85,"Alves, Dani",3-0,https://www.messistats.com/en/detail/575/05,575,https://www.messistats.com/en/received
+78,16-01-2010,PRM,FC Barcelona,4-0,Sevilla,90+1,"Abidal, Éric",4-0,https://www.messistats.com/en/detail/575/05,575,https://www.messistats.com/en/received
+77,10-01-2010,PRM,Tenerife,0-5,FC Barcelona,36,"Krkić, Bojan",0-1,https://www.messistats.com/en/detail/561/05,561,https://www.messistats.com/en/received
+76,10-01-2010,PRM,Tenerife,0-5,FC Barcelona,45,"Krkić, Bojan",0-3,https://www.messistats.com/en/detail/561/05,561,https://www.messistats.com/en/received
+75,10-01-2010,PRM,Tenerife,0-5,FC Barcelona,75,"Krkić, Bojan",0-4,https://www.messistats.com/en/detail/561/05,561,https://www.messistats.com/en/received
+74,19-12-2009,WCT,Estudiantes La Plata,1-2,FC Barcelona,110,"Alves, Dani",1-2,https://www.messistats.com/en/detail/546/05,546,https://www.messistats.com/en/received
+73,16-12-2009,WCT,Atlante,1-3,FC Barcelona,55,"Ibrahimović, Zlatan",1-2,https://www.messistats.com/en/detail/540/05,540,https://www.messistats.com/en/received
+72,05-12-2009,PRM,Deportivo La Coruña,1-3,FC Barcelona,27,"Alves, Dani",0-1,https://www.messistats.com/en/detail/543/05,543,https://www.messistats.com/en/received
+71,05-12-2009,PRM,Deportivo La Coruña,1-3,FC Barcelona,80,"Rodriguez, Pedro",1-2,https://www.messistats.com/en/detail/543/05,543,https://www.messistats.com/en/received
+70,10-11-2009,CUP,FC Barcelona,5-0,Cultural Leonesa,64,"Rodriguez, Pedro",4-0,https://www.messistats.com/en/detail/521/05,521,https://www.messistats.com/en/received
+69,25-10-2009,PRM,FC Barcelona,6-1,Real Zaragoza,80,"Iniesta, Andrés",5-1,https://www.messistats.com/en/detail/522/05,522,https://www.messistats.com/en/received
+68,29-09-2009,EUR,FC Barcelona,2-0,Dynamo Kyiv,26,"Iniesta, Andrés",1-0,https://www.messistats.com/en/detail/525/05,525,https://www.messistats.com/en/received
+67,22-09-2009,PRM,Racing Santander,1-4,FC Barcelona,24,Xavi,0-2,https://www.messistats.com/en/detail/552/05,552,https://www.messistats.com/en/received
+66,22-09-2009,PRM,Racing Santander,1-4,FC Barcelona,63,Xavi,0-4,https://www.messistats.com/en/detail/552/05,552,https://www.messistats.com/en/received
+65,19-09-2009,PRM,FC Barcelona,5-2,Atlético Madrid,16,Xavi,2-0,https://www.messistats.com/en/detail/568/05,568,https://www.messistats.com/en/received
+64,19-09-2009,PRM,FC Barcelona,5-2,Atlético Madrid,90+4,"Alves, Dani",5-2,https://www.messistats.com/en/detail/568/05,568,https://www.messistats.com/en/received
+63,12-09-2009,PRM,Getafe,0-2,FC Barcelona,80,"Ibrahimović, Zlatan",0-2,https://www.messistats.com/en/detail/547/05,547,https://www.messistats.com/en/received
+62,23-08-2009,SUP,FC Barcelona,3-0,Athletic de Bilbao,50,"Ibrahimović, Zlatan",1-0,https://www.messistats.com/en/detail/579/05,579,https://www.messistats.com/en/received
+61,27-05-2009,EUR,FC Barcelona,2-0,Manchester United,70,Xavi,2-0,https://www.messistats.com/en/detail/519/05,519,https://www.messistats.com/en/received
+60,02-05-2009,PRM,Real Madrid,2-6,FC Barcelona,36,Xavi,1-3,https://www.messistats.com/en/detail/513/05,513,https://www.messistats.com/en/received
+59,02-05-2009,PRM,Real Madrid,2-6,FC Barcelona,75,Xavi,2-5,https://www.messistats.com/en/detail/513/05,513,https://www.messistats.com/en/received
+58,25-04-2009,PRM,Valencia,2-2,FC Barcelona,24,"Iniesta, Andrés",0-1,https://www.messistats.com/en/detail/511/05,511,https://www.messistats.com/en/received
+57,18-04-2009,PRM,Getafe,0-1,FC Barcelona,19,Xavi,0-1,https://www.messistats.com/en/detail/509/05,509,https://www.messistats.com/en/received
+56,08-04-2009,EUR,FC Barcelona,4-0,Bayern München,9,"Eto'o, Samuel",1-0,https://www.messistats.com/en/detail/506/05,506,https://www.messistats.com/en/received
+55,08-04-2009,EUR,FC Barcelona,4-0,Bayern München,38,"Henry, Thierry",3-0,https://www.messistats.com/en/detail/506/05,506,https://www.messistats.com/en/received
+54,28-03-2009,WCQ,Argentina,4-0,Venezuela,26,"Tévez, Carlos",1-0,https://www.messistats.com/en/detail/661/05,661,https://www.messistats.com/en/received
+53,22-03-2009,PRM,FC Barcelona,6-0,Málaga,25,Xavi,2-0,https://www.messistats.com/en/detail/504/05,504,https://www.messistats.com/en/received
+52,11-03-2009,EUR,FC Barcelona,5-2,Olympique Lyonnais,40,"Eto'o, Samuel",3-0,https://www.messistats.com/en/detail/502/05,502,https://www.messistats.com/en/received
+51,01-03-2009,PRM,Atlético Madrid,4-3,FC Barcelona,30,"Henry, Thierry",0-2,https://www.messistats.com/en/detail/499/05,499,https://www.messistats.com/en/received
+50,11-02-2009,FRN,France,0-2,Argentina,83,"Tévez, Carlos",0-2,https://www.messistats.com/en/detail/660/05,660,https://www.messistats.com/en/received
+49,24-01-2009,PRM,FC Barcelona,4-1,Numancia,49,"Alves, Dani",1-0,https://www.messistats.com/en/detail/491/05,491,https://www.messistats.com/en/received
+48,17-01-2009,PRM,FC Barcelona,5-0,Deportivo La Coruña,21,Xavi,1-0,https://www.messistats.com/en/detail/489/05,489,https://www.messistats.com/en/received
+47,06-01-2009,CUP,Atlético Madrid,1-3,FC Barcelona,13,"Alves, Dani",0-1,https://www.messistats.com/en/detail/486/05,486,https://www.messistats.com/en/received
+46,06-01-2009,CUP,Atlético Madrid,1-3,FC Barcelona,80,"Iniesta, Andrés",1-3,https://www.messistats.com/en/detail/486/05,486,https://www.messistats.com/en/received
+45,13-12-2008,PRM,FC Barcelona,2-0,Real Madrid,90+1,"Henry, Thierry",2-0,https://www.messistats.com/en/detail/483/05,483,https://www.messistats.com/en/received
+44,29-11-2008,PRM,Sevilla,0-3,FC Barcelona,78,Xavi,0-2,https://www.messistats.com/en/detail/480/05,480,https://www.messistats.com/en/received
+43,29-11-2008,PRM,Sevilla,0-3,FC Barcelona,90+2,"Hleb, Alexander",0-3,https://www.messistats.com/en/detail/480/05,480,https://www.messistats.com/en/received
+42,26-11-2008,EUR,Sporting Lisbon,2-5,FC Barcelona,49,"Alves, Dani",0-3,https://www.messistats.com/en/detail/479/05,479,https://www.messistats.com/en/received
+41,16-11-2008,PRM,Recreativo Huelva,0-2,FC Barcelona,52,Xavi,0-1,https://www.messistats.com/en/detail/477/05,477,https://www.messistats.com/en/received
+40,04-11-2008,EUR,FC Barcelona,1-1,FC Basel,62,"Henry, Thierry",1-0,https://www.messistats.com/en/detail/474/05,474,https://www.messistats.com/en/received
+39,22-10-2008,EUR,FC Basel,0-5,FC Barcelona,4,"Alves, Dani",0-1,https://www.messistats.com/en/detail/470/05,470,https://www.messistats.com/en/received
+38,11-10-2008,WCQ,Argentina,2-1,Uruguay,6,"Riquelme, Juan",1-0,https://www.messistats.com/en/detail/657/05,657,https://www.messistats.com/en/received
+37,01-10-2008,EUR,Shakhtar Donetsk,1-2,FC Barcelona,87,"Krkić, Bojan",1-1,https://www.messistats.com/en/detail/467/05,467,https://www.messistats.com/en/received
+36,01-10-2008,EUR,Shakhtar Donetsk,1-2,FC Barcelona,90+4,Xavi,1-2,https://www.messistats.com/en/detail/467/05,467,https://www.messistats.com/en/received
+35,21-09-2008,PRM,Sporting Gijón,1-6,FC Barcelona,85,"Iniesta, Andrés",1-5,https://www.messistats.com/en/detail/464/05,464,https://www.messistats.com/en/received
+34,21-09-2008,PRM,Sporting Gijón,1-6,FC Barcelona,89,Xavi,1-6,https://www.messistats.com/en/detail/464/05,464,https://www.messistats.com/en/received
+33,05-06-2008,FRN,Mexico,1-4,Argentina,18,"Cruz, Julio Ricardo",0-2,https://www.messistats.com/en/detail/650/05,650,https://www.messistats.com/en/received
+32,24-02-2008,PRM,FC Barcelona,5-1,Levante,44,Xavi,2-1,https://www.messistats.com/en/detail/438/05,438,https://www.messistats.com/en/received
+31,20-02-2008,EUR,Celtic,2-3,FC Barcelona,18,Deco,1-1,https://www.messistats.com/en/detail/437/05,437,https://www.messistats.com/en/received
+30,21-11-2007,WCQ,Colombia,2-1,Argentina,36,"Riquelme, Juan",0-1,https://www.messistats.com/en/detail/648/05,648,https://www.messistats.com/en/received
+29,17-10-2007,WCQ,Venezuela,0-2,Argentina,43,"Tévez, Carlos",0-2,https://www.messistats.com/en/detail/646/05,646,https://www.messistats.com/en/received
+28,07-10-2007,PRM,FC Barcelona,3-0,Atlético Madrid,19,Ronaldinho,2-0,https://www.messistats.com/en/detail/409/05,409,https://www.messistats.com/en/received
+27,02-10-2007,EUR,VfB Stuttgart,0-2,FC Barcelona,67,"Henry, Thierry",0-2,https://www.messistats.com/en/detail/408/05,408,https://www.messistats.com/en/received
+26,29-09-2007,PRM,Levante,1-4,FC Barcelona,51,Deco,0-4,https://www.messistats.com/en/detail/407/05,407,https://www.messistats.com/en/received
+25,26-09-2007,PRM,FC Barcelona,4-1,Real Zaragoza,5,"Henry, Thierry",1-0,https://www.messistats.com/en/detail/406/05,406,https://www.messistats.com/en/received
+24,26-09-2007,PRM,FC Barcelona,4-1,Real Zaragoza,11,Deco,2-1,https://www.messistats.com/en/detail/406/05,406,https://www.messistats.com/en/received
+23,22-09-2007,PRM,FC Barcelona,2-1,Sevilla,74,"Henry, Thierry",1-0,https://www.messistats.com/en/detail/405/05,405,https://www.messistats.com/en/received
+22,19-09-2007,EUR,FC Barcelona,3-0,Olympique Lyonnais,83,"Iniesta, Andrés",2-0,https://www.messistats.com/en/detail/404/05,404,https://www.messistats.com/en/received
+21,12-07-2007,CPA,Mexico,0-3,Argentina,61,"Tévez, Carlos",0-2,https://www.messistats.com/en/detail/641/05,641,https://www.messistats.com/en/received
+20,09-07-2007,CPA,Argentina,4-0,Peru,61,"Riquelme, Juan",2-0,https://www.messistats.com/en/detail/640/05,640,https://www.messistats.com/en/received
+19,17-06-2007,PRM,Gimnàstic,1-5,FC Barcelona,35,Deco,0-2,https://www.messistats.com/en/detail/400/05,400,https://www.messistats.com/en/received
+18,09-06-2007,PRM,FC Barcelona,2-2,Espanyol,57,Deco,2-1,https://www.messistats.com/en/detail/399/05,399,https://www.messistats.com/en/received
+17,05-06-2007,FRN,Argentina,4-3,Algeria,73,"Aimar, Pablo",4-2,https://www.messistats.com/en/detail/636/05,636,https://www.messistats.com/en/received
+16,20-05-2007,PRM,Atlético Madrid,0-6,FC Barcelona,39,"Eto'o, Samuel",0-1,https://www.messistats.com/en/detail/397/05,397,https://www.messistats.com/en/received
+15,20-05-2007,PRM,Atlético Madrid,0-6,FC Barcelona,80,"Van Bronckhorst, Giovanni",0-5,https://www.messistats.com/en/detail/397/05,397,https://www.messistats.com/en/received
+14,18-04-2007,CUP,FC Barcelona,5-2,Getafe,45,Deco,3-0,https://www.messistats.com/en/detail/391/05,391,https://www.messistats.com/en/received
+13,31-03-2007,PRM,FC Barcelona,2-1,Deportivo La Coruña,45,Ronaldinho,1-0,https://www.messistats.com/en/detail/388/05,388,https://www.messistats.com/en/received
+12,10-03-2007,PRM,FC Barcelona,3-3,Real Madrid,11,"Eto'o, Samuel",1-1,https://www.messistats.com/en/detail/386/05,386,https://www.messistats.com/en/received
+11,10-03-2007,PRM,FC Barcelona,3-3,Real Madrid,90,Ronaldinho,3-3,https://www.messistats.com/en/detail/386/05,386,https://www.messistats.com/en/received
+10,15-10-2006,PRM,FC Barcelona,3-1,Sevilla,81,Xavi,3-1,https://www.messistats.com/en/detail/352/05,352,https://www.messistats.com/en/received
+9,27-09-2006,EUR,Werder Bremen,1-1,FC Barcelona,89,Deco,1-1,https://www.messistats.com/en/detail/350/05,350,https://www.messistats.com/en/received
+8,09-09-2006,PRM,FC Barcelona,3-0,Osasuna,37,"Eto'o, Samuel",3-0,https://www.messistats.com/en/detail/346/05,346,https://www.messistats.com/en/received
+7,28-08-2006,PRM,Celta de Vigo,2-3,FC Barcelona,60,"Iniesta, Andrés",1-2,https://www.messistats.com/en/detail/345/05,345,https://www.messistats.com/en/received
+6,16-06-2006,WCP,Argentina,6-0,Serbia and Montenegro,88,"Tévez, Carlos",6-0,https://www.messistats.com/en/detail/627/05,627,https://www.messistats.com/en/received
+5,01-02-2006,CUP,FC Barcelona,2-1,Real Zaragoza,42,"Giuly, Ludovic",1-0,https://www.messistats.com/en/detail/317/05,317,https://www.messistats.com/en/received
+4,29-01-2006,PRM,Real Mallorca,0-3,FC Barcelona,75,Sylvinho,0-2,https://www.messistats.com/en/detail/316/05,316,https://www.messistats.com/en/received
+3,29-01-2006,PRM,Real Mallorca,0-3,FC Barcelona,81,Ronaldinho,0-3,https://www.messistats.com/en/detail/316/05,316,https://www.messistats.com/en/received
+2,27-11-2005,PRM,FC Barcelona,4-1,Racing Santander,52,"Eto'o, Samuel",2-0,https://www.messistats.com/en/detail/304/05,304,https://www.messistats.com/en/received
+1,01-05-2005,PRM,FC Barcelona,2-0,Albacete,90,Ronaldinho,2-0,https://www.messistats.com/en/detail/280/05,280,https://www.messistats.com/en/received

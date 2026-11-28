@@ -1,0 +1,32 @@
+{
+  "matches": 1184,
+  "goals": 937,
+  "assists": 428,
+  "start": "2004-10-16",
+  "end": "2026-11-01",
+  "phase_totals": {
+    "Barcelona": {
+      "matches": 778,
+      "goals": 672,
+      "assists": 269
+    },
+    "Argentina": {
+      "matches": 208,
+      "goals": 126,
+      "assists": 67
+    },
+    "PSG": {
+      "matches": 75,
+      "goals": 32,
+      "assists": 34
+    },
+    "Inter Miami": {
+      "matches": 123,
+      "goals": 107,
+      "assists": 58
+    }
+  },
+  "timeline_events": 34,
+  "notebook_cells": 45,
+  "notebook_executed": true
+}

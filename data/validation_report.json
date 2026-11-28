@@ -1,0 +1,27 @@
+{
+  "ok": false,
+  "checks": 83363,
+  "errors": [
+    "match_details 872: section missing",
+    "match_details 872: extraction error",
+    "match_details 872: minutes_played_source differs from matches",
+    "match_details 872: goals differs from matches",
+    "match_details 872: assists differs from matches",
+    "match_details 872: cards differs from matches",
+    "match_details 824: goals differs from matches"
+  ],
+  "warnings": [
+    "Source minutes are unverified; internal/source agreement is not independent factual verification."
+  ],
+  "row_counts": {
+    "matches": 1184,
+    "goals": 937,
+    "assists": 428,
+    "assists_received": 600,
+    "penalties": 150,
+    "absences": 336,
+    "season_stats": 23,
+    "year_stats": 23,
+    "match_details": 1184
+  }
+}

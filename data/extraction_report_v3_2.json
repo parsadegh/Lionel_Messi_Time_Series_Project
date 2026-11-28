@@ -1,0 +1,405 @@
+{
+  "script_version": "3.2.1",
+  "source": "https://www.messistats.com",
+  "source_credit_required": "www.messistats.com",
+  "started_at_utc": "2026-11-13T19:07:14.458135+00:00",
+  "browser": "Installed Google Chrome, headless=True",
+  "resume_enabled": false,
+  "tables": {
+    "matches": {
+      "status": "failed",
+      "error": "matches: missing, duplicate or non-numeric row indices",
+      "output_rows": 0,
+      "url": "https://www.messistats.com/en/games/0/0/all/0/0/0/t/0/0/0/1",
+      "previous_csv_preserved_rows": 1184
+    },
+    "goals": {
+      "status": "failed",
+      "error": "goals: row/header width mismatch (9 != 12)",
+      "output_rows": 0,
+      "url": "https://www.messistats.com/en/goals/0/0/all/0/0/0/t/all/all/all/0/0/1",
+      "previous_csv_preserved_rows": 937
+    },
+    "assists": {
+      "table_found": true,
+      "table_class": "nextlevel",
+      "headers": [
+        "#                                \n                                    Index",
+        "Date                                \n                                    Date",
+        "CMP                                \n                                    Competition",
+        "Home                                \n                                    Home",
+        "Result                                \n                                    Result",
+        "Away                                \n                                    Away",
+        "MI                                \n                                    Minute",
+        "Assist on                                \n                                    Assist on",
+        "Score                                \n                                    Score",
+        ""
+      ],
+      "row_count": 428,
+      "detail_urls": 428,
+      "rows_with_match_id": 428,
+      "index_min": 1,
+      "index_max": 428,
+      "index_unique": true,
+      "index_contiguous_from_1": true,
+      "all_seasons_enforcement": {
+        "applied": false,
+        "reason": "not_required"
+      },
+      "status": "success",
+      "url": "https://www.messistats.com/en/assists",
+      "navigation_attempt": 1,
+      "navigation_note": "",
+      "all_filter_state": {
+        "form_found": true,
+        "selected": {
+          "var_team": {
+            "value": "0",
+            "label": "All teams"
+          },
+          "var_comp": {
+            "value": "ALL",
+            "label": "All competitions"
+          },
+          "var_seas": {
+            "value": "0",
+            "label": "All seasons"
+          },
+          "var_opp": {
+            "value": "0",
+            "label": "All opponents"
+          },
+          "var_play": {
+            "value": "0",
+            "label": "All players"
+          },
+          "var_home": {
+            "value": "T",
+            "label": "Home ground / Away"
+          },
+          "srt_field": {
+            "value": "0",
+            "label": "Date"
+          },
+          "srt_order": {
+            "value": "1",
+            "label": "Descending"
+          },
+          "jumper": {
+            "value": "---",
+            "label": "---"
+          }
+        }
+      },
+      "output_rows": 428
+    },
+    "assists_received": {
+      "status": "failed",
+      "error": "assists_received: missing, duplicate or non-numeric row indices",
+      "output_rows": 0,
+      "url": "https://www.messistats.com/en/received",
+      "previous_csv_preserved_rows": 600
+    },
+    "penalties": {
+      "table_found": true,
+      "table_class": "nextlevel stacktable large-only",
+      "headers": [
+        "#                                \n                                    Index",
+        "Date                                \n                                    Date",
+        "CMP                                \n                                    Competition",
+        "Home team                                \n                                    Home team",
+        "Result                                \n                                    Result",
+        "Away team                                \n                                    Away team",
+        "MI                                \n                                    Minute",
+        "Score                                \n                                    Score",
+        "What                                \n                                    What",
+        "How                                \n                                    How",
+        ""
+      ],
+      "row_count": 150,
+      "detail_urls": 150,
+      "rows_with_match_id": 150,
+      "index_min": 1,
+      "index_max": 150,
+      "index_unique": true,
+      "index_contiguous_from_1": true,
+      "all_seasons_enforcement": {
+        "applied": false,
+        "reason": "not_required"
+      },
+      "status": "success",
+      "url": "https://www.messistats.com/en/penalty",
+      "navigation_attempt": 1,
+      "navigation_note": "",
+      "all_filter_state": {
+        "form_found": true,
+        "selected": {
+          "var_team": {
+            "value": "0",
+            "label": "All teams"
+          },
+          "var_info": {
+            "value": "0",
+            "label": "All penalties"
+          },
+          "var_comp": {
+            "value": "ALL",
+            "label": "All competitions"
+          },
+          "var_seas": {
+            "value": "0",
+            "label": "All seasons"
+          },
+          "var_home": {
+            "value": "T",
+            "label": "Home ground / Away"
+          },
+          "srt_field": {
+            "value": "0",
+            "label": "Date"
+          },
+          "srt_order": {
+            "value": "1",
+            "label": "Descending"
+          },
+          "jumper": {
+            "value": "---",
+            "label": "---"
+          }
+        }
+      },
+      "output_rows": 150
+    },
+    "absences": {
+      "status": "failed",
+      "error": "absences: row/header width mismatch (1 != 12)",
+      "output_rows": 0,
+      "url": "https://www.messistats.com/en/notplayed",
+      "previous_csv_preserved_rows": 336
+    },
+    "season_stats": {
+      "table_found": true,
+      "table_class": "nextlevel stacktable large-only",
+      "headers": [
+        "#                                \n                                    Index",
+        "SEA                                \n                                    Season",
+        "GA                                \n                                    Games",
+        "WI                                \n                                    Wins",
+        "DR                                \n                                    Draws",
+        "DF                                \n                                    Defeats",
+        "GO                                \n                                    Goals",
+        "CO                                \n                                    Coefficient",
+        "AS                                \n                                    Assists",
+        "CA                                \n                                    Cards",
+        "YE                                \n                                    Yellow cards",
+        "YR                                \n                                    Yellow red cards",
+        "RE                                \n                                    Red cards",
+        "FK                                \n                                    Free kick",
+        "PE                                \n                                    Penalties",
+        "PM                                \n                                    Penalties missed",
+        ""
+      ],
+      "row_count": 23,
+      "detail_urls": 23,
+      "rows_with_match_id": 0,
+      "index_min": 1,
+      "index_max": 23,
+      "index_unique": true,
+      "index_contiguous_from_1": true,
+      "all_seasons_enforcement": {
+        "applied": false,
+        "reason": "not_required"
+      },
+      "status": "success",
+      "url": "https://www.messistats.com/en/season",
+      "navigation_attempt": 1,
+      "navigation_note": "",
+      "all_filter_state": {
+        "form_found": true,
+        "selected": {
+          "var_team": {
+            "value": "0",
+            "label": "All teams"
+          },
+          "var_comp": {
+            "value": "ALL",
+            "label": "All competitions"
+          },
+          "var_home": {
+            "value": "T",
+            "label": "Home ground / Away"
+          },
+          "var_first": {
+            "value": "0",
+            "label": "All games"
+          },
+          "srt_field": {
+            "value": "0",
+            "label": "Season"
+          },
+          "srt_order": {
+            "value": "1",
+            "label": "Descending"
+          },
+          "jumper": {
+            "value": "---",
+            "label": "---"
+          }
+        }
+      },
+      "output_rows": 23
+    },
+    "year_stats": {
+      "table_found": true,
+      "table_class": "nextlevel stacktable large-only",
+      "headers": [
+        "#                                \n                                    Index",
+        "SEA                                \n                                    Year",
+        "GA                                \n                                    Games",
+        "WI                                \n                                    Wins",
+        "DR                                \n                                    Draws",
+        "DF                                \n                                    Defeats",
+        "GO                                \n                                    Goals",
+        "CO                                \n                                    Coefficient",
+        "AS                                \n                                    Assists",
+        "CA                                \n                                    Cards",
+        "YE                                \n                                    Yellow cards",
+        "YR                                \n                                    Yellow red cards",
+        "RE                                \n                                    Red cards",
+        "FK                                \n                                    Free kick",
+        "PE                                \n                                    Penalties",
+        "PM                                \n                                    Penalties missed",
+        ""
+      ],
+      "row_count": 23,
+      "detail_urls": 23,
+      "rows_with_match_id": 0,
+      "index_min": 1,
+      "index_max": 23,
+      "index_unique": true,
+      "index_contiguous_from_1": true,
+      "all_seasons_enforcement": {
+        "applied": false,
+        "reason": "not_required"
+      },
+      "status": "success",
+      "url": "https://www.messistats.com/en/year",
+      "navigation_attempt": 1,
+      "navigation_note": "",
+      "all_filter_state": {
+        "form_found": true,
+        "selected": {
+          "var_team": {
+            "value": "0",
+            "label": "All teams"
+          },
+          "var_comp": {
+            "value": "ALL",
+            "label": "All competitions"
+          },
+          "var_home": {
+            "value": "T",
+            "label": "Home ground / Away"
+          },
+          "var_first": {
+            "value": "0",
+            "label": "All games"
+          },
+          "srt_field": {
+            "value": "0",
+            "label": "Season"
+          },
+          "srt_order": {
+            "value": "1",
+            "label": "Descending"
+          },
+          "jumper": {
+            "value": "---",
+            "label": "---"
+          }
+        }
+      },
+      "output_rows": 23
+    }
+  },
+  "warnings": [
+    "matches: matches: missing, duplicate or non-numeric row indices",
+    "goals: goals: row/header width mismatch (9 != 12)",
+    "assists_received: assists_received: missing, duplicate or non-numeric row indices",
+    "absences: absences: row/header width mismatch (1 != 12)"
+  ],
+  "event_match_id_join": {
+    "goals": {
+      "linked": 937,
+      "unmatched": 0,
+      "ambiguous": 0,
+      "conflicts": 0
+    },
+    "assists": {
+      "linked": 428,
+      "unmatched": 0,
+      "ambiguous": 0,
+      "conflicts": 0
+    },
+    "assists_received": {
+      "linked": 600,
+      "unmatched": 0,
+      "ambiguous": 0,
+      "conflicts": 0
+    },
+    "penalties": {
+      "linked": 150,
+      "unmatched": 0,
+      "ambiguous": 0,
+      "conflicts": 0
+    }
+  },
+  "match_details": {
+    "requested": 1184,
+    "reused": 0,
+    "processed": 1184,
+    "messi_section_found": 1183,
+    "messi_section_missing": 0,
+    "errors": 1,
+    "note": "Only the explicitly titled Messi in this game section is exported."
+  },
+  "integrity": {
+    "ok": false,
+    "checks": 83363,
+    "errors": [
+      "match_details 872: section missing",
+      "match_details 872: extraction error",
+      "match_details 872: minutes_played_source differs from matches",
+      "match_details 872: goals differs from matches",
+      "match_details 872: assists differs from matches",
+      "match_details 872: cards differs from matches",
+      "match_details 824: goals differs from matches"
+    ],
+    "warnings": [
+      "Source minutes are unverified; internal/source agreement is not independent factual verification."
+    ],
+    "row_counts": {
+      "matches": 1184,
+      "goals": 937,
+      "assists": 428,
+      "assists_received": 600,
+      "penalties": 150,
+      "absences": 336,
+      "season_stats": 23,
+      "year_stats": 23,
+      "match_details": 1184
+    }
+  },
+  "validation": {
+    "matches_rows": 1184,
+    "matches_with_match_id": 1184,
+    "goals_rows": 937,
+    "assists_rows": 428,
+    "assists_received_rows": 600,
+    "penalties_rows": 150,
+    "absences_rows": 336,
+    "minutes_policy": "minutes_played_source is retained but explicitly unverified; replace from a reliable independent source before analysis.",
+    "important": "A continuous index sequence checks row-index coverage only; it does not prove factual correctness."
+  },
+  "finished_at_utc": "2026-11-13T19:39:45.060107+00:00"
+}

@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+statsmodels>=0.14
+jupyter>=1.0
+nbconvert>=7.0

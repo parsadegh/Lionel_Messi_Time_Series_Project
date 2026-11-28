@@ -1,0 +1,337 @@
+﻿index,date,competition,home_team,result,away_team,lineup,minutes_played_source,goals,assists,cards,detail_url,match_id,source_url,minutes_quality
+336,03-10-2026,FRN,Argentina,7-0,Burkina Faso,NS,0,0,0,0,https://www.messistats.com/en/detail/1520/38,1520,https://www.messistats.com/en/notplayed,unverified_source_value
+335,30-09-2026,FRN,Argentina,4-0,Bolivia,NS,0,0,0,0,https://www.messistats.com/en/detail/1522/38,1522,https://www.messistats.com/en/notplayed,unverified_source_value
+334,08-08-2026,NAM,Inter Miami CF,1-2,CF Monterrey,NS,0,0,0,0,https://www.messistats.com/en/detail/1510/38,1510,https://www.messistats.com/en/notplayed,unverified_source_value
+333,25-07-2026,PRM,CF Montreal,0-1,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1513/38,1513,https://www.messistats.com/en/notplayed,unverified_source_value
+332,22-07-2026,PRM,Inter Miami CF,3-2,Chicago Fire,NS,0,0,0,0,https://www.messistats.com/en/detail/1512/38,1512,https://www.messistats.com/en/notplayed,unverified_source_value
+331,06-06-2026,FRN,Argentina,2-0,Honduras,US,0,0,0,0,https://www.messistats.com/en/detail/1494/38,1494,https://www.messistats.com/en/notplayed,unverified_source_value
+330,14-03-2026,PRM,Charlotte FC,0-0,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1479/38,1479,https://www.messistats.com/en/notplayed,unverified_source_value
+329,10-10-2025,FRN,Argentina,1-0,Venezuela,NS,0,0,0,0,https://www.messistats.com/en/detail/1467/38,1467,https://www.messistats.com/en/notplayed,unverified_source_value
+328,09-09-2025,WCQ,Ecuador,1-0,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/1455/38,1455,https://www.messistats.com/en/notplayed,unverified_source_value
+327,23-08-2025,PRM,D.C. United,1-1,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1451/38,1451,https://www.messistats.com/en/notplayed,unverified_source_value
+326,20-08-2025,NAM,Inter Miami CF,2-1,Tigres UANL,NS,0,0,0,0,https://www.messistats.com/en/detail/1449/38,1449,https://www.messistats.com/en/notplayed,unverified_source_value
+325,10-08-2025,PRM,Orlando City,4-1,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1447/38,1447,https://www.messistats.com/en/notplayed,unverified_source_value
+324,06-08-2025,NAM,Inter Miami CF,3-1,UNAM Pumas,IN,0,0,0,0,https://www.messistats.com/en/detail/1450/38,1450,https://www.messistats.com/en/notplayed,unverified_source_value
+323,26-07-2025,PRM,Inter Miami CF,0-0,FC Cincinnati,SP,0,0,0,0,https://www.messistats.com/en/detail/1444/38,1444,https://www.messistats.com/en/notplayed,unverified_source_value
+322,27-04-2025,PRM,Inter Miami CF,3-4,FC Dallas,NS,0,0,0,0,https://www.messistats.com/en/detail/1424/38,1424,https://www.messistats.com/en/notplayed,unverified_source_value
+321,25-03-2025,WCQ,Argentina,4-1,Brazil,IN,0,0,0,0,https://www.messistats.com/en/detail/1417/38,1417,https://www.messistats.com/en/notplayed,unverified_source_value
+320,21-03-2025,WCQ,Uruguay,0-1,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/1416/38,1416,https://www.messistats.com/en/notplayed,unverified_source_value
+319,09-03-2025,PRM,Inter Miami CF,1-0,Charlotte FC,US,0,0,0,0,https://www.messistats.com/en/detail/1412/38,1412,https://www.messistats.com/en/notplayed,unverified_source_value
+318,06-03-2025,NAM,Inter Miami CF,2-0,Cavalier F.C.,NS,0,0,0,0,https://www.messistats.com/en/detail/1411/38,1411,https://www.messistats.com/en/notplayed,unverified_source_value
+317,02-03-2025,PRM,Houston Dynamo,1-4,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1410/38,1410,https://www.messistats.com/en/notplayed,unverified_source_value
+316,01-09-2024,PRM,Chicago Fire,1-4,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1401/38,1401,https://www.messistats.com/en/notplayed,unverified_source_value
+315,25-08-2024,PRM,Inter Miami CF,2-0,FC Cincinnati,IN,0,0,0,0,https://www.messistats.com/en/detail/1400/38,1400,https://www.messistats.com/en/notplayed,unverified_source_value
+314,14-08-2024,NAM,Columbus Crew,3-2,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1405/38,1405,https://www.messistats.com/en/notplayed,unverified_source_value
+313,09-08-2024,NAM,Inter Miami CF,4-3,Toronto FC,IN,0,0,0,0,https://www.messistats.com/en/detail/1404/38,1404,https://www.messistats.com/en/notplayed,unverified_source_value
+312,04-08-2024,NAM,Tigres UANL,1-0,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1403/38,1403,https://www.messistats.com/en/notplayed,unverified_source_value
+311,28-07-2024,NAM,Club Puebla,0-2,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1402/38,1402,https://www.messistats.com/en/notplayed,unverified_source_value
+310,21-07-2024,PRM,Inter Miami CF,2-1,Chicago Fire,IN,0,0,0,0,https://www.messistats.com/en/detail/1399/38,1399,https://www.messistats.com/en/notplayed,unverified_source_value
+309,18-07-2024,PRM,Inter Miami CF,3-1,Toronto FC,IN,0,0,0,0,https://www.messistats.com/en/detail/1398/38,1398,https://www.messistats.com/en/notplayed,unverified_source_value
+308,07-07-2024,PRM,FC Cincinnati,6-1,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1397/38,1397,https://www.messistats.com/en/notplayed,unverified_source_value
+307,04-07-2024,PRM,Charlotte FC,1-2,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1396/38,1396,https://www.messistats.com/en/notplayed,unverified_source_value
+306,30-06-2024,PRM,Nashville SC,1-2,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1395/38,1395,https://www.messistats.com/en/notplayed,unverified_source_value
+305,29-06-2024,CPA,Argentina,2-0,Peru,US,0,0,0,0,https://www.messistats.com/en/detail/1375/38,1375,https://www.messistats.com/en/notplayed,unverified_source_value
+304,20-06-2024,PRM,Inter Miami CF,2-1,Columbus Crew,NS,0,0,0,0,https://www.messistats.com/en/detail/1394/38,1394,https://www.messistats.com/en/notplayed,unverified_source_value
+303,16-06-2024,PRM,Philadelphia Union,1-2,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1393/38,1393,https://www.messistats.com/en/notplayed,unverified_source_value
+302,25-05-2024,PRM,Vancouver Whitecaps FC,1-2,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1368/38,1368,https://www.messistats.com/en/notplayed,unverified_source_value
+301,15-05-2024,PRM,Orlando City,0-0,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1366/38,1366,https://www.messistats.com/en/notplayed,unverified_source_value
+300,04-04-2024,NAM,Inter Miami CF,1-2,CF Monterrey,IN,0,0,0,0,https://www.messistats.com/en/detail/1358/38,1358,https://www.messistats.com/en/notplayed,unverified_source_value
+299,31-03-2024,PRM,Inter Miami CF,1-1,New York City FC,IN,0,0,0,0,https://www.messistats.com/en/detail/1357/38,1357,https://www.messistats.com/en/notplayed,unverified_source_value
+298,26-03-2024,FRN,Argentina,3-1,Costa Rica,IN,0,0,0,0,https://www.messistats.com/en/detail/1354/38,1354,https://www.messistats.com/en/notplayed,unverified_source_value
+297,24-03-2024,FRN,Argentina,3-0,El Salvador,IN,0,0,0,0,https://www.messistats.com/en/detail/1355/38,1355,https://www.messistats.com/en/notplayed,unverified_source_value
+296,23-03-2024,PRM,New York Red Bulls,4-0,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1356/38,1356,https://www.messistats.com/en/notplayed,unverified_source_value
+295,16-03-2024,PRM,D.C. United,1-3,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1353/38,1353,https://www.messistats.com/en/notplayed,unverified_source_value
+294,10-03-2024,PRM,Inter Miami CF,2-3,CF Montreal,NS,0,0,0,0,https://www.messistats.com/en/detail/1352/38,1352,https://www.messistats.com/en/notplayed,unverified_source_value
+293,18-10-2023,PRM,Inter Miami CF,2-2,Charlotte FC,NS,0,0,0,0,https://www.messistats.com/en/detail/1343/38,1343,https://www.messistats.com/en/notplayed,unverified_source_value
+292,04-10-2023,PRM,Chicago Fire,4-1,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1339/38,1339,https://www.messistats.com/en/notplayed,unverified_source_value
+291,30-09-2023,PRM,Inter Miami CF,1-1,New York City FC,IN,0,0,0,0,https://www.messistats.com/en/detail/1338/38,1338,https://www.messistats.com/en/notplayed,unverified_source_value
+290,28-09-2023,CUP,Inter Miami CF,1-2,Houston Dynamo,IN,0,0,0,0,https://www.messistats.com/en/detail/1337/38,1337,https://www.messistats.com/en/notplayed,unverified_source_value
+289,25-09-2023,PRM,Orlando City,1-1,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1406/38,1406,https://www.messistats.com/en/notplayed,unverified_source_value
+288,16-09-2023,PRM,Atlanta United FC,5-2,Inter Miami CF,IN,0,0,0,0,https://www.messistats.com/en/detail/1335/38,1335,https://www.messistats.com/en/notplayed,unverified_source_value
+287,12-09-2023,WCQ,Bolivia,0-3,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/1327/38,1327,https://www.messistats.com/en/notplayed,unverified_source_value
+286,09-09-2023,PRM,Inter Miami CF,3-2,Sporting Kansas City,NS,0,0,0,0,https://www.messistats.com/en/detail/1330/38,1330,https://www.messistats.com/en/notplayed,unverified_source_value
+285,15-07-2023,PRM,St. Louis City,3-0,Inter Miami CF,NS,0,0,0,0,https://www.messistats.com/en/detail/1329/38,1329,https://www.messistats.com/en/notplayed,unverified_source_value
+284,19-06-2023,FRN,Indonesia,0-2,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/1328/38,1328,https://www.messistats.com/en/notplayed,unverified_source_value
+283,07-05-2023,PRM,ES Troyes AC,1-3,Paris Saint-Germain,SP,0,0,0,0,https://www.messistats.com/en/detail/1309/38,1309,https://www.messistats.com/en/notplayed,unverified_source_value
+282,11-02-2023,PRM,AS Monaco FC,3-1,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1291/38,1291,https://www.messistats.com/en/notplayed,unverified_source_value
+281,23-01-2023,CUP,US Pays de Cassel,0-7,Paris Saint-Germain,US,0,0,0,0,https://www.messistats.com/en/detail/1292/38,1292,https://www.messistats.com/en/notplayed,unverified_source_value
+280,06-01-2023,CUP,LB Châteauroux,1-3,Paris Saint-Germain,NS,0,0,0,0,https://www.messistats.com/en/detail/1293/38,1293,https://www.messistats.com/en/notplayed,unverified_source_value
+279,01-01-2023,PRM,RC Lens,3-1,Paris Saint-Germain,NS,0,0,0,0,https://www.messistats.com/en/detail/1282/38,1282,https://www.messistats.com/en/notplayed,unverified_source_value
+278,28-12-2022,PRM,Paris Saint-Germain,2-1,RC Strasbourg Alsace,NS,0,0,0,0,https://www.messistats.com/en/detail/1281/38,1281,https://www.messistats.com/en/notplayed,unverified_source_value
+277,13-11-2022,PRM,FC Lorient,1-2,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1271/38,1271,https://www.messistats.com/en/notplayed,unverified_source_value
+276,11-10-2022,EUR,Paris Saint-Germain,1-1,Benfica,IN,0,0,0,0,https://www.messistats.com/en/detail/1265/38,1265,https://www.messistats.com/en/notplayed,unverified_source_value
+275,08-10-2022,PRM,Stade de Reims,0-0,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1264/38,1264,https://www.messistats.com/en/notplayed,unverified_source_value
+274,20-04-2022,PRM,Angers SCO,0-3,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1235/38,1235,https://www.messistats.com/en/notplayed,unverified_source_value
+273,20-03-2022,PRM,AS Monaco FC,3-0,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1231/38,1231,https://www.messistats.com/en/notplayed,unverified_source_value
+272,22-02-2022,WCQ,Argentina,1-0,Colombia,IN,0,0,0,0,https://www.messistats.com/en/detail/1243/38,1243,https://www.messistats.com/en/notplayed,unverified_source_value
+271,28-01-2022,WCQ,Chile,1-2,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/1246/38,1246,https://www.messistats.com/en/notplayed,unverified_source_value
+270,15-01-2022,PRM,Paris Saint-Germain,2-0,Stade Brestois 29,IN,0,0,0,0,https://www.messistats.com/en/detail/1220/38,1220,https://www.messistats.com/en/notplayed,unverified_source_value
+269,09-01-2022,PRM,Olympique Lyonnais,1-1,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1221/38,1221,https://www.messistats.com/en/notplayed,unverified_source_value
+268,03-01-2022,CUP,Vannes OC,0-4,Paris Saint-Germain,US,0,0,0,0,https://www.messistats.com/en/detail/1222/38,1222,https://www.messistats.com/en/notplayed,unverified_source_value
+267,19-12-2021,CUP,Entente Feignies Aulnoye FC,0-3,Paris Saint-Germain,NS,0,0,0,0,https://www.messistats.com/en/detail/1215/38,1215,https://www.messistats.com/en/notplayed,unverified_source_value
+266,06-11-2021,PRM,FC Girondins de Bordeaux,2-3,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1207/38,1207,https://www.messistats.com/en/notplayed,unverified_source_value
+265,03-11-2021,EUR,RB Leipzig,2-2,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1206/38,1206,https://www.messistats.com/en/notplayed,unverified_source_value
+264,25-09-2021,PRM,Paris Saint-Germain,2-0,Montpellier Hérault SC,IN,0,0,0,0,https://www.messistats.com/en/detail/1198/38,1198,https://www.messistats.com/en/notplayed,unverified_source_value
+263,22-09-2021,PRM,FC Metz,1-2,Paris Saint-Germain,IN,0,0,0,0,https://www.messistats.com/en/detail/1199/38,1199,https://www.messistats.com/en/notplayed,unverified_source_value
+262,11-09-2021,PRM,Paris Saint-Germain,4-0,Clermont Foot 63,NS,0,0,0,0,https://www.messistats.com/en/detail/1194/38,1194,https://www.messistats.com/en/notplayed,unverified_source_value
+261,20-08-2021,PRM,Stade Brestois 29,2-4,Paris Saint-Germain,NS,0,0,0,0,https://www.messistats.com/en/detail/1188/38,1188,https://www.messistats.com/en/notplayed,unverified_source_value
+260,14-08-2021,PRM,Paris Saint-Germain,4-2,RC Strasbourg Alsace,NS,0,0,0,0,https://www.messistats.com/en/detail/1187/38,1187,https://www.messistats.com/en/notplayed,unverified_source_value
+259,07-08-2021,PRM,ES Troyes AC,1-2,Paris Saint-Germain,NS,0,0,0,0,https://www.messistats.com/en/detail/1186/38,1186,https://www.messistats.com/en/notplayed,unverified_source_value
+258,22-05-2021,PRM,Eibar,0-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1191/38,1191,https://www.messistats.com/en/notplayed,unverified_source_value
+257,24-01-2021,PRM,Elche,0-2,FC Barcelona,SP,0,0,0,0,https://www.messistats.com/en/detail/1150/38,1150,https://www.messistats.com/en/notplayed,unverified_source_value
+256,21-01-2021,CUP,UE Cornellà,0-2,FC Barcelona,SP,0,0,0,0,https://www.messistats.com/en/detail/1149/38,1149,https://www.messistats.com/en/notplayed,unverified_source_value
+255,13-01-2021,SUP,Real Sociedad,1-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/1147/38,1147,https://www.messistats.com/en/notplayed,unverified_source_value
+254,29-12-2020,PRM,FC Barcelona,1-1,Eibar,NS,0,0,0,0,https://www.messistats.com/en/detail/1143/38,1143,https://www.messistats.com/en/notplayed,unverified_source_value
+253,02-12-2020,EUR,Ferencváros,0-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1136/38,1136,https://www.messistats.com/en/notplayed,unverified_source_value
+252,24-11-2020,EUR,Dynamo Kyiv,0-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1134/38,1134,https://www.messistats.com/en/notplayed,unverified_source_value
+251,22-01-2020,CUP,UD Ibiza-Eivissa,1-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1095/38,1095,https://www.messistats.com/en/notplayed,unverified_source_value
+250,10-12-2019,EUR,Internazionale,1-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1088/38,1088,https://www.messistats.com/en/notplayed,unverified_source_value
+249,13-10-2019,FRN,Argentina,6-1,Ecuador,SP,0,0,0,0,https://www.messistats.com/en/detail/1333/38,1333,https://www.messistats.com/en/notplayed,unverified_source_value
+248,09-10-2019,FRN,Germany,2-2,Argentina,SP,0,0,0,0,https://www.messistats.com/en/detail/1332/38,1332,https://www.messistats.com/en/notplayed,unverified_source_value
+247,28-09-2019,PRM,Getafe,0-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/1074/38,1074,https://www.messistats.com/en/notplayed,unverified_source_value
+246,14-09-2019,PRM,FC Barcelona,5-2,Valencia,IN,0,0,0,0,https://www.messistats.com/en/detail/1067/38,1067,https://www.messistats.com/en/notplayed,unverified_source_value
+245,11-09-2019,FRN,Argentina,4-0,Mexico,SP,0,0,0,0,https://www.messistats.com/en/detail/1334/38,1334,https://www.messistats.com/en/notplayed,unverified_source_value
+244,06-09-2019,FRN,Chile,0-0,Argentina,SP,0,0,0,0,https://www.messistats.com/en/detail/1331/38,1331,https://www.messistats.com/en/notplayed,unverified_source_value
+243,31-08-2019,PRM,Osasuna,2-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/1068/38,1068,https://www.messistats.com/en/notplayed,unverified_source_value
+242,25-08-2019,PRM,FC Barcelona,5-2,Real Betis,IN,0,0,0,0,https://www.messistats.com/en/detail/1075/38,1075,https://www.messistats.com/en/notplayed,unverified_source_value
+241,16-08-2019,PRM,Athletic de Bilbao,1-0,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/1066/38,1066,https://www.messistats.com/en/notplayed,unverified_source_value
+240,04-05-2019,PRM,Celta de Vigo,2-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1054/38,1054,https://www.messistats.com/en/notplayed,unverified_source_value
+239,13-04-2019,PRM,Huesca,0-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1051/38,1051,https://www.messistats.com/en/notplayed,unverified_source_value
+238,26-03-2019,FRN,Morocco,0-1,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/1044/38,1044,https://www.messistats.com/en/notplayed,unverified_source_value
+237,23-01-2019,CUP,Sevilla,2-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1028/38,1028,https://www.messistats.com/en/notplayed,unverified_source_value
+236,10-01-2019,CUP,Levante,2-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/1025/38,1025,https://www.messistats.com/en/notplayed,unverified_source_value
+235,06-11-2018,EUR,Internazionale,1-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/1011/38,1011,https://www.messistats.com/en/notplayed,unverified_source_value
+234,03-11-2018,PRM,Rayo Vallecano,2-3,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/1015/38,1015,https://www.messistats.com/en/notplayed,unverified_source_value
+233,31-10-2018,CUP,Cultural Leonesa,0-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/1014/38,1014,https://www.messistats.com/en/notplayed,unverified_source_value
+232,28-10-2018,PRM,FC Barcelona,5-1,Real Madrid,IN,0,0,0,0,https://www.messistats.com/en/detail/1013/38,1013,https://www.messistats.com/en/notplayed,unverified_source_value
+231,24-10-2018,EUR,FC Barcelona,2-0,Internazionale,IN,0,0,0,0,https://www.messistats.com/en/detail/1012/38,1012,https://www.messistats.com/en/notplayed,unverified_source_value
+230,12-09-2018,FRN,Colombia,0-0,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/1000/38,1000,https://www.messistats.com/en/notplayed,unverified_source_value
+229,08-09-2018,FRN,Argentina,3-0,Guatemala,NS,0,0,0,0,https://www.messistats.com/en/detail/1001/38,1001,https://www.messistats.com/en/notplayed,unverified_source_value
+228,13-05-2018,PRM,Levante,5-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/989/38,989,https://www.messistats.com/en/notplayed,unverified_source_value
+227,27-03-2018,FRN,Spain,6-1,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/978/38,978,https://www.messistats.com/en/notplayed,unverified_source_value
+226,23-03-2018,FRN,Argentina,2-0,Italy,IN,0,0,0,0,https://www.messistats.com/en/detail/977/38,977,https://www.messistats.com/en/notplayed,unverified_source_value
+225,10-03-2018,PRM,Málaga,0-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/974/38,974,https://www.messistats.com/en/notplayed,unverified_source_value
+224,04-01-2018,CUP,Celta de Vigo,1-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/957/38,957,https://www.messistats.com/en/notplayed,unverified_source_value
+223,29-11-2017,CUP,FC Barcelona,5-0,Real Murcia,NS,0,0,0,0,https://www.messistats.com/en/detail/950/38,950,https://www.messistats.com/en/notplayed,unverified_source_value
+222,14-11-2017,FRN,Argentina,2-4,Nigeria,NS,0,0,0,0,https://www.messistats.com/en/detail/951/38,951,https://www.messistats.com/en/notplayed,unverified_source_value
+221,24-10-2017,CUP,Real Murcia,0-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/942/38,942,https://www.messistats.com/en/notplayed,unverified_source_value
+220,13-06-2017,FRN,Singapore,0-6,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/922/38,922,https://www.messistats.com/en/notplayed,unverified_source_value
+219,02-04-2017,PRM,Granada,1-4,FC Barcelona,SP,0,0,0,0,https://www.messistats.com/en/detail/908/38,908,https://www.messistats.com/en/notplayed,unverified_source_value
+218,28-03-2017,WCQ,Bolivia,2-0,Argentina,SP,0,0,0,0,https://www.messistats.com/en/detail/907/38,907,https://www.messistats.com/en/notplayed,unverified_source_value
+217,21-12-2016,CUP,FC Barcelona,7-0,Hercules Alicante,NS,0,0,0,0,https://www.messistats.com/en/detail/885/38,885,https://www.messistats.com/en/notplayed,unverified_source_value
+216,30-11-2016,CUP,Hercules Alicante,1-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/880/38,880,https://www.messistats.com/en/notplayed,unverified_source_value
+215,19-11-2016,PRM,FC Barcelona,0-0,Málaga,IN,0,0,0,0,https://www.messistats.com/en/detail/877/38,877,https://www.messistats.com/en/notplayed,unverified_source_value
+214,11-10-2016,WCQ,Argentina,0-1,Paraguay,IN,0,0,0,0,https://www.messistats.com/en/detail/868/38,868,https://www.messistats.com/en/notplayed,unverified_source_value
+213,06-10-2016,WCQ,Peru,2-2,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/867/38,867,https://www.messistats.com/en/notplayed,unverified_source_value
+212,02-10-2016,PRM,Celta de Vigo,4-3,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/866/38,866,https://www.messistats.com/en/notplayed,unverified_source_value
+211,28-09-2016,EUR,Borussia Mönchengladbach,1-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/865/38,865,https://www.messistats.com/en/notplayed,unverified_source_value
+210,24-09-2016,PRM,Sporting Gijón,0-5,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/864/38,864,https://www.messistats.com/en/notplayed,unverified_source_value
+209,06-09-2016,WCQ,Venezuela,2-2,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/859/38,859,https://www.messistats.com/en/notplayed,unverified_source_value
+208,06-06-2016,CPA,Argentina,2-1,Chile,US,0,0,0,0,https://www.messistats.com/en/detail/848/38,848,https://www.messistats.com/en/notplayed,unverified_source_value
+207,10-02-2016,CUP,Valencia,1-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/823/38,823,https://www.messistats.com/en/notplayed,unverified_source_value
+206,20-01-2016,CUP,Athletic de Bilbao,1-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/817/38,817,https://www.messistats.com/en/notplayed,unverified_source_value
+205,17-12-2015,WCT,FC Barcelona,3-0,Guangzhou Evergrande,IN,0,0,0,0,https://www.messistats.com/en/detail/809/38,809,https://www.messistats.com/en/notplayed,unverified_source_value
+204,02-12-2015,CUP,FC Barcelona,6-1,Villanovense,NS,0,0,0,0,https://www.messistats.com/en/detail/805/38,805,https://www.messistats.com/en/notplayed,unverified_source_value
+203,17-11-2015,WCQ,Colombia,0-1,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/801/38,801,https://www.messistats.com/en/notplayed,unverified_source_value
+202,14-11-2015,WCQ,Argentina,1-1,Brazil,IN,0,0,0,0,https://www.messistats.com/en/detail/800/38,800,https://www.messistats.com/en/notplayed,unverified_source_value
+201,08-11-2015,PRM,FC Barcelona,3-0,Villarreal,IN,0,0,0,0,https://www.messistats.com/en/detail/797/38,797,https://www.messistats.com/en/notplayed,unverified_source_value
+200,04-11-2015,EUR,FC Barcelona,3-0,BATE Borisov,IN,0,0,0,0,https://www.messistats.com/en/detail/796/38,796,https://www.messistats.com/en/notplayed,unverified_source_value
+199,31-10-2015,PRM,Getafe,0-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/795/38,795,https://www.messistats.com/en/notplayed,unverified_source_value
+198,28-10-2015,CUP,Villanovense,0-0,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/794/38,794,https://www.messistats.com/en/notplayed,unverified_source_value
+197,25-10-2015,PRM,FC Barcelona,3-1,Eibar,IN,0,0,0,0,https://www.messistats.com/en/detail/793/38,793,https://www.messistats.com/en/notplayed,unverified_source_value
+196,20-10-2015,EUR,BATE Borisov,0-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/792/38,792,https://www.messistats.com/en/notplayed,unverified_source_value
+195,17-10-2015,PRM,FC Barcelona,5-2,Rayo Vallecano,IN,0,0,0,0,https://www.messistats.com/en/detail/791/38,791,https://www.messistats.com/en/notplayed,unverified_source_value
+194,14-10-2015,WCQ,Paraguay,0-0,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/799/38,799,https://www.messistats.com/en/notplayed,unverified_source_value
+193,09-10-2015,WCQ,Argentina,0-2,Ecuador,IN,0,0,0,0,https://www.messistats.com/en/detail/798/38,798,https://www.messistats.com/en/notplayed,unverified_source_value
+192,03-10-2015,PRM,Sevilla,2-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/790/38,790,https://www.messistats.com/en/notplayed,unverified_source_value
+191,29-09-2015,EUR,FC Barcelona,2-1,Bayer Leverkusen,IN,0,0,0,0,https://www.messistats.com/en/detail/789/38,789,https://www.messistats.com/en/notplayed,unverified_source_value
+190,06-06-2015,FRN,Argentina,5-0,Bolivia,NS,0,0,0,0,https://www.messistats.com/en/detail/770/38,770,https://www.messistats.com/en/notplayed,unverified_source_value
+189,01-04-2015,FRN,Argentina,2-1,Ecuador,US,0,0,0,0,https://www.messistats.com/en/detail/747/38,747,https://www.messistats.com/en/notplayed,unverified_source_value
+188,28-03-2015,FRN,El Salvador,0-2,Argentina,US,0,0,0,0,https://www.messistats.com/en/detail/746/38,746,https://www.messistats.com/en/notplayed,unverified_source_value
+187,15-01-2015,CUP,Elche,0-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/602/38,602,https://www.messistats.com/en/notplayed,unverified_source_value
+186,16-12-2014,CUP,FC Barcelona,8-1,Huesca,NS,0,0,0,0,https://www.messistats.com/en/detail/582/38,582,https://www.messistats.com/en/notplayed,unverified_source_value
+185,03-12-2014,CUP,Huesca,0-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/612/38,612,https://www.messistats.com/en/notplayed,unverified_source_value
+184,03-09-2014,FRN,Germany,2-4,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/741/38,741,https://www.messistats.com/en/notplayed,unverified_source_value
+183,29-01-2014,CUP,FC Barcelona,5-1,Levante,US,0,0,0,0,https://www.messistats.com/en/detail/221/38,221,https://www.messistats.com/en/notplayed,unverified_source_value
+182,05-01-2014,PRM,FC Barcelona,4-0,Elche,NS,0,0,0,0,https://www.messistats.com/en/detail/214/38,214,https://www.messistats.com/en/notplayed,unverified_source_value
+181,22-12-2013,PRM,Getafe,2-5,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/213/38,213,https://www.messistats.com/en/notplayed,unverified_source_value
+180,17-12-2013,CUP,FC Barcelona,3-0,Cartagena,IN,0,0,0,0,https://www.messistats.com/en/detail/212/38,212,https://www.messistats.com/en/notplayed,unverified_source_value
+179,14-12-2013,PRM,FC Barcelona,2-1,Villarreal,IN,0,0,0,0,https://www.messistats.com/en/detail/211/38,211,https://www.messistats.com/en/notplayed,unverified_source_value
+178,11-12-2013,EUR,FC Barcelona,6-1,Celtic,IN,0,0,0,0,https://www.messistats.com/en/detail/210/38,210,https://www.messistats.com/en/notplayed,unverified_source_value
+177,06-12-2013,CUP,Cartagena,1-4,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/209/38,209,https://www.messistats.com/en/notplayed,unverified_source_value
+176,01-12-2013,PRM,Athletic de Bilbao,1-0,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/208/38,208,https://www.messistats.com/en/notplayed,unverified_source_value
+175,26-11-2013,EUR,Ajax,2-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/207/38,207,https://www.messistats.com/en/notplayed,unverified_source_value
+174,23-11-2013,PRM,FC Barcelona,4-0,Granada,IN,0,0,0,0,https://www.messistats.com/en/detail/206/38,206,https://www.messistats.com/en/notplayed,unverified_source_value
+173,16-11-2013,FRN,Ecuador,0-0,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/729/38,729,https://www.messistats.com/en/notplayed,unverified_source_value
+172,16-10-2013,WCQ,Uruguay,3-2,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/728/38,728,https://www.messistats.com/en/notplayed,unverified_source_value
+171,12-10-2013,WCQ,Argentina,3-1,Peru,IN,0,0,0,0,https://www.messistats.com/en/detail/727/38,727,https://www.messistats.com/en/notplayed,unverified_source_value
+170,05-10-2013,PRM,FC Barcelona,4-1,Real Valladolid,IN,0,0,0,0,https://www.messistats.com/en/detail/198/38,198,https://www.messistats.com/en/notplayed,unverified_source_value
+169,01-10-2013,EUR,Celtic,0-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/197/38,197,https://www.messistats.com/en/notplayed,unverified_source_value
+168,25-08-2013,PRM,Málaga,0-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/189/38,189,https://www.messistats.com/en/notplayed,unverified_source_value
+167,14-08-2013,FRN,Italy,1-2,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/725/38,725,https://www.messistats.com/en/notplayed,unverified_source_value
+166,01-06-2013,PRM,FC Barcelona,4-1,Málaga,IN,0,0,0,0,https://www.messistats.com/en/detail/60/38,60,https://www.messistats.com/en/notplayed,unverified_source_value
+165,26-05-2013,PRM,Espanyol,0-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/59/38,59,https://www.messistats.com/en/notplayed,unverified_source_value
+164,19-05-2013,PRM,FC Barcelona,2-1,Real Valladolid,IN,0,0,0,0,https://www.messistats.com/en/detail/58/38,58,https://www.messistats.com/en/notplayed,unverified_source_value
+163,01-05-2013,EUR,FC Barcelona,0-3,Bayern München,US,0,0,0,0,https://www.messistats.com/en/detail/55/38,55,https://www.messistats.com/en/notplayed,unverified_source_value
+162,20-04-2013,PRM,FC Barcelona,1-0,Levante,IN,0,0,0,0,https://www.messistats.com/en/detail/52/38,52,https://www.messistats.com/en/notplayed,unverified_source_value
+161,14-04-2013,PRM,Real Zaragoza,0-3,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/51/38,51,https://www.messistats.com/en/notplayed,unverified_source_value
+160,06-04-2013,PRM,FC Barcelona,5-0,Real Mallorca,IN,0,0,0,0,https://www.messistats.com/en/detail/49/38,49,https://www.messistats.com/en/notplayed,unverified_source_value
+159,10-01-2013,CUP,FC Barcelona,5-0,Córdoba,US,0,0,0,0,https://www.messistats.com/en/detail/30/38,30,https://www.messistats.com/en/notplayed,unverified_source_value
+158,28-11-2012,CUP,FC Barcelona,3-1,Alavés,NS,0,0,0,0,https://www.messistats.com/en/detail/22/38,22,https://www.messistats.com/en/notplayed,unverified_source_value
+157,22-11-2012,FRN,Argentina,2-1,Brazil,NS,0,0,0,0,https://www.messistats.com/en/detail/718/38,718,https://www.messistats.com/en/notplayed,unverified_source_value
+156,30-10-2012,CUP,Alavés,0-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/15/38,15,https://www.messistats.com/en/notplayed,unverified_source_value
+155,20-09-2012,FRN,Brazil,2-1,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/713/38,713,https://www.messistats.com/en/notplayed,unverified_source_value
+154,03-03-2012,PRM,FC Barcelona,3-1,Sporting Gijón,SP,0,0,0,0,https://www.messistats.com/en/detail/167/38,167,https://www.messistats.com/en/notplayed,unverified_source_value
+153,22-12-2011,CUP,FC Barcelona,9-0,L'Hospitalet,NS,0,0,0,0,https://www.messistats.com/en/detail/151/38,151,https://www.messistats.com/en/notplayed,unverified_source_value
+152,06-12-2011,EUR,FC Barcelona,4-0,BATE Borisov,NS,0,0,0,0,https://www.messistats.com/en/detail/147/38,147,https://www.messistats.com/en/notplayed,unverified_source_value
+151,09-11-2011,CUP,L'Hospitalet,0-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/141/38,141,https://www.messistats.com/en/notplayed,unverified_source_value
+150,29-09-2011,FRN,Brazil,2-0,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/703/38,703,https://www.messistats.com/en/notplayed,unverified_source_value
+149,15-09-2011,FRN,Argentina,0-0,Brazil,NS,0,0,0,0,https://www.messistats.com/en/detail/702/38,702,https://www.messistats.com/en/notplayed,unverified_source_value
+148,05-06-2011,FRN,Poland,2-1,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/694/38,694,https://www.messistats.com/en/notplayed,unverified_source_value
+147,01-06-2011,FRN,Nigeria,4-1,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/693/38,693,https://www.messistats.com/en/notplayed,unverified_source_value
+146,25-05-2011,FRN,Argentina,4-2,Paraguay,NS,0,0,0,0,https://www.messistats.com/en/detail/692/38,692,https://www.messistats.com/en/notplayed,unverified_source_value
+145,21-05-2011,PRM,Málaga,1-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/121/38,121,https://www.messistats.com/en/notplayed,unverified_source_value
+144,15-05-2011,PRM,FC Barcelona,0-0,Deportivo La Coruña,NS,0,0,0,0,https://www.messistats.com/en/detail/120/38,120,https://www.messistats.com/en/notplayed,unverified_source_value
+143,21-04-2011,FRN,Argentina,2-2,Ecuador,NS,0,0,0,0,https://www.messistats.com/en/detail/691/38,691,https://www.messistats.com/en/notplayed,unverified_source_value
+142,30-03-2011,FRN,Costa Rica,0-0,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/690/38,690,https://www.messistats.com/en/notplayed,unverified_source_value
+141,17-03-2011,FRN,Argentina,4-1,Venezuela,NS,0,0,0,0,https://www.messistats.com/en/detail/688/38,688,https://www.messistats.com/en/notplayed,unverified_source_value
+140,02-02-2011,CUP,UD Almería,0-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/97/38,97,https://www.messistats.com/en/notplayed,unverified_source_value
+139,02-01-2011,PRM,FC Barcelona,2-1,Levante,NS,0,0,0,0,https://www.messistats.com/en/detail/88/38,88,https://www.messistats.com/en/notplayed,unverified_source_value
+138,26-10-2010,CUP,AD Ceuta,0-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/74/38,74,https://www.messistats.com/en/notplayed,unverified_source_value
+137,25-09-2010,PRM,Athletic de Bilbao,1-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/68/38,68,https://www.messistats.com/en/notplayed,unverified_source_value
+136,22-09-2010,PRM,FC Barcelona,1-0,Sporting Gijón,NS,0,0,0,0,https://www.messistats.com/en/detail/67/38,67,https://www.messistats.com/en/notplayed,unverified_source_value
+135,24-05-2010,FRN,Argentina,5-0,Canada,NS,0,0,0,0,https://www.messistats.com/en/detail/677/38,677,https://www.messistats.com/en/notplayed,unverified_source_value
+134,06-05-2010,FRN,Argentina,4-0,Haiti,NS,0,0,0,0,https://www.messistats.com/en/detail/676/38,676,https://www.messistats.com/en/notplayed,unverified_source_value
+133,11-02-2010,FRN,Argentina,2-1,Jamaica,NS,0,0,0,0,https://www.messistats.com/en/detail/674/38,674,https://www.messistats.com/en/notplayed,unverified_source_value
+132,27-01-2010,FRN,Argentina,3-2,Costa Rica,NS,0,0,0,0,https://www.messistats.com/en/detail/673/38,673,https://www.messistats.com/en/notplayed,unverified_source_value
+131,02-01-2010,PRM,FC Barcelona,1-1,Villarreal,NS,0,0,0,0,https://www.messistats.com/en/detail/567/38,567,https://www.messistats.com/en/notplayed,unverified_source_value
+130,12-12-2009,PRM,FC Barcelona,1-0,Espanyol,NS,0,0,0,0,https://www.messistats.com/en/detail/531/38,531,https://www.messistats.com/en/notplayed,unverified_source_value
+129,24-11-2009,EUR,FC Barcelona,2-0,Internazionale,US,0,0,0,0,https://www.messistats.com/en/detail/571/38,571,https://www.messistats.com/en/notplayed,unverified_source_value
+128,28-10-2009,CUP,Cultural Leonesa,0-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/542/38,542,https://www.messistats.com/en/notplayed,unverified_source_value
+127,01-10-2009,FRN,Argentina,2-0,Ghana,NS,0,0,0,0,https://www.messistats.com/en/detail/669/38,669,https://www.messistats.com/en/notplayed,unverified_source_value
+126,31-08-2009,PRM,FC Barcelona,3-0,Sporting Gijón,NS,0,0,0,0,https://www.messistats.com/en/detail/529/38,529,https://www.messistats.com/en/notplayed,unverified_source_value
+125,16-08-2009,SUP,Athletic de Bilbao,1-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/538/38,538,https://www.messistats.com/en/notplayed,unverified_source_value
+124,12-08-2009,FRN,Russia,2-3,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/666/38,666,https://www.messistats.com/en/notplayed,unverified_source_value
+123,30-05-2009,PRM,Deportivo La Coruña,1-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/520/38,520,https://www.messistats.com/en/notplayed,unverified_source_value
+122,23-05-2009,PRM,FC Barcelona,0-1,Osasuna,NS,0,0,0,0,https://www.messistats.com/en/detail/518/38,518,https://www.messistats.com/en/notplayed,unverified_source_value
+121,21-05-2009,FRN,Argentina,3-1,Panama,NS,0,0,0,0,https://www.messistats.com/en/detail/663/38,663,https://www.messistats.com/en/notplayed,unverified_source_value
+120,17-05-2009,PRM,Real Mallorca,2-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/517/38,517,https://www.messistats.com/en/notplayed,unverified_source_value
+119,22-04-2009,PRM,FC Barcelona,4-0,Sevilla,US,0,0,0,0,https://www.messistats.com/en/detail/510/38,510,https://www.messistats.com/en/notplayed,unverified_source_value
+118,03-01-2009,PRM,FC Barcelona,3-1,Real Mallorca,NS,0,0,0,0,https://www.messistats.com/en/detail/485/38,485,https://www.messistats.com/en/notplayed,unverified_source_value
+117,09-12-2008,EUR,FC Barcelona,2-3,Shakhtar Donetsk,NS,0,0,0,0,https://www.messistats.com/en/detail/482/38,482,https://www.messistats.com/en/notplayed,unverified_source_value
+116,23-11-2008,PRM,FC Barcelona,1-1,Getafe,NS,0,0,0,0,https://www.messistats.com/en/detail/478/38,478,https://www.messistats.com/en/notplayed,unverified_source_value
+115,19-11-2008,FRN,Scotland,0-1,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/659/38,659,https://www.messistats.com/en/notplayed,unverified_source_value
+114,28-10-2008,CUP,Benidorm,0-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/472/38,472,https://www.messistats.com/en/notplayed,unverified_source_value
+113,19-10-2008,PRM,Athletic de Bilbao,0-1,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/469/38,469,https://www.messistats.com/en/notplayed,unverified_source_value
+112,26-08-2008,EUR,Wisła Kraków,1-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/460/38,460,https://www.messistats.com/en/notplayed,unverified_source_value
+111,20-08-2008,FRN,Belarus,0-0,Argentina,NS,0,0,0,0,https://www.messistats.com/en/detail/654/38,654,https://www.messistats.com/en/notplayed,unverified_source_value
+110,13-08-2008,EUR,FC Barcelona,4-0,Wisła Kraków,NS,0,0,0,0,https://www.messistats.com/en/detail/459/38,459,https://www.messistats.com/en/notplayed,unverified_source_value
+109,26-04-2008,PRM,Deportivo La Coruña,2-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/453/38,453,https://www.messistats.com/en/notplayed,unverified_source_value
+108,09-04-2008,EUR,FC Barcelona,1-0,Schalke 04,IN,0,0,0,0,https://www.messistats.com/en/detail/449/38,449,https://www.messistats.com/en/notplayed,unverified_source_value
+107,06-04-2008,PRM,FC Barcelona,0-0,Getafe,IN,0,0,0,0,https://www.messistats.com/en/detail/448/38,448,https://www.messistats.com/en/notplayed,unverified_source_value
+106,01-04-2008,EUR,Schalke 04,0-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/447/38,447,https://www.messistats.com/en/notplayed,unverified_source_value
+105,29-03-2008,PRM,Real Betis,3-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/446/38,446,https://www.messistats.com/en/notplayed,unverified_source_value
+104,26-03-2008,FRN,Egypt,0-2,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/649/38,649,https://www.messistats.com/en/notplayed,unverified_source_value
+103,23-03-2008,PRM,FC Barcelona,4-1,Real Valladolid,IN,0,0,0,0,https://www.messistats.com/en/detail/445/38,445,https://www.messistats.com/en/notplayed,unverified_source_value
+102,20-03-2008,CUP,Valencia,3-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/444/38,444,https://www.messistats.com/en/notplayed,unverified_source_value
+101,16-03-2008,PRM,UD Almería,2-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/443/38,443,https://www.messistats.com/en/notplayed,unverified_source_value
+100,09-03-2008,PRM,FC Barcelona,1-2,Villarreal,IN,0,0,0,0,https://www.messistats.com/en/detail/442/38,442,https://www.messistats.com/en/notplayed,unverified_source_value
+99,15-01-2008,CUP,FC Barcelona,0-0,Sevilla,IN,0,0,0,0,https://www.messistats.com/en/detail/429/38,429,https://www.messistats.com/en/notplayed,unverified_source_value
+98,12-01-2008,PRM,FC Barcelona,4-0,Real Murcia,IN,0,0,0,0,https://www.messistats.com/en/detail/428/38,428,https://www.messistats.com/en/notplayed,unverified_source_value
+97,09-01-2008,CUP,Sevilla,1-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/427/38,427,https://www.messistats.com/en/notplayed,unverified_source_value
+96,05-01-2008,PRM,Real Mallorca,0-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/426/38,426,https://www.messistats.com/en/notplayed,unverified_source_value
+95,02-01-2008,CUP,FC Barcelona,2-2,Alcoyano,IN,0,0,0,0,https://www.messistats.com/en/detail/425/38,425,https://www.messistats.com/en/notplayed,unverified_source_value
+94,23-12-2007,PRM,FC Barcelona,0-1,Real Madrid,IN,0,0,0,0,https://www.messistats.com/en/detail/424/38,424,https://www.messistats.com/en/notplayed,unverified_source_value
+93,12-12-2007,EUR,FC Barcelona,3-1,VfB Stuttgart,NS,0,0,0,0,https://www.messistats.com/en/detail/422/38,422,https://www.messistats.com/en/notplayed,unverified_source_value
+92,13-11-2007,CUP,Alcoyano,0-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/417/38,417,https://www.messistats.com/en/notplayed,unverified_source_value
+91,16-09-2007,PRM,Osasuna,0-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/403/38,403,https://www.messistats.com/en/notplayed,unverified_source_value
+90,10-05-2007,CUP,Getafe,4-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/395/38,395,https://www.messistats.com/en/notplayed,unverified_source_value
+89,19-04-2007,FRN,Argentina,0-0,Chile,NS,0,0,0,0,https://www.messistats.com/en/detail/634/38,634,https://www.messistats.com/en/notplayed,unverified_source_value
+88,07-02-2007,FRN,France,0-1,Argentina,IN,0,0,0,0,https://www.messistats.com/en/detail/633/38,633,https://www.messistats.com/en/notplayed,unverified_source_value
+87,04-02-2007,PRM,Osasuna,0-0,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/378/38,378,https://www.messistats.com/en/notplayed,unverified_source_value
+86,31-01-2007,CUP,FC Barcelona,0-1,Real Zaragoza,IN,0,0,0,0,https://www.messistats.com/en/detail/377/38,377,https://www.messistats.com/en/notplayed,unverified_source_value
+85,28-01-2007,PRM,FC Barcelona,3-1,Celta de Vigo,IN,0,0,0,0,https://www.messistats.com/en/detail/376/38,376,https://www.messistats.com/en/notplayed,unverified_source_value
+84,24-01-2007,PRM,Real Betis,1-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/375/38,375,https://www.messistats.com/en/notplayed,unverified_source_value
+83,21-01-2007,PRM,FC Barcelona,3-0,Gimnàstic,IN,0,0,0,0,https://www.messistats.com/en/detail/374/38,374,https://www.messistats.com/en/notplayed,unverified_source_value
+82,16-01-2007,CUP,FC Barcelona,3-2,Alavés,IN,0,0,0,0,https://www.messistats.com/en/detail/373/38,373,https://www.messistats.com/en/notplayed,unverified_source_value
+81,13-01-2007,PRM,Espanyol,3-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/372/38,372,https://www.messistats.com/en/notplayed,unverified_source_value
+80,10-01-2007,CUP,Alavés,0-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/371/38,371,https://www.messistats.com/en/notplayed,unverified_source_value
+79,07-01-2007,PRM,Getafe,1-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/370/38,370,https://www.messistats.com/en/notplayed,unverified_source_value
+78,21-12-2006,PRM,FC Barcelona,1-1,Atlético Madrid,IN,0,0,0,0,https://www.messistats.com/en/detail/369/38,369,https://www.messistats.com/en/notplayed,unverified_source_value
+77,17-12-2006,WCT,Internacional,1-0,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/368/38,368,https://www.messistats.com/en/notplayed,unverified_source_value
+76,14-12-2006,WCT,Club América,0-4,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/367/38,367,https://www.messistats.com/en/notplayed,unverified_source_value
+75,09-12-2006,PRM,FC Barcelona,1-0,Real Sociedad,IN,0,0,0,0,https://www.messistats.com/en/detail/366/38,366,https://www.messistats.com/en/notplayed,unverified_source_value
+74,05-12-2006,EUR,FC Barcelona,2-0,Werder Bremen,IN,0,0,0,0,https://www.messistats.com/en/detail/365/38,365,https://www.messistats.com/en/notplayed,unverified_source_value
+73,02-12-2006,PRM,Levante,1-1,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/364/38,364,https://www.messistats.com/en/notplayed,unverified_source_value
+72,25-11-2006,PRM,FC Barcelona,4-0,Villarreal,IN,0,0,0,0,https://www.messistats.com/en/detail/363/38,363,https://www.messistats.com/en/notplayed,unverified_source_value
+71,22-11-2006,EUR,Levski Sofia,0-2,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/362/38,362,https://www.messistats.com/en/notplayed,unverified_source_value
+70,19-11-2006,PRM,Real Mallorca,1-4,FC Barcelona,IN,0,0,0,0,https://www.messistats.com/en/detail/361/38,361,https://www.messistats.com/en/notplayed,unverified_source_value
+69,08-11-2006,CUP,FC Barcelona,4-0,Badalona,NS,0,0,0,0,https://www.messistats.com/en/detail/359/38,359,https://www.messistats.com/en/notplayed,unverified_source_value
+68,28-10-2006,PRM,FC Barcelona,3-0,Recreativo Huelva,NS,0,0,0,0,https://www.messistats.com/en/detail/356/38,356,https://www.messistats.com/en/notplayed,unverified_source_value
+67,25-10-2006,CUP,Badalona,1-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/355/38,355,https://www.messistats.com/en/notplayed,unverified_source_value
+66,12-09-2006,EUR,FC Barcelona,5-0,Levski Sofia,US,0,0,0,0,https://www.messistats.com/en/detail/347/38,347,https://www.messistats.com/en/notplayed,unverified_source_value
+65,30-06-2006,WCP,Germany,1-1,Argentina,US,0,0,0,0,https://www.messistats.com/en/detail/630/38,630,https://www.messistats.com/en/notplayed,unverified_source_value
+64,10-06-2006,WCP,Argentina,2-1,Ivory Coast,US,0,0,0,0,https://www.messistats.com/en/detail/626/38,626,https://www.messistats.com/en/notplayed,unverified_source_value
+63,20-05-2006,PRM,Athletic de Bilbao,3-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/341/38,341,https://www.messistats.com/en/notplayed,unverified_source_value
+62,17-05-2006,EUR,FC Barcelona,2-1,Arsenal,NS,0,0,0,0,https://www.messistats.com/en/detail/340/38,340,https://www.messistats.com/en/notplayed,unverified_source_value
+61,13-05-2006,PRM,Sevilla,3-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/339/38,339,https://www.messistats.com/en/notplayed,unverified_source_value
+60,06-05-2006,PRM,FC Barcelona,2-0,Espanyol,NS,0,0,0,0,https://www.messistats.com/en/detail/338/38,338,https://www.messistats.com/en/notplayed,unverified_source_value
+59,03-05-2006,PRM,Celta de Vigo,0-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/337/38,337,https://www.messistats.com/en/notplayed,unverified_source_value
+58,29-04-2006,PRM,FC Barcelona,1-0,Cádiz,NS,0,0,0,0,https://www.messistats.com/en/detail/336/38,336,https://www.messistats.com/en/notplayed,unverified_source_value
+57,26-04-2006,EUR,FC Barcelona,0-0,AC Milan,NS,0,0,0,0,https://www.messistats.com/en/detail/335/38,335,https://www.messistats.com/en/notplayed,unverified_source_value
+56,18-04-2006,EUR,AC Milan,0-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/334/38,334,https://www.messistats.com/en/notplayed,unverified_source_value
+55,14-04-2006,PRM,FC Barcelona,1-0,Villarreal,NS,0,0,0,0,https://www.messistats.com/en/detail/333/38,333,https://www.messistats.com/en/notplayed,unverified_source_value
+54,09-04-2006,PRM,Racing Santander,2-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/332/38,332,https://www.messistats.com/en/notplayed,unverified_source_value
+53,05-04-2006,EUR,FC Barcelona,2-0,Benfica,NS,0,0,0,0,https://www.messistats.com/en/detail/331/38,331,https://www.messistats.com/en/notplayed,unverified_source_value
+52,01-04-2006,PRM,FC Barcelona,1-1,Real Madrid,NS,0,0,0,0,https://www.messistats.com/en/detail/330/38,330,https://www.messistats.com/en/notplayed,unverified_source_value
+51,28-03-2006,EUR,Benfica,0-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/329/38,329,https://www.messistats.com/en/notplayed,unverified_source_value
+50,25-03-2006,PRM,Málaga,0-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/328/38,328,https://www.messistats.com/en/notplayed,unverified_source_value
+49,21-03-2006,PRM,FC Barcelona,3-1,Getafe,NS,0,0,0,0,https://www.messistats.com/en/detail/327/38,327,https://www.messistats.com/en/notplayed,unverified_source_value
+48,18-03-2006,PRM,Real Sociedad,0-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/326/38,326,https://www.messistats.com/en/notplayed,unverified_source_value
+47,12-03-2006,PRM,Osasuna,2-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/325/38,325,https://www.messistats.com/en/notplayed,unverified_source_value
+46,04-03-2006,PRM,FC Barcelona,3-2,Deportivo La Coruña,NS,0,0,0,0,https://www.messistats.com/en/detail/323/38,323,https://www.messistats.com/en/notplayed,unverified_source_value
+45,12-02-2006,PRM,Valencia,1-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/319/38,319,https://www.messistats.com/en/notplayed,unverified_source_value
+44,11-01-2006,CUP,FC Barcelona,6-0,Zamora,NS,0,0,0,0,https://www.messistats.com/en/detail/312/38,312,https://www.messistats.com/en/notplayed,unverified_source_value
+43,03-01-2006,CUP,Zamora,1-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/310/38,310,https://www.messistats.com/en/notplayed,unverified_source_value
+42,07-12-2005,EUR,Udinese,0-2,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/306/38,306,https://www.messistats.com/en/notplayed,unverified_source_value
+41,22-11-2005,EUR,FC Barcelona,3-1,Werder Bremen,NS,0,0,0,0,https://www.messistats.com/en/detail/303/38,303,https://www.messistats.com/en/notplayed,unverified_source_value
+40,12-11-2005,FRN,England,3-2,Argentina,SP,0,0,0,0,https://www.messistats.com/en/detail/622/38,622,https://www.messistats.com/en/notplayed,unverified_source_value
+39,30-10-2005,PRM,FC Barcelona,5-0,Real Sociedad,US,0,0,0,0,https://www.messistats.com/en/detail/299/38,299,https://www.messistats.com/en/notplayed,unverified_source_value
+38,15-10-2005,PRM,Deportivo La Coruña,3-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/295/38,295,https://www.messistats.com/en/notplayed,unverified_source_value
+37,24-09-2005,PRM,Real Betis,1-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/292/38,292,https://www.messistats.com/en/notplayed,unverified_source_value
+36,21-09-2005,PRM,FC Barcelona,2-2,Valencia,NS,0,0,0,0,https://www.messistats.com/en/detail/291/38,291,https://www.messistats.com/en/notplayed,unverified_source_value
+35,18-09-2005,PRM,Atlético Madrid,2-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/290/38,290,https://www.messistats.com/en/notplayed,unverified_source_value
+34,11-09-2005,PRM,FC Barcelona,2-0,Real Mallorca,NS,0,0,0,0,https://www.messistats.com/en/detail/288/38,288,https://www.messistats.com/en/notplayed,unverified_source_value
+33,27-08-2005,PRM,Albacete,0-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/287/38,287,https://www.messistats.com/en/notplayed,unverified_source_value
+32,20-08-2005,SUP,FC Barcelona,1-2,Real Betis,NS,0,0,0,0,https://www.messistats.com/en/detail/286/38,286,https://www.messistats.com/en/notplayed,unverified_source_value
+31,13-08-2005,SUP,Real Betis,0-3,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/285/38,285,https://www.messistats.com/en/notplayed,unverified_source_value
+30,28-05-2005,PRM,Real Sociedad,0-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/284/38,284,https://www.messistats.com/en/notplayed,unverified_source_value
+29,22-05-2005,PRM,FC Barcelona,3-3,Villarreal,NS,0,0,0,0,https://www.messistats.com/en/detail/283/38,283,https://www.messistats.com/en/notplayed,unverified_source_value
+28,14-05-2005,PRM,Levante,1-1,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/282/38,282,https://www.messistats.com/en/notplayed,unverified_source_value
+27,08-05-2005,PRM,Valencia,0-2,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/281/38,281,https://www.messistats.com/en/notplayed,unverified_source_value
+26,24-04-2005,PRM,Málaga,0-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/279/38,279,https://www.messistats.com/en/notplayed,unverified_source_value
+25,10-04-2005,PRM,Real Madrid,4-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/277/38,277,https://www.messistats.com/en/notplayed,unverified_source_value
+24,03-04-2005,PRM,FC Barcelona,3-3,Real Betis,US,0,0,0,0,https://www.messistats.com/en/detail/276/38,276,https://www.messistats.com/en/notplayed,unverified_source_value
+23,19-03-2005,PRM,Deportivo La Coruña,0-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/275/38,275,https://www.messistats.com/en/notplayed,unverified_source_value
+22,12-03-2005,PRM,FC Barcelona,2-0,Athletic de Bilbao,NS,0,0,0,0,https://www.messistats.com/en/detail/274/38,274,https://www.messistats.com/en/notplayed,unverified_source_value
+21,08-03-2005,EUR,Chelsea,4-2,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/273/38,273,https://www.messistats.com/en/notplayed,unverified_source_value
+20,05-03-2005,PRM,Osasuna,0-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/272/38,272,https://www.messistats.com/en/notplayed,unverified_source_value
+19,01-03-2005,PRM,FC Barcelona,0-0,Espanyol,NS,0,0,0,0,https://www.messistats.com/en/detail/271/38,271,https://www.messistats.com/en/notplayed,unverified_source_value
+18,26-02-2005,PRM,Numancia,1-1,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/270/38,270,https://www.messistats.com/en/notplayed,unverified_source_value
+17,23-02-2005,EUR,FC Barcelona,2-1,Chelsea,NS,0,0,0,0,https://www.messistats.com/en/detail/269/38,269,https://www.messistats.com/en/notplayed,unverified_source_value
+16,19-02-2005,PRM,FC Barcelona,2-0,Real Mallorca,US,0,0,0,0,https://www.messistats.com/en/detail/268/38,268,https://www.messistats.com/en/notplayed,unverified_source_value
+15,12-02-2005,PRM,Real Zaragoza,1-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/267/38,267,https://www.messistats.com/en/notplayed,unverified_source_value
+14,06-02-2005,PRM,FC Barcelona,0-2,Atlético Madrid,NS,0,0,0,0,https://www.messistats.com/en/detail/266/38,266,https://www.messistats.com/en/notplayed,unverified_source_value
+13,29-01-2005,PRM,Sevilla,0-4,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/265/38,265,https://www.messistats.com/en/notplayed,unverified_source_value
+12,22-01-2005,PRM,FC Barcelona,3-0,Racing Santander,NS,0,0,0,0,https://www.messistats.com/en/detail/264/38,264,https://www.messistats.com/en/notplayed,unverified_source_value
+11,16-01-2005,PRM,FC Barcelona,1-0,Real Sociedad,NS,0,0,0,0,https://www.messistats.com/en/detail/263/38,263,https://www.messistats.com/en/notplayed,unverified_source_value
+10,09-01-2005,PRM,Villarreal,3-0,FC Barcelona,NS,0,0,0,0,https://www.messistats.com/en/detail/262/38,262,https://www.messistats.com/en/notplayed,unverified_source_value
+9,18-12-2004,PRM,FC Barcelona,1-1,Valencia,US,0,0,0,0,https://www.messistats.com/en/detail/260/38,260,https://www.messistats.com/en/notplayed,unverified_source_value
+8,27-11-2004,PRM,Getafe,1-2,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/256/38,256,https://www.messistats.com/en/notplayed,unverified_source_value
+7,24-11-2004,EUR,FC Barcelona,1-1,Celtic,US,0,0,0,0,https://www.messistats.com/en/detail/255/38,255,https://www.messistats.com/en/notplayed,unverified_source_value
+6,20-11-2004,PRM,FC Barcelona,3-0,Real Madrid,US,0,0,0,0,https://www.messistats.com/en/detail/254/38,254,https://www.messistats.com/en/notplayed,unverified_source_value
+5,14-11-2004,PRM,Real Betis,2-1,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/253/38,253,https://www.messistats.com/en/notplayed,unverified_source_value
+4,06-11-2004,PRM,FC Barcelona,2-1,Deportivo La Coruña,US,0,0,0,0,https://www.messistats.com/en/detail/252/38,252,https://www.messistats.com/en/notplayed,unverified_source_value
+3,02-11-2004,EUR,FC Barcelona,2-1,AC Milan,US,0,0,0,0,https://www.messistats.com/en/detail/251/38,251,https://www.messistats.com/en/notplayed,unverified_source_value
+2,30-10-2004,PRM,Athletic de Bilbao,1-1,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/250/38,250,https://www.messistats.com/en/notplayed,unverified_source_value
+1,20-10-2004,EUR,AC Milan,1-0,FC Barcelona,US,0,0,0,0,https://www.messistats.com/en/detail/247/38,247,https://www.messistats.com/en/notplayed,unverified_source_value
